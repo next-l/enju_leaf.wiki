@@ -1,0 +1,16 @@
+<pre>
+$ git clone git://github.com/nabeta/enju_light.git
+$ cd enju_light
+$ cp config/database.yml.sample-sqlite config/database.yml
+$ cp config/devise.yml.sample config/devise.yml
+$ cp config/environments/production.rb.sample config/environments.production.rb
+$ cp config/initializers/api_keys.rb.sample config/initializers/api_keys.rb
+$ cp config/initializers/secret_token.rb.sample config/initializers/secret_token.rb
+$ cp config/sunspot.yml.sample config/sunspot.yml
+$ cp db/seeds.sample db/seeds.rb
+$ sudo bundle install
+$ rake enju:setup
+$ rake db:seed
+$ script/delayed_job start
+$ rails server
+</pre>
