@@ -12,6 +12,7 @@ h2. デモンストレーション (demonstration)
 
 h2. 仮想マシン
 * "http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/
+** ログインユーザ名とパスワードは"enju/enjupassword"
 
 h2. 関連プロジェクト (related project)
 * "Next-L Enju Root":http://wiki.github.com/nabeta/enju_root
