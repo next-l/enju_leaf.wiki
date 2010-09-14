@@ -14,7 +14,7 @@ h2. Setup
 <pre>
 $ gem install rails --pre
 $ git clone git://github.com/nabeta/enju_leaf.git
-$ cd enju_light
+$ cd enju_leaf
 $ cp config/database.yml.sample-pgsql config/database.yml
 $ cp config/devise.yml.sample config/devise.yml
 $ cp config/environments/production.rb.sample config/environments.production.rb
