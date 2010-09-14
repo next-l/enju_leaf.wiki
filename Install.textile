@@ -7,7 +7,7 @@ h2. Requirement
 ** -JRuby 1.5.1-
 * Ruby on Rails 3.0.0.rc
 * Java SE 6
-* PostgreSQL >8.3 / MySQL >5.0
+* PostgreSQL >8.3 (recommended) / MySQL >5.0
 
 h2. Setup
 
