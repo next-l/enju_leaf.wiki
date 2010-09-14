@@ -10,5 +10,8 @@ h2. デモンストレーション (demonstration)
 * "http://enju.heroku.com/":http://enju.heroku.com/
 ** Herokuでの動作デモは、 "クラウドユーザー研究会":http://cloud-mri.force.com/index のご協力のもとに行っています。
 
+h2. 仮想マシン
+* "http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/
+
 h2. 関連プロジェクト (related project)
 * "Next-L Enju Root":http://wiki.github.com/nabeta/enju_root
