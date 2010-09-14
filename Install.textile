@@ -2,9 +2,11 @@ h1. How to install Next-L Enju Leaf
 
 h2. Requirement
 
-* Ruby 1.8.7
+* Ruby
+** Ruby 1.8.7
 ** Ruby Enterprise Edition 1.8.7-2010.02
 ** -JRuby 1.5.1-
+** Ruby 1.9.2 RC2
 * Ruby on Rails 3.0.0.rc
 * Java SE 6
 * PostgreSQL >8.3 (recommended) / MySQL >5.0
