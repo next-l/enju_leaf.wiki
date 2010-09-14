@@ -9,6 +9,8 @@ h2. Requirement
 * Java SE 6
 * PostgreSQL >8.3 / MySQL >5.0
 
+h2. Setup
+
 <pre>
 $ gem install rails --pre
 $ git clone git://github.com/nabeta/enju_leaf.git
