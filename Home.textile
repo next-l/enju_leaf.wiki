@@ -1,7 +1,8 @@
-Welcome to the enju_light wiki!
-
-Next-L Enju Light is the lightweight version of "Next-L Enju":http://wiki.github.com/nabeta/next-l/.
+Next-L Enju Light is an open-source integrated library system.
 Requires Rails 3. Still in an alpha status.
 
 screenshot:
 !http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/images/enju_light_screenshot.png!
+
+h2. Related project
+* "Next-L Enju Root":http://wiki.github.com/nabeta/enju_root
