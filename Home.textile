@@ -1,3 +1,5 @@
 Welcome to the enju_light wiki!
 
+Next-L Enju Light is the lightweight version of "Next-L Enju":http://wiki.github.com/nabeta/next-l/. Still in a pre-alpha status.
+
 !http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/images/enju_light_screenshot.png!
