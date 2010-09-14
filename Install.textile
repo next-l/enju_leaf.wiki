@@ -1,6 +1,6 @@
 <pre>
 $ gem install rails --pre
-$ git clone git://github.com/nabeta/enju_light.git
+$ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_light
 $ cp config/database.yml.sample-pgsql config/database.yml
 $ cp config/devise.yml.sample config/devise.yml
