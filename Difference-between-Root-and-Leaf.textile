@@ -1,6 +1,6 @@
 h1. RootとLeafの違い
 
 ||"Root":http://wiki.github.com/nabeta/enju_root|"Leaf":http://wiki.github.com/nabeta/enju_leaf|
-|必要なRailsのバージョン|2.3|3.0|
+|必要なRailsのバージョン|2.3 （3.0は正式版のリリース後に対応）|3.0|
 |FRBRの実装|できるだけ詳細・忠実|簡略|
 |想定している用途|総合目録用|各図書館の業務用|
