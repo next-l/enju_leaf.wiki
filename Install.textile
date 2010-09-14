@@ -6,7 +6,7 @@ h2. Requirement
 ** Ruby 1.8.7
 ** Ruby Enterprise Edition 1.8.7-2010.02
 ** -JRuby 1.5.1-
-** Ruby 1.9.2 RC2
+** Ruby 1.9.2 RC2 (experimental)
 * Ruby on Rails 3.0.0.rc
 * Java SE 6
 * PostgreSQL >8.3 (recommended) / MySQL >5.0
@@ -15,7 +15,8 @@ h2. Setup
 
 <pre>
 $ gem install rails --pre
-$ git clone git://github.com/nabeta/enju_leaf.git
+$ git clone git://github.com/nabeta/enju_leaf.git # Ruby 1.8
+$ git clone git://github.com/nabeta/enju_leaf.git -b ruby19 # Ruby 1.9
 $ cd enju_leaf
 $ cp config/database.yml.sample-pgsql config/database.yml
 $ cp config/devise.yml.sample config/devise.yml
