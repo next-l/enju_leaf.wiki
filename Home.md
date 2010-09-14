@@ -1,1 +1,0 @@
-Welcome to the enju_leaf wiki!
