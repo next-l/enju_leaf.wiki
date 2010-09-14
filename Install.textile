@@ -30,3 +30,5 @@ $ rake sunspot:solr:start
 $ script/delayed_job start
 $ rails server
 </pre>
+
+Go to http://localost:3000/ with your web browser.
