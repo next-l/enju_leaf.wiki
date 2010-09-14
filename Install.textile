@@ -13,6 +13,7 @@ $ bundle install
 $ rake db:migrate
 $ rake enju:setup
 $ rake db:seed
+$ rake sunspot:solr:start
 $ script/delayed_job start
 $ rails server
 </pre>
