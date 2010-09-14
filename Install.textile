@@ -9,6 +9,7 @@ $ cp config/initializers/secret_token.rb.sample config/initializers/secret_token
 $ cp config/sunspot.yml.sample config/sunspot.yml
 $ cp db/seeds.sample db/seeds.rb
 $ sudo bundle install
+$ rake db:migrate
 $ rake enju:setup
 $ rake db:seed
 $ script/delayed_job start
