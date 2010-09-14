@@ -1,7 +1,9 @@
-h1. Next-L Enju Leaf
+h1. Next-L Enju Leaf – オープンソース統合図書館システム / open source integrated library system from Japan
 
-Next-L Enju Leaf is an open-source integrated library system.
-Requires Rails 3. Still in an alpha status.
+このページはオープンソース統合図書館システム"Next-L Enju Leaf"のプロジェクトページです。
+Project Next-L によって開発を進めています。
+
+This is a project page for Next-L Enju Leaf, an open source integrated library system.
 
 screenshot:
 !http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/images/enju_light_screenshot.png!
