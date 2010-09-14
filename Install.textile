@@ -25,7 +25,6 @@ $ cp config/sunspot.yml.sample config/sunspot.yml
 $ cp db/seeds.sample db/seeds.rb
 $ bundle install
 $ rake db:migrate RAILS_ENV=production
-$ rake enju:setup RAILS_ENV=production
 $ rake db:seed RAILS_ENV=production
 $ rake sunspot:solr:start RAILS_ENV=production
 $ RAILS_ENV=production script/delayed_job start
