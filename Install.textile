@@ -2,7 +2,7 @@
 $ gem install rails --pre
 $ git clone git://github.com/nabeta/enju_light.git
 $ cd enju_light
-$ cp config/database.yml.sample-sqlite config/database.yml
+$ cp config/database.yml.sample-pgsql config/database.yml
 $ cp config/devise.yml.sample config/devise.yml
 $ cp config/environments/production.rb.sample config/environments.production.rb
 $ cp config/initializers/api_keys.rb.sample config/initializers/api_keys.rb
