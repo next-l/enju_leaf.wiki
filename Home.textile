@@ -1,4 +1,6 @@
-Next-L Enju Light is an open-source integrated library system.
+h1. Next-L Enju Leaf
+
+Next-L Enju Leaf is an open-source integrated library system.
 Requires Rails 3. Still in an alpha status.
 
 screenshot:
