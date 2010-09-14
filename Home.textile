@@ -5,8 +5,8 @@ Project Next-L によって開発を進めています。
 
 This is a project page for Next-L Enju Leaf, an open source integrated library system.
 
-screenshot:
-!http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/images/enju_light_screenshot.png!
+h2. デモンストレーション (demonstration)
+* http://enju2.slis.keio.ac.jp/
 
-h2. Related project
+h2. 関連プロジェクト (related project)
 * "Next-L Enju Root":http://wiki.github.com/nabeta/enju_root
