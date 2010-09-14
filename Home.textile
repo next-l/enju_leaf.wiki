@@ -1,1 +1,3 @@
 Welcome to the enju_light wiki!
+
+!imageurl!:http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/images/enju_light_screenshot.png
