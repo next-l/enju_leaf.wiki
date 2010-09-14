@@ -1,3 +1,12 @@
+h2. Requirement
+
+* Ruby 1.8.7
+** Ruby Enterprise Edition 1.8.7-2010.02
+** JRuby 1.5.1
+* Ruby on Rails 3.0 beta4
+* Java SE 6
+* PostgreSQL >8.3
+
 <pre>
 $ gem install rails --pre
 $ git clone git://github.com/nabeta/enju_leaf.git
