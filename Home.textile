@@ -12,7 +12,7 @@ h2. デモンストレーション (demonstration)
 
 h2. 連絡先 (contact)
 
-このソースコードリポジトリは、"田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
+このソースコードリポジトリは、 "田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
 
 h2. 関連プロジェクト (related project)
 * "Next-L Enju Root":http://github.com/nabeta/enju_root/wiki
