@@ -14,6 +14,6 @@ h2. 連絡先 (contact)
 
 このソースコードリポジトリは、 "田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
 
-h2. 関連プロジェクト (related project)
+h2. 関連プロジェクト (related projects)
 * "Next-L Enju Root":http://github.com/nabeta/enju_root/wiki
 * "Next-L Enju Flower":http://github.com/nabeta/enju_flower/wiki
