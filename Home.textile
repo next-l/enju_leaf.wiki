@@ -11,7 +11,8 @@ h2. デモンストレーション (demonstration)
 ** Herokuでの動作デモは、 "クラウドユーザー研究会":http://cloud-mri.force.com/index のご協力のもとに行っています。
 
 h2. 連絡先 (contact)
--このソースコードリポジトリは、"田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
+
+このソースコードリポジトリは、"田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
 
 h2. 関連プロジェクト (related project)
 * "Next-L Enju Root":http://github.com/nabeta/enju_root/wiki
