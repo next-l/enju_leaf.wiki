@@ -19,6 +19,7 @@ $ cd enju_leaf
 $ cp config/database.yml.sample-pgsql config/database.yml
 $ cp config/devise.yml.sample config/devise.yml
 $ cp config/environments/production.rb.sample config/environments.production.rb
+$ cp config/configatron/production.rb.sample config/configatron/production.rb
 $ cp config/initializers/api_keys.rb.sample config/initializers/api_keys.rb
 $ cp config/initializers/secret_token.rb.sample config/initializers/secret_token.rb
 $ cp config/sunspot.yml.sample config/sunspot.yml
