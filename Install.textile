@@ -53,6 +53,12 @@ $ rake sunspot:solr:start RAILS_ENV=production
 $ rake db:seed RAILS_ENV=production
 </pre>
 
+定時に実行される処理(cronタスク)を登録します。
+
+<pre>
+$ whenever --update-crontab
+</pre>
+
 Webサーバと非同期処理用サーバを起動します。
 
 <pre>
