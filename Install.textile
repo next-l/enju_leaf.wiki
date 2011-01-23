@@ -38,7 +38,7 @@ $ bundle
 
 h3. PostgreSQL
 
-Copy config/database.yml.sample-pgsql to config/database.yml, then edit "username""password" at the line 10, 11 ,37 ,38, 43, 44.
+Edit config/database.yml at the line 10, 11 ,37 ,38, 43, 44.
 
 <pre>
     production:
@@ -70,7 +70,7 @@ skip-character-set-client-handshake
 default-storage-engine = innodb
 </pre>
 
-Copy config/database.yml.sample-mysql to config/database.yml and edit "username""password""socket" at the line 17-20, line 30-32, line 37-39.
+Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
 
 <pre>
     production:
