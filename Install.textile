@@ -1,6 +1,6 @@
-h1. How to install Next-L Enju Leaf
+h1. インストール / How to install Next-L Enju Leaf
 
-h2. Requirement
+h2. 必要なもの / Requirement
 
 * Ruby
 ** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2010.02 (recommended)
@@ -10,11 +10,18 @@ h2. Requirement
 * Java SE 6
 * PostgreSQL >8.3 (recommended) / MySQL >5.0
 
-h2. Setup
+h2. セットアップ / Setup
+
+Railsをインストールし、ソースコードを取得します。
 
 <pre>
 $ gem install rails
-$ git clone git://github.com/nabeta/enju_leaf.git 
+$ git clone git://github.com/nabeta/enju_leaf.git
+</pre>
+
+初期設定ファイルをコピーします。
+
+<pre>
 $ cd enju_leaf
 $ cp config/database.yml.sample-pgsql config/database.yml
 $ cp config/initializers/devise.yml.sample config/initializers/devise.yml
@@ -24,13 +31,35 @@ $ cp config/initializers/api_keys.rb.sample config/initializers/api_keys.rb
 $ cp config/initializers/secret_token.rb.sample config/initializers/secret_token.rb
 $ cp config/sunspot.yml.sample config/sunspot.yml
 $ cp db/seeds.sample db/seeds.rb
+</pre>
+
+必要なライブラリをインストールし、データベースの作成を行います。
+
+<pre>
 $ bundle install
 $ rake db:create:all
 $ rake db:migrate RAILS_ENV=production
+</pre>
+
+検索サーバを起動します。
+
+<pre>
 $ rake sunspot:solr:start RAILS_ENV=production
+</pre>
+
+初期データを登録します。
+
+<pre>
 $ rake db:seed RAILS_ENV=production
+</pre>
+
+Webサーバと非同期処理用サーバを起動します。
+
+<pre>
 $ RAILS_ENV=production script/delayed_job start
 $ rails server -e production
 </pre>
+
+Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
 
 Go to http://localhost:3000/ with your web browser. The default account is "admin" with the password "adminpassword".
