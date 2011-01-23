@@ -9,6 +9,8 @@ h2. 必要なもの / Requirement
 * Ruby on Rails 3.0
 * Java SE 6
 * PostgreSQL >8.3 (推奨 / recommended) / MySQL >5.0
+* "memcached":http://www.danga.com/memcached/
+* "ImageMagick":http://www.imagemagick.org/script/index.php
 
 h2. セットアップ / Setup
 
@@ -41,6 +43,28 @@ $ rake db:create:all
 $ rake db:migrate RAILS_ENV=production
 </pre>
 
+設定ファイルにランダムな文字列を登録します。
+
+<pre>
+$ rake secret # generate a secret code
+$ vi config/initializers/devise.rb
+</pre>
+
+<pre>
+# line 41. replace 'your pepper' with your secret code
+config.pepper = 'your pepper'
+</pre>
+
+<pre>
+$ rake secret # generate a secret code
+$ vi config/initializers/secret_token.rb
+</pre>
+
+<pre>
+# line 7. replace 'your token' with your secret code
+EnjuLeaf::Application.config.secret_token = 'your token'
+</pre>
+
 検索サーバを起動します。
 
 <pre>
@@ -53,7 +77,18 @@ $ rake sunspot:solr:start RAILS_ENV=production
 $ rake db:seed RAILS_ENV=production
 </pre>
 
-定時に実行される処理(cronタスク)を登録します。
+定時に実行される処理(cronタスク)の設定ファイルを編集します。
+
+<pre>
+$ vi config/schedule.rb
+</pre>
+
+<pre>
+# line 22. change the path
+set :path, '/path/to/enju_leaf'
+</pre>
+
+処理を登録します。
 
 <pre>
 $ whenever --update-crontab
