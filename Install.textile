@@ -32,6 +32,7 @@ $ script/enju_setup pgsql # mysql, sqlite
 
 <pre>
 $ bundle
+</pre>
 
 データベースの設定を行います。
 
