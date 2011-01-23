@@ -28,10 +28,76 @@ $ cd enju_leaf
 $ script/enju_setup pgsql # mysql, sqlite
 </pre>
 
-必要なライブラリをインストールし、データベースの作成を行います。
+必要なライブラリをインストールします。
 
 <pre>
 $ bundle
+
+データベースの設定を行います。
+
+h3. PostgreSQL
+
+Copy config/database.yml.sample-pgsql to config/database.yml, then edit "username""password" at the line 10, 11 ,37 ,38, 43, 44.
+
+<pre>
+    production:
+      adapter: postgresql
+      database: enju_production
+      username: yourdbuser
+      password: yourdbpassword
+</pre>
+
+h3. MySQL
+
+In Gemfile:
+
+<pre>
+  #gem 'pg'
+  gem 'mysql'
+</pre>
+
+Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
+
+<pre>
+[mysql]
+default-character-set=utf8
+
+[mysqld]
+default-character-set=utf8
+character_set_server=utf8
+skip-character-set-client-handshake
+default-storage-engine = innodb
+</pre>
+
+Copy config/database.yml.sample-mysql to config/database.yml and edit "username""password""socket" at the line 17-20, line 30-32, line 37-39.
+
+<pre>
+    production:
+      adapter: mysql
+      database: enju_production
+      username: yourdbuser
+      password: yourdbpassworrd
+      socket: /var/run/mysqld/mysqld.sock
+</pre>
+
+To check the path to MySQL socket, run the following command.
+
+<pre>
+$ mysqladmin variables -u root -p yourdbpassword | grep socket
+</pre>
+
+h3. SQLite
+
+In Gemfile:
+
+<pre>
+  #gem 'pg'
+  gem 'sqlite3-ruby', :require => 'sqlite3'
+</pre>
+
+データベースを作成します。
+
+<pre>
 $ rake db:create:all
 $ rake db:migrate RAILS_ENV=production
 </pre>
