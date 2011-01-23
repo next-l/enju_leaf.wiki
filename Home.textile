@@ -10,6 +10,10 @@ h2. デモンストレーション (demonstration)
 * "http://enju.heroku.com/":http://enju.heroku.com/
 ** Herokuでの動作デモは、 "クラウドユーザー研究会":http://cloud-mri.force.com/index のご協力のもとに行っています。
 
+h2. インストール (install)
+
+"install":install を参照してください。
+
 h2. 連絡先 (contact)
 
 このソースコードリポジトリは、 "田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
