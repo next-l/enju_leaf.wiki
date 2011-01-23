@@ -31,7 +31,7 @@ $ script/enju_setup pgsql # mysql, sqlite
 必要なライブラリをインストールし、データベースの作成を行います。
 
 <pre>
-$ bundle install
+$ bundle
 $ rake db:create:all
 $ rake db:migrate RAILS_ENV=production
 </pre>
