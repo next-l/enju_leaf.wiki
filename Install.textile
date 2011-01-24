@@ -34,11 +34,14 @@ $ script/enju_setup pgsql # mysql, sqlite
 $ bundle
 </pre>
 
+***
+
 データベースの設定を行います。
 
 h3. PostgreSQL
 
-Edit config/database.yml at the line 10, 11 ,37 ,38, 43, 44.
+config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。
+Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
 <pre>
     production:
@@ -50,13 +53,15 @@ Edit config/database.yml at the line 10, 11 ,37 ,38, 43, 44.
 
 h3. MySQL
 
-In Gemfile:
+Gemfile を編集します。
+Edit Gemfile.
 
 <pre>
   #gem 'pg'
   gem 'mysql'
 </pre>
 
+MySQLの設定ファイルに以下の行がなければ追加します。
 Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
 
 <pre>
@@ -70,6 +75,7 @@ skip-character-set-client-handshake
 default-storage-engine = innodb
 </pre>
 
+config/database.yml の17-20, 30-32, 37-39行目を編集します。
 Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
 
 <pre>
@@ -81,6 +87,7 @@ Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
       socket: /var/run/mysqld/mysqld.sock
 </pre>
 
+MySQLのソケットの場所を確認するには、以下のコマンドを実行します。
 To check the path to MySQL socket, run the following command.
 
 <pre>
@@ -89,12 +96,15 @@ $ mysqladmin variables -u root -p yourdbpassword | grep socket
 
 h3. SQLite
 
-In Gemfile:
+Gemファイルを編集します。
+Edit Gemfile.
 
 <pre>
   #gem 'pg'
   gem 'sqlite3-ruby', :require => 'sqlite3'
 </pre>
+
+***
 
 データベースを作成します。
 
