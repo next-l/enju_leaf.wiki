@@ -12,7 +12,7 @@ h2. デモンストレーション (demonstration)
 
 h2. インストール (install)
 
-[[Install]] を参照してください。
+[[Install]] と [[Update]] を参照してください。
 
 h2. 連絡先 (contact)
 
