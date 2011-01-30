@@ -16,8 +16,10 @@ h3. サーバ側
 
 h3. クライアント側
 
-* Internet Explorer 9 (beta)
-* Firefox 4 (beta)
+* Internet Explorer 8
+** バーコード印刷には Internet Explorer 9 が必要
+* Firefox 3.6
+** バーコード印刷には Firefox 4 が必要
 * Safari 5
 * Opera 11
 
