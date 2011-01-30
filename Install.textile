@@ -2,6 +2,8 @@ h1. インストール / How to install Next-L Enju Leaf
 
 h2. 必要なもの / Requirement
 
+h3. サーバ側
+
 * Ruby
 ** Ruby 1.9.2  (推奨 / recommended)
 ** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2010.02
@@ -11,6 +13,13 @@ h2. 必要なもの / Requirement
 * PostgreSQL >8.3 (推奨 / recommended) / MySQL >5.0
 * "memcached":http://www.danga.com/memcached/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
+
+h3. クライアント側
+
+* Internet Explorer 9 (beta)
+* Firefox 4 (beta)
+* Safari 5
+* Opera 11
 
 h2. セットアップ / Setup
 
