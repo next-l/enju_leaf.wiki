@@ -6,7 +6,7 @@ h3. サーバ側
 
 * Ruby
 ** Ruby 1.9.2  (推奨 / recommended)
-** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2011.01
+** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2011.03
 ** -JRuby 1.5.1-
 * Ruby on Rails 3.0
 * Java SE 6
