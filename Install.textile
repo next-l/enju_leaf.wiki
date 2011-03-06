@@ -52,7 +52,7 @@ $ vi ~/.profile
 以下の行を最後の行に追加します。
 
 <pre>
-\[\[ -s "$HOME/.rvm/scripts/rvm" \]\] && source "$HOME/.rvm/scripts/rvm" 
+'['[ -s "$HOME/.rvm/scripts/rvm" ']'] && source "$HOME/.rvm/scripts/rvm" 
 </pre>
 
 変更を読み込み、Rubyをインストールします。
