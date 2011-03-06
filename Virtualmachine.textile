@@ -2,10 +2,9 @@ h1. 仮想マシン
 
 EnjuLeafインストール済みの仮想マシン(Ubuntu Server 10.10)を配布しています。
 
-* [[http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/]]
-
 h2. 用意するもの
 
+* "仮想マシンのイメージ":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/ （最新のものをダウンロードしてください）
 * "VMware Player":http://downloads.vmware.com/jp/d/info/desktop_downloads/vmware_player/3_0
 * "VMware Fusion":http://downloads.vmware.com/d/info/desktop_downloads/vmware_fusion_for_the_mac/3_0 (Mac)
 
