@@ -28,15 +28,15 @@ h2. セットアップ / Setup
 Railsをインストールし、ソースコードを取得します。
 
 <pre>
-$ gem install rails
+$ gem install bundler
 $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
 </pre>
 
-必要なライブラリをインストールします。
+初期設定ファイルをコピーします。
 
 <pre>
-$ bundle
+$ script/enju_setup pgsql # mysql, sqlite
 </pre>
 
 ***
@@ -61,10 +61,6 @@ Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 </pre>
 
 h3. MySQL
-
-<pre>
-$ cp config/database.yml.sample-mysql config/database.yml
-</pre>
 
 Gemfile を編集します。
 Edit Gemfile.
@@ -119,10 +115,10 @@ Edit Gemfile.
 
 ***
 
-初期設定ファイルをコピーします。
+必要なライブラリをインストールします。
 
 <pre>
-$ script/enju_setup
+$ bundle
 </pre>
 
 データベースを作成します。
