@@ -1,0 +1,35 @@
+h1. 仮想マシン
+
+EnjuLeafインストール済みの仮想マシン(Ubuntu Server 10.10)を配布しています。
+
+* http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/
+
+h2. 用意するもの
+
+* "VMware Player":http://downloads.vmware.com/jp/d/info/desktop_downloads/vmware_player/3_0
+* "VMware Fusion":http://downloads.vmware.com/d/info/desktop_downloads/vmware_fusion_for_the_mac/3_0 (Mac)
+
+h2. 使用方法
+
+* ダウンロードしたファイルを展開し、enju_ubuntu.vmwarevm を開いて仮想マシンを起動します。
+* 仮想マシンが起動したら、コンソールにログインします。ユーザ名はenju, パスワードはenjupasswordです。
+* 以下のコマンドを実行してIPアドレスを確認します。
+
+<pre>
+$ /sbin/ifconfig
+</pre>
+
+* 上記で確認したIPアドレスを、Webブラウザーのアドレス欄に入力してください。しばらくたつとEnjuが起動します。
+* Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。コンソールにログインするときのものと異なるので注意してください。
+
+h2. Enjuの更新
+
+以下の手順で行ってください。
+
+<pre>
+$ cd enju_leaf
+$ git pull
+$ bundle update
+$ rake db:migrate RAILS_ENV=production
+$ sudo /etc/init.d/apache2 restart
+</pre>
