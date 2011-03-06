@@ -42,6 +42,7 @@ h3. MacOSX
 
 <pre>
 $ sudo port install memcached ImageMagick w3m xpdf-tools
+</pre>
 
 PostgreSQLを使用する場合:
 <pre>
