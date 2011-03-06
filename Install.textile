@@ -53,6 +53,7 @@ $ sudo port load postgresql90-server
 </pre>
 
 MySQLを使用する場合:
+
 <pre>
 $ sudo port install mysql5-server
 $ sudo -u _mysql mysql_install_db5
