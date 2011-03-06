@@ -25,7 +25,7 @@ h3. クライアント側
 
 h2. セットアップ / Setup
 
-Debian / Ubuntu
+h3. Debian / Ubuntu
 
 <pre>
 $ sudo apt-get install memcached imagemagick w3m xpdf xlhtml ppthtml \
@@ -49,11 +49,23 @@ $ port install postgresql90-server memcached ImageMagick w3m xpdf-tools
 $ vi ~/.profile
 </pre>
 
+以下の行を探して編集します。
+
+<pre>
+# 編集前
+# export PATH=/opt/local/bin:/opt/local/sbin:$PATH
+
+# 編集後
+export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql90/bin:/opt/local/lib/mysql5/bin:$PATH
+</pre>
+
 以下の行を最後の行に追加します。
 
 <pre>
 '[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm" 
 </pre>
+
+***
 
 変更を読み込み、Rubyをインストールします。
 
