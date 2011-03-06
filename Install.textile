@@ -42,8 +42,21 @@ h3. MacOSX
 
 <pre>
 $ sudo port install memcached ImageMagick w3m xpdf-tools
-$ sudo port install postgresql90-server # PostgreSQLを使用する場合
-$ sudo port install mysql5-server # MySQLを使用する場合
+
+PostgreSQLを使用する場合:
+<pre>
+$ sudo port install postgresql90-server
+$ sudo mkdir -p /opt/local/var/db/postgresql90/defaultdb
+$ sudo chown postgres:postgres /opt/local/var/db/postgresql90/defaultdb
+$ sudo su postgres -c '/opt/local/lib/postgresql90/bin/initdb -D /opt/local/var/db/postgresql90/defaultdb'
+$ sudo port load postgresql90-server
+</pre>
+
+MySQLを使用する場合:
+<pre>
+$ sudo port install mysql5-server
+$ sudo -u _mysql mysql_install_db5
+$ sudo port load mysql5-server
 </pre>
 
 ~/.profile を開き、
