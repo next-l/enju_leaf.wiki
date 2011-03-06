@@ -36,10 +36,10 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 $ bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
 </pre>
 
-~/.bashrc を開き、
+~/.profile を開き、
 
 <pre>
-$ vi ~/.bashrc
+$ vi ~/.profile
 </pre>
 
 以下の行を最後の行に追加します。
@@ -51,7 +51,7 @@ $ vi ~/.bashrc
 変更を読み込み、Rubyをインストールします。
 
 <pre>
-$ source ~/.bashrc
+$ source ~/.profile
 $ rvm install 1.9.2
 $ rvm use 1.9.2 --default
 </pre>
