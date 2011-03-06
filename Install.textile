@@ -45,10 +45,6 @@ $ script/enju_setup pgsql # mysql, sqlite
 
 h3. PostgreSQL
 
-<pre>
-$ cp config/database.yml.sample-pgsql config/database.yml
-</pre>
-
 config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。
 Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
