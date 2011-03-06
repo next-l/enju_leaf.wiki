@@ -83,6 +83,12 @@ $ script/enju_setup pgsql # mysql, sqlite
 
 h3. PostgreSQL
 
+PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
+
+<pre>
+$ sudo su postgres -c createuser yourdbuser -P yourdbpassword
+</pre>
+
 config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。
 Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
