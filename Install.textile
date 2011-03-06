@@ -28,13 +28,20 @@ h2. セットアップ / Setup
 Debian / Ubuntu
 
 <pre>
-$ sudo apt-get install build-essential bison openssl \
+$ sudo apt-get install memcached imagemagick w3m xpdf xlhtml ppthtml \
+ build-essential bison openssl \
  libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev \
  libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 $ bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
 </pre>
+
+h3. MacOSX
+
+"Xcode":http://developer.apple.com/technologies/xcode.html と "MacPorts":http://www.macports.org/ をインストールした後、以下のコマンドを実行します。
+
+$ port install postgresql90-server memcached ImageMagick w3m xpdf-tools
 
 ~/.profile を開き、
 
