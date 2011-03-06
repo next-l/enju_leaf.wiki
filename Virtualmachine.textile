@@ -26,9 +26,10 @@ h2. 使用方法
 -l localhost
 </pre>
 
-** Webサーバを再起動してください。
+** memcachedとWebサーバを再起動してください。
 
 <pre>
+$ sudo /etc/init.d/memcached restart
 $ sudo /etc/init.d/apache2 restart
 </pre>
 
