@@ -1,5 +1,7 @@
 h1. インストール / How to install Next-L Enju Leaf
 
+お急ぎの方は、[[VirtualMachine]]をお試しください。
+
 h2. 必要なもの / Requirement
 
 h3. サーバ側
