@@ -12,29 +12,6 @@ h2. 使用方法
 
 * ダウンロードしたファイルを展開し、enju_ubuntu.vmwarevm を開いて仮想マシンを起動します。
 * 仮想マシンが起動したら、コンソールにログインします。ユーザ名はenju, パスワードはenjupasswordです。
-
----
-
-* 2011年3月4日版の仮想マシンは、memcachedがIPv4でのみ起動しているため、Enjuが正常に動作しません。以下の手順を行ってください。
-
-/etc/memcached.conf の35行目を以下のように変更してください。
-
-<pre>
-# 変更前
--l 127.0.0.1
-# 変更後
--l localhost
-</pre>
-
-** memcachedとWebサーバを再起動してください。
-
-<pre>
-$ sudo /etc/init.d/memcached restart
-$ sudo /etc/init.d/apache2 restart
-</pre>
-
----
-
 * 以下のコマンドを実行してIPアドレスを確認します。
 
 <pre>
