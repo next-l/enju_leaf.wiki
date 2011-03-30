@@ -2,7 +2,7 @@
 
 <pre>
 $ cd enju_leaf
-$ git pull
+$ git pull origin 1.0
 $ bundle
 $ rake db:migrate RAILS_ENV=production
 </pre>
