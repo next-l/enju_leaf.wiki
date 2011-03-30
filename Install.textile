@@ -113,6 +113,7 @@ Railsをインストールし、ソースコードを取得します。
 $ gem install bundler
 $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
+$ git checkout 1.0
 </pre>
 
 初期設定ファイルをコピーします。
