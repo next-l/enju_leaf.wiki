@@ -219,16 +219,6 @@ $ rake db:migrate RAILS_ENV=production
 
 <pre>
 $ rake secret # generate a secret code
-$ vi config/initializers/devise.rb
-</pre>
-
-<pre>
-# line 41. replace 'your pepper' with your secret code
-config.pepper = 'your pepper'
-</pre>
-
-<pre>
-$ rake secret # generate a secret code
 $ vi config/initializers/secret_token.rb
 </pre>
 
