@@ -38,7 +38,7 @@ $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 </pre>
 
-h3. CentOS
+h3. CentOS / Scientific Linux
 
 <pre>
 $ sudo yum install w3m poppler-utils ImageMagick memcached \
