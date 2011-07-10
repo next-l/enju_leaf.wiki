@@ -30,7 +30,7 @@ h2. セットアップ / Setup
 h3. Debian / Ubuntu
 
 <pre>
-$ sudo apt-get install memcached imagemagick w3m xpdf xlhtml ppthtml \
+$ sudo apt-get install memcached imagemagick w3m poppler-utils xlhtml ppthtml \
  build-essential bison openssl \
  libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev \
  libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev
@@ -41,10 +41,11 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 h3. CentOS
 
 <pre>
-$ sudo yum install java-1.6.0-openjdk git
-$ sudo yum install libxslt-devel
+$ sudo yum install w3m xpdf poppler-utils ImageMagick memcached \
+ java-1.6.0-openjdk git gcc-c++ libxslt-devel curl-devel \
+ readline-devel libffi-devel
 $ sudo yum install postgresql-server postgresql-devel
-$ sudo yum install mysql-server 
+$ sudo yum install mysql-server mysql-devel
 </pre>
 
 h3. MacOSX
