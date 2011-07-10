@@ -38,6 +38,15 @@ $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 </pre>
 
+h3. CentOS
+
+<pre>
+$ sudo yum install java-1.6.0-openjdk git
+$ sudo yum install libxslt-devel
+$ sudo yum install postgresql-server postgresql-devel
+$ sudo yum install mysql-server 
+</pre>
+
 h3. MacOSX
 
 "Xcode":http://developer.apple.com/technologies/xcode.html と "MacPorts":http://www.macports.org/ をインストールした後、以下のコマンドを実行します。
