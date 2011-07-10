@@ -74,7 +74,7 @@ $ sudo -u _mysql mysql_install_db5
 $ sudo port load mysql5-server
 </pre>
 
-~/.profile を開き、
+~/.profile か ~/.bash_profile を開き、
 
 <pre>
 $ vi ~/.profile
@@ -98,7 +98,7 @@ Rubyをインストールします。ここではrvmを使用しています。
 $ bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
 </pre>
 
-~/.profile を開き、
+~/.profile か ~/.bash_profile を開き、
 
 <pre>
 $ vi ~/.profile
@@ -138,8 +138,6 @@ $ script/enju_setup pgsql # mysql, sqlite
 データベースの設定を行います。
 
 h3. PostgreSQL
-
-
 
 PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
 
