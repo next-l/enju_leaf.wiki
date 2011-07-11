@@ -44,8 +44,13 @@ h3. CentOS / Scientific Linux
 $ sudo yum install w3m poppler-utils ImageMagick memcached \
  java-1.6.0-openjdk git gcc-c++ libxslt-devel curl-devel \
  readline-devel libffi-devel
-$ sudo yum install postgresql-server postgresql-devel
-$ sudo yum install mysql-server mysql-devel
+$ sudo yum install postgresql-server postgresql-devel # PostgreSQLを使用する場合
+$ sudo service postgresql initdb # PostgreSQLを使用する場合
+$ sudo chkconfig postgresql on # PostgreSQLを使用する場合
+$ sudo service postgresql start # PostgreSQLを使用する場合
+$ sudo yum install mysql-server mysql-devel # MySQLを使用する場合
+$ sudo chkconfig mysqld on # MySQLを使用する場合
+$ sudo service mysqld start # MySQLを使用する場合
 </pre>
 
 h3. MacOSX
