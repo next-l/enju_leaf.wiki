@@ -100,7 +100,7 @@ export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql90/bin:/opt/
 Rubyをインストールします。ここではrvmを使用しています。
 
 <pre>
-$ bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
+$ bash < <( curl https://rvm.beginrescueend.com/releases/rvm-install-head )
 </pre>
 
 ~/.profile か ~/.bash_profile を開き、
