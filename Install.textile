@@ -31,7 +31,7 @@ h3. Debian / Ubuntu
 
 <pre>
 $ sudo apt-get install memcached imagemagick w3m poppler-utils xlhtml ppthtml \
- build-essential bison openssl \
+ build-essential bison openssl openjdk-6-jre-headless \
  libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev \
  libsqlite3-0 libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
