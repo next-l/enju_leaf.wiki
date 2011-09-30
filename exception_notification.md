@@ -1,3 +1,5 @@
+# エラー通知
+
 エラー通知の設定方法です。
 
 * config/application.rb
