@@ -96,6 +96,8 @@ export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql91/bin:/opt/
 
 ***
 
+h3. Rubyのインストール
+
 Rubyがインストールされているかどうかを確認します。
 
 <pre>
