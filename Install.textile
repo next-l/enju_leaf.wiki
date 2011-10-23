@@ -105,6 +105,7 @@ $ which ruby
 </pre>
 
 以下のように実行結果が返ってきたら、Rubyがインストールされています。
+
 <pre>
 /usr/bin/ruby
 </pre>
