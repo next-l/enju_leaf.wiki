@@ -28,6 +28,7 @@ h2. セットアップ / Setup
 h3. Debian / Ubuntu
 
 <pre>
+$ sudo apt-get install ruby1.9.1-dev
 $ sudo apt-get install memcached imagemagick w3m poppler-utils xlhtml ppthtml \
  build-essential bison openssl openjdk-6-jre-headless \
  libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev \
@@ -62,10 +63,10 @@ $ sudo port install memcached ImageMagick w3m xpdf-tools
 PostgreSQLを使用する場合:
 
 <pre>
-$ sudo port install postgresql90-server
-$ sudo mkdir -p /opt/local/var/db/postgresql90/defaultdb
-$ sudo chown postgres:postgres /opt/local/var/db/postgresql90/defaultdb
-$ sudo su postgres -c '/opt/local/lib/postgresql90/bin/initdb -D /opt/local/var/db/postgresql90/defaultdb'
+$ sudo port install postgresql91-server
+$ sudo mkdir -p /opt/local/var/db/postgresql91/defaultdb
+$ sudo chown postgres:postgres /opt/local/var/db/postgresql91/defaultdb
+$ sudo su postgres -c '/opt/local/lib/postgresql91/bin/initdb -D /opt/local/var/db/postgresql91/defaultdb'
 $ sudo port load postgresql90-server
 </pre>
 
@@ -90,12 +91,23 @@ $ vi ~/.profile
 # export PATH=/opt/local/bin:/opt/local/sbin:$PATH
 
 # 編集後
-export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql90/bin:/opt/local/lib/mysql5/bin:$PATH
+export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql91/bin:/opt/local/lib/mysql5/bin:$PATH
 </pre>
 
 ***
 
-Rubyをインストールします。ここではrvmを使用しています。
+Rubyがインストールされているかどうかを確認します。
+
+<pre>
+$ which ruby
+</pre>
+
+以下のように実行結果が返ってきたら、Rubyがインストールされています。
+<pre>
+/usr/bin/ruby
+</pre>
+
+もしRubyがインストールされていない場合は、Rubyをインストールします。ここではrvmを使用しています。
 
 <pre>
 $ bash < <(curl -s https://rvm.beginrescueend.com/install/rvm)
