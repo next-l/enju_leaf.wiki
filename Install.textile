@@ -96,8 +96,6 @@ export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql91/bin:/opt/
 
 ***
 
-h3. Rubyのインストール
-
 Rubyがインストールされているかどうかを確認します。
 
 <pre>
@@ -136,7 +134,7 @@ $ rvm install 1.9.2
 $ rvm use 1.9.2 --default
 </pre>
 
-Railsをインストールし、ソースコードを取得します。
+Next-L Enjuのソースコードを取得します。
 
 <pre>
 $ gem install bundler
