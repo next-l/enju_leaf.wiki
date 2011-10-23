@@ -1,6 +1,6 @@
 h1. 仮想マシン
 
-EnjuLeafインストール済みの仮想マシン(Ubuntu Server 11.10)を配布しています。
+EnjuLeafインストール済みの仮想マシン(Ubuntu Server 11.10 64bit)を配布しています。
 
 h2. 用意するもの
 
