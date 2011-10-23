@@ -6,7 +6,7 @@ h2. 用意するもの
 
 * "仮想マシンのイメージ":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/ （最新のものをダウンロードしてください）
 * "VMware Player":http://downloads.vmware.com/jp/d/info/desktop_end_user_computing/vmware_player/4_0 （Windows/Linux、無償）
-* "VMware Fusion":http://downloads.vmware.com/d/info/desktop_downloads/vmware_fusion_for_the_mac/3_0 （MacOSX、有償）
+* "VMware Fusion":http://downloads.vmware.com/d/info/desktop_end_user_computing/vmware_fusion/4_0 （MacOSX、有償）
 
 h2. 使用方法
 
