@@ -1,10 +1,10 @@
 h1. 仮想マシン
 
-EnjuLeafインストール済みの仮想マシン(Ubuntu Server 11.10 64bit)を配布しています。
+EnjuLeafインストール済みの仮想マシン(Ubuntu Server 11.10 32bit/64bit)を配布しています。
 
 h2. 用意するもの
 
-* "仮想マシンのイメージ":http://mwr.mediacom.keio.ac.jp/~tanabe/next-l/vm/ （最新のものをダウンロードしてください）
+* "仮想マシンのイメージ":http://www.next-l.jp/download/vm/ （最新のものをダウンロードしてください）
 * "VMware Player":http://downloads.vmware.com/jp/d/info/desktop_end_user_computing/vmware_player/4_0 （Windows/Linux、無償）
 * "VMware Fusion":http://downloads.vmware.com/d/info/desktop_end_user_computing/vmware_fusion/4_0 （MacOSX、有償）
 
