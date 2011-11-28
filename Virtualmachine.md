@@ -1,14 +1,14 @@
-h1. 仮想マシン
+# 仮想マシン
 
 EnjuLeafインストール済みの仮想マシン(Ubuntu Server 11.10 32bit/64bit)を配布しています。
 
-h2. 用意するもの
+## 用意するもの
 
-* "仮想マシンのイメージ":http://www.next-l.jp/download/vm/ （最新のものをダウンロードしてください）
-* "VMware Player":http://downloads.vmware.com/jp/d/info/desktop_end_user_computing/vmware_player/4_0 （Windows/Linux、無償）
-* "VMware Fusion":http://downloads.vmware.com/d/info/desktop_end_user_computing/vmware_fusion/4_0 （MacOSX、有償）
+* [仮想マシンのイメージ](http://www.next-l.jp/download/vm/) （最新のものをダウンロードしてください）
+* [VMware Player](http://downloads.vmware.com/jp/d/info/desktop_end_user_computing/vmware_player/4_0) （Windows/Linux、無償）
+* [VMware Fusion](http://downloads.vmware.com/d/info/desktop_end_user_computing/vmware_fusion/4_0) （MacOSX、有償）
 
-h2. 使用方法
+## 使用方法
 
 * ダウンロードしたファイルを展開し、enju_ubuntu.vmwarevm を開いて仮想マシンを起動します。
 * 仮想マシンが起動したら、VMware仮想マシンのコンソールにログインします。ユーザ名はenju, パスワードはenjupasswordです。
@@ -27,7 +27,7 @@ $ /sbin/ifconfig
 * 上記で確認したIPアドレスを、Webブラウザーのアドレス欄に入力してください。初回のアクセスには時間がかかります。
 * Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。コンソールにログインするときのものと異なるので注意してください。
 
-h2. Enjuの更新
+## Enjuの更新
 
 以下の手順で行ってください。
 
