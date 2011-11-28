@@ -7,4 +7,4 @@ $ bundle update
 $ rake db:migrate RAILS_ENV=production
 </pre>
 
-の後、Webサーバを再起動してください。
+の後、Webサーバを再起動してください。 Restart the web server.
