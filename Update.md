@@ -1,4 +1,4 @@
-# アップデート
+# アップデート (Update)
 
 <pre>
 $ cd enju_leaf
