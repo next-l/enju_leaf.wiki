@@ -109,7 +109,7 @@ $ which ruby
 もしRubyがインストールされていない場合は、Rubyをインストールします。ここではrvmを使用しています。
 
 <pre>
-$ bash < <(curl -s https://rvm.beginrescueend.com/install/rvm)
+$ bash < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer )
 </pre>
 
 ~/.profile か ~/.bash_profile を開き、
