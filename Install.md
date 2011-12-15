@@ -161,7 +161,7 @@ PostgreSQLのユーザを追加します。以下の例では、ユーザ名をy
 $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 </pre>
 
-config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。
+config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
 <pre>
@@ -196,7 +196,7 @@ skip-character-set-client-handshake
 default-storage-engine = innodb
 </pre>
 
-config/database.yml の17-20, 30-32, 37-39行目を編集します。
+config/database.yml の17-20, 30-32, 37-39行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
 
 <pre>
