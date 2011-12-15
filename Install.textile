@@ -27,6 +27,8 @@ h2. セットアップ / Setup
 
 h3. Debian / Ubuntu
 
+Ubuntuは11.10以降を推奨します。
+
 <pre>
 $ sudo apt-get install ruby1.9.1-dev
 $ sudo apt-get install memcached imagemagick w3m antiword poppler-utils xlhtml ppthtml \
