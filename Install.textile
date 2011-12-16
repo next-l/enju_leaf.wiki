@@ -134,6 +134,8 @@ $ rvm install 1.9.3
 $ rvm use 1.9.3 --default
 </pre>
 
+h2. enju leaf本体のインストール
+
 Next-L Enjuのソースコードを取得します。
 
 <pre>
@@ -143,10 +145,26 @@ $ cd enju_leaf
 $ git checkout 1.0
 </pre>
 
+(以下、特に断りのない限り、enju_leaf/以下での作業となります。)
+
 初期設定ファイルをコピーします。
 
+h3. PostgreSQL
+
 <pre>
-$ script/enju_setup pgsql # mysql, sqlite
+$ script/enju_setup pgsql
+</pre>
+
+h3. MySQL
+
+<pre>
+$ script/enju_setup mysql
+</pre>
+
+h3. SQLite
+
+<pre>
+$ script/enju_setup sqlite
 </pre>
 
 ***
@@ -158,7 +176,7 @@ h3. PostgreSQL
 PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
 
 <pre>
-$ sudo su postgres -c createuser yourdbuser -P yourdbpassword
+$ sudo su postgres -c createuser _yourdbuser_ -P _yourdbpassword_
 </pre>
 
 config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。コロン(:)の前には必ずスペースを入れてください。
