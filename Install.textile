@@ -211,7 +211,7 @@ Add the following lines in your MySQL configuration file (/etc/my.cnf) if not pr
 
 <pre>
 $ vi /etc/my.cnf ※OSや環境によって場所は異なります
-<pre>
+</pre>
 
 以下の行がなければ追加します
 
