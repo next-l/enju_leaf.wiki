@@ -194,17 +194,26 @@ h3. MySQL
 
 Gemfile を編集します。
 Edit Gemfile.
-gem 'pg'の行をコメントアウトして、gem 'mysql2'を追記してください。
 
 <pre>
 $ vi ./Gemfile
-(略)
+</pre>
+
+gem 'pg'の行をコメントアウトして、gem 'mysql2'を追記してください。
+
+<pre>
   #gem 'pg'
   gem 'mysql2'
 </pre>
 
-MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSによって異なります)に以下の行がなければ追加します。
+MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
 Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
+
+<pre>
+$ vi /etc/my.cnf ※OSや環境によって場所は異なります
+<pre>
+
+以下の行がなければ追加します
 
 <pre>
 [mysql]
@@ -243,7 +252,11 @@ Edit Gemfile.
 
 <pre>
 $ vi ./Gemfile
-(略)
+</pre>
+
+以下のように変更します。
+
+<pre>
   #gem 'pg'
   gem 'sqlite3-ruby', :require => 'sqlite3'
 </pre>
