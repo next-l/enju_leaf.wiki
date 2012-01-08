@@ -258,7 +258,7 @@ $ vi ./Gemfile
 
 <pre>
   #gem 'pg'
-  gem 'sqlite3-ruby', :require => 'sqlite3'
+  gem 'sqlite3'
 </pre>
 
 ***
