@@ -19,6 +19,7 @@ h4. 必須
 
 h4. 推奨
 * Solr > 3.5
+* "node.js":http://nodejs.org/
 
 h3. クライアント側
 
