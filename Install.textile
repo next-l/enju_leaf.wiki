@@ -18,7 +18,7 @@ h4. 必須
 * "ImageMagick":http://www.imagemagick.org/script/index.php
 
 h4. 推奨
-* Solr > 3.5
+* Solr > 3.5.0
 * "node.js":http://nodejs.org/
 
 h3. クライアント側
