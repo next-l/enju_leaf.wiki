@@ -6,6 +6,7 @@ h2. 必要なもの / Requirement
 
 h3. サーバ側
 
+h4. 必須
 * Ruby
 ** Ruby > 1.9.2  (推奨 / recommended)
 ** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2011.03
@@ -15,6 +16,9 @@ h3. サーバ側
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0
 * "memcached":http://www.danga.com/memcached/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
+
+h4. 推奨
+* Solr > 3.5
 
 h3. クライアント側
 
