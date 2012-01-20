@@ -14,7 +14,7 @@ h4. 必須
 * Ruby on Rails 3.1
 * Java SE 6
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0
-* "memcached":http://www.danga.com/memcached/
+* "memcached":http://memcached.org/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
 
 h4. 推奨
