@@ -46,7 +46,7 @@ h3. CentOS / Scientific Linux
 
 <pre>
 $ sudo yum install w3m poppler-utils ImageMagick memcached \
- java-1.6.0-openjdk git gcc-c++ libxslt-devel curl-devel \
+ git gcc-c++ libxslt-devel curl-devel \
  readline-devel libffi-devel
 $ sudo yum install postgresql-server postgresql-devel # PostgreSQLを使用する場合
 $ sudo service postgresql initdb # PostgreSQLを使用する場合
