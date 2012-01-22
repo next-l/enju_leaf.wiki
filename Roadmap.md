@@ -3,7 +3,7 @@
 ## Version 1.1 （2012年2月〜3月を予定）
 
 ### 本体
-* 動作にSolr 3.5以上を必要とする
+* 動作にSolr 3.5以上を必要とする。Solrのクエリパーサを、luceneからedismaxに変更する
 * Ruby on Railsを3.2系に更新
 * Ruby on RailsのAsset pipelineを有効にする
 * 編者の入力画面を、著者の入力画面に統合する。Realizeモデルは使用しない
