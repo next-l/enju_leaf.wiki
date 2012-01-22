@@ -7,5 +7,5 @@
 * Ruby on Railsを3.2系に更新
 * Ruby on RailsのAsset pipelineを有効にする
 * 編者の入力画面を、著者の入力画面に統合する。Realizeモデルは使用しない
-* TSVでの資料インポートについて、TSVのフォーマットを変更する
+* TSVでの資料インポートについて、TSVのフォーマットを変更する。具体的には、「著」「訳」「画」「編」「監修」を指定するためのフォーマットを追加する
 * 資料としてアップロードしたファイルからのテキスト抽出に、[Apache Tika](http://tika.apache.org/1.0/formats.html)を使用する 
