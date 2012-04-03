@@ -36,8 +36,8 @@ Ubuntuは11.10以降を推奨します。
 
 <pre>
 $ sudo apt-get install ruby1.9.1-dev
-$ sudo apt-get install memcached imagemagick w3m antiword poppler-utils xlhtml ppthtml \
- openjdk-6-jre-headless curl git libxslt-dev build-essential
+$ sudo apt-get install memcached imagemagick \
+ openjdk-6-jre-headless curl git libxslt-dev build-essential nodes
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 </pre>
@@ -45,7 +45,7 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 h3. CentOS / Scientific Linux
 
 <pre>
-$ sudo yum install w3m poppler-utils ImageMagick memcached \
+$ sudo yum install ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel \
  readline-devel libffi-devel
 $ sudo yum install postgresql-server postgresql-devel # PostgreSQLを使用する場合
