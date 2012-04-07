@@ -9,8 +9,7 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 
 h2. デモンストレーション (demonstration)
 * "http://enju2.slis.keio.ac.jp/":http://enju2.slis.keio.ac.jp/
-* "http://enju.heroku.com/":http://enju.heroku.com/
-** Herokuでの動作デモは、 "クラウドユーザー研究会":http://cloud-mri.force.com/index のご協力のもとに行っています。
+* "http://enju.herokuapp.com/":http://enju.herokuapp.com/
 
 h2. インストール (install)
 
