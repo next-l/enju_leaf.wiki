@@ -17,12 +17,4 @@
 
 ## Version 1.2 以降 （リリース日未定）
 
-### 本体
-* Ruby on Rails 4.0系で動作
-
-### 貸出・返却
-* SIP2対応
- * サーバも用意
-* NCIP対応
-* オフライン貸出
-* SPARQLでの検索に対応。[Fuseki](http://incubator.apache.org/jena/documentation/serving_data/)の利用を想定
+[IssuesのMilestone](https://github.com/nabeta/enju_leaf/issues?sort=created&direction=desc&state=open&page=1&milestone=2)を参照のこと。
