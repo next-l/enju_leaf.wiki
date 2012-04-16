@@ -24,3 +24,4 @@
  * サーバも用意
 * NCIP対応
 * オフライン貸出
+* SPARQLでの検索に対応。[Fuseki](http://incubator.apache.org/jena/documentation/serving_data/)の利用を想定
