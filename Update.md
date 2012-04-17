@@ -25,7 +25,13 @@ $ cp -a public public_orig
 config.assets.enabled = true
 </pre>
 
-4. CSS・JavaScript・画像ファイルのキャッシュを作成します。
+4. config/environments/production.rb を更新します。メールの送信設定などに変更を加えている場合、コピー後の production.rb に改めて追加します。
+<pre>
+$ cp config/environments/production.rb config/environments/production.rb.orig
+$ cp config/environments/production.rb.sample config/environments/production.rb
+</pre>
+
+5. CSS・JavaScript・画像ファイルのキャッシュを作成します。
 <pre>
 $ rake assets:precompile
 </pre>
