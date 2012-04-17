@@ -16,19 +16,16 @@ $ rake db:migrate RAILS_ENV=production
 1. [node.js](http://nodejs.org/)をインストールします。
 
 2. publicディレクトリのバックアップを必要に応じて取ります。
-
 <pre>
 $ cp -a public public_orig
 </pre>
 
 3. config/application.rb の config.assets.enabled を false から true に変更します。
-
 <pre>
 config.assets.enabled = true
 </pre>
 
 4. CSS・JavaScript・画像ファイルのキャッシュを作成します。
-
 <pre>
 $ rake assets:precompile
 </pre>
