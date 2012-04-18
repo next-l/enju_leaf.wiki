@@ -16,10 +16,10 @@ h4. 必須
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0
 * "memcached":http://memcached.org/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
-
-h4. 推奨 （1.1以降必須になります）
-* Solr > 3.5.0
 * "node.js":http://nodejs.org/
+
+h4. 推奨 （1.0.5以降必須になります）
+* Solr > 3.5.0
 
 h3. クライアント側
 
