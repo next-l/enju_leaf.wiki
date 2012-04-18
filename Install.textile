@@ -9,7 +9,7 @@ h3. サーバ側
 h4. 必須
 * Ruby
 ** Ruby > 1.9.2  (推奨 / recommended)
-** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2011.03
+** Ruby 1.8.7, Ruby Enterprise Edition 1.8.7-2012.01 (非推奨 / deprecated)
 ** JRuby 1.6 (実験的 / experimental)
 * Ruby on Rails 3.1
 * Java SE 6
