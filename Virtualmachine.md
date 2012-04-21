@@ -1,6 +1,8 @@
+※詳細な手順書は http://enju.github.com/manual/enju_install_vm.html をご覧ください。
+
 # 仮想マシン
 
-EnjuLeafインストール済みの仮想マシン(Ubuntu Server 11.10 32bit/64bit)を配布しています。
+Enju Leafインストール済みの仮想マシン(Ubuntu Server 11.10 32bit/64bit)を配布しています。
 
 ## 用意するもの
 
