@@ -1,3 +1,5 @@
+※詳細な手順書は http://enju.github.com/manual/enju_setup.html をご覧ください。
+
 業務を行うために必要な初期設定です。
 
 h2. 図書館の名前の設定
