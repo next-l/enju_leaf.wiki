@@ -31,7 +31,7 @@ $ cp config/environments/production.rb config/environments/production.rb.orig
 $ cp config/environments/production.rb.sample config/environments/production.rb
 </pre>
 
-5. CSS・JavaScript・画像ファイルのキャッシュを作成します。
+5. 配信用のCSS・JavaScript・画像ファイルを作成します。
 <pre>
 $ rake assets:precompile
 </pre>
