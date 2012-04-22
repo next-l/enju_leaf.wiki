@@ -42,7 +42,6 @@ $ rake enju:update:to_1_0_5_rc2 RAILS_ENV=production
 </pre>
 
 7. 定時に実行される処理(cronタスク)を再設定します。
-
 <pre>
 $ cp config/schedule.rb.sample config/schedule.rb
 $ vi config/schedule.rb
