@@ -41,3 +41,17 @@ $ rake assets:precompile
 $ rake enju:update:to_1_0_5_rc2 RAILS_ENV=production
 </pre>
 
+7. 定時に実行される処理(cronタスク)を再設定します。
+
+<pre>
+$ cp config/schedule.rb.sample config/schedule.rb
+$ vi config/schedule.rb
+</pre>
+<pre>
+# line 22. change the path
+# eg. set :path, '/home/nabeta/enju_leaf'
+set :path, '/path/to/enju_leaf'
+</pre>
+<pre>
+$ whenever --update-crontab
+</pre>
