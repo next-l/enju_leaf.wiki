@@ -36,3 +36,8 @@ $ cp config/environments/production.rb.sample config/environments/production.rb
 $ rake assets:precompile
 </pre>
 
+6. アップデート用のスクリプトを実行します。
+<pre>
+$ rake enju:update:to_1_0_5_rc2 RAILS_ENV=production
+</pre>
+
