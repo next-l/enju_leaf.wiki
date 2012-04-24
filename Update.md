@@ -38,7 +38,7 @@ $ rake assets:precompile
 
 6. アップデート用のスクリプトを実行します。
 <pre>
-$ rake enju:update:to_1_0_5_rc2 RAILS_ENV=production
+$ rake enju:update:to_1_0_5 RAILS_ENV=production
 </pre>
 
 7. 定時に実行される処理(cronタスク)を再設定します。
