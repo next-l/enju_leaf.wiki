@@ -62,7 +62,7 @@ h3. MacOSX
 "Xcode":http://developer.apple.com/xcode/ と "Homebrew":http://mxcl.github.com/homebrew/ をインストールした後、以下のコマンドを実行します。
 
 <pre>
-$ brew install ruby memcached imagemagick
+$ brew install ruby memcached imagemagick node
 </pre>
 
 PostgreSQLを使用する場合:
@@ -111,32 +111,6 @@ $ which ruby
 
 <pre>
 /usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
-</pre>
-
-もしRubyがインストールされていない場合は、Rubyをインストールします。ここではrvmを使用しています。
-
-<pre>
-$ bash < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer )
-</pre>
-
-~/.profile か ~/.bash_profile を開き、
-
-<pre>
-$ vi ~/.profile
-</pre>
-
-以下の行を最後の行に追加します。
-
-<pre>
-'[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm" 
-</pre>
-
-変更を読み込み、Rubyをインストールします。
-
-<pre>
-$ source ~/.profile
-$ rvm install 1.9.3
-$ rvm use 1.9.3 --default
 </pre>
 
 h2. Enju Leaf本体のインストール
