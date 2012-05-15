@@ -59,28 +59,31 @@ $ sudo service mysqld start # MySQLを使用する場合
 
 h3. MacOSX
 
-"Xcode":http://developer.apple.com/xcode/ と "MacPorts":http://www.macports.org/ をインストールした後、以下のコマンドを実行します。
+"Xcode":http://developer.apple.com/xcode/ と "Homebrew":http://mxcl.github.com/homebrew/ をインストールした後、以下のコマンドを実行します。
 
 <pre>
-$ sudo port install memcached ImageMagick w3m xpdf-tools
+$ brew install ruby memcached imagemagick
 </pre>
 
 PostgreSQLを使用する場合:
 
 <pre>
-$ sudo port install postgresql91-server
-$ sudo mkdir -p /opt/local/var/db/postgresql91/defaultdb
-$ sudo chown postgres:postgres /opt/local/var/db/postgresql91/defaultdb
-$ sudo su postgres -c '/opt/local/lib/postgresql91/bin/initdb -D /opt/local/var/db/postgresql91/defaultdb'
-$ sudo port load postgresql90-server
+$ brew install postgresql
+$ initdb /usr/local/var/postgres
+$ mkdir -p ~/Library/LaunchAgents
+$ cp /usr/local/Cellar/postgresql/9.1.3/homebrew.mxcl.postgresql.plist ~/Library/LaunchAgents/
+$ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 </pre>
 
 MySQLを使用する場合:
 
 <pre>
-$ sudo port install mysql5-server
-$ sudo -u _mysql mysql_install_db5
-$ sudo port load mysql5-server
+$ brew install mysql
+$ unset TMPDIR
+$ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
+$ mkdir -p ~/Library/LaunchAgents
+$ cp /usr/local/Cellar/mysql/5.5.20/homebrew.mxcl.mysql.plist ~/Library/LaunchAgents/
+$ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
 </pre>
 
 ~/.profile か ~/.bash_profile を開き、
@@ -89,14 +92,11 @@ $ sudo port load mysql5-server
 $ vi ~/.profile
 </pre>
 
-以下の行を探して編集します。
+以下の行を追加します。
 
 <pre>
-# 編集前
-# export PATH=/opt/local/bin:/opt/local/sbin:$PATH
-
 # 編集後
-export PATH=/opt/local/bin:/opt/local/sbin:/opt/local/lib/postgresql91/bin:/opt/local/lib/mysql5/bin:$PATH
+export PATH=/usr/local/bin:$PATH
 </pre>
 
 ***
@@ -110,7 +110,7 @@ $ which ruby
 以下のように実行結果が返ってきたら、Rubyがインストールされています。
 
 <pre>
-/usr/bin/ruby
+/usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
 </pre>
 
 もしRubyがインストールされていない場合は、Rubyをインストールします。ここではrvmを使用しています。
