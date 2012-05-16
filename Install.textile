@@ -32,7 +32,7 @@ h2. セットアップ / Setup
 
 h3. Debian / Ubuntu
 
-Ubuntuは11.10以降を推奨します。
+Ubuntuは12.04以降を推奨します。
 
 <pre>
 $ sudo apt-get install ruby1.9.1-dev
