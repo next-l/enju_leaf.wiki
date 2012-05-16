@@ -275,10 +275,11 @@ EnjuLeaf::Application.config.secret_token = 'your token'
 $ rake sunspot:solr:start RAILS_ENV=production
 </pre>
 
-初期データを登録します。
+初期データを登録します。また、JavaScriptとCSSのキャッシュを作成します。
 
 <pre>
 $ rake db:seed RAILS_ENV=production
+$ rake assets:precompile
 </pre>
 
 定時に実行される処理(cronタスク)の設定ファイルを編集します。
