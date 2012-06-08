@@ -45,9 +45,13 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 h3. CentOS / Scientific Linux
 
 <pre>
+$ wget http://ftp.riken.jp/Linux/ fedora/epel/6/i386/epel-release-6-7.noarch.rpm
+$ sudo rpm -ivh epel-release-6-7.noarch.rpm
+$ wget http://yum.postgresql.org/9.1/redhat/rhel-6-x86_64/pgdg-centos91-9.1-4.noarch.rpm
+$ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
 $ sudo yum install ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel \
- readline-devel libffi-devel
+ readline-devel libffi-devel make
 $ sudo yum install postgresql-server postgresql-devel # PostgreSQLを使用する場合
 $ sudo service postgresql initdb # PostgreSQLを使用する場合
 $ sudo chkconfig postgresql on # PostgreSQLを使用する場合
@@ -112,6 +116,8 @@ $ which ruby
 <pre>
 /usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
 </pre>
+
+インストールされていない場合、"rbenv":https://github.com/sstephenson/rbenv と "ruby-build":https://github.com/sstephenson/ruby-build を使用してインストールしてください。
 
 h2. Enju Leaf本体のインストール
 
