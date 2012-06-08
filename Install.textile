@@ -52,7 +52,7 @@ $ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
 $ sudo yum install ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel \
  readline-devel libffi-devel make
-$ sudo yum install postgresql-server postgresql-devel # PostgreSQLを使用する場合
+$ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
 $ sudo service postgresql initdb # PostgreSQLを使用する場合
 $ sudo chkconfig postgresql on # PostgreSQLを使用する場合
 $ sudo service postgresql start # PostgreSQLを使用する場合
