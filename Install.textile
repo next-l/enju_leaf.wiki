@@ -49,9 +49,11 @@ $ wget http://ftp.riken.jp/Linux/ fedora/epel/6/i386/epel-release-6-7.noarch.rpm
 $ sudo rpm -ivh epel-release-6-7.noarch.rpm
 $ wget http://yum.postgresql.org/9.1/redhat/rhel-6-x86_64/pgdg-centos91-9.1-4.noarch.rpm
 $ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
+% wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
+% yum install nodejs-stable-release.noarch.rpm
 $ sudo yum install ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel \
- readline-devel libffi-devel make
+ readline-devel libffi-devel make nodejs
 $ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
 $ sudo service postgresql initdb # PostgreSQLを使用する場合
 $ sudo chkconfig postgresql on # PostgreSQLを使用する場合
