@@ -117,7 +117,7 @@ $ which ruby
 /usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
 </pre>
 
-インストールされていない場合、"rbenv":https://github.com/sstephenson/rbenv と "ruby-build":https://github.com/sstephenson/ruby-build を使用してインストールしてください。
+Rubyがインストールされておらず、またお使いのOSのパッケージに存在しない場合、 "rbenv":https://github.com/sstephenson/rbenv と "ruby-build":https://github.com/sstephenson/ruby-build を使用してインストールしてください。バージョンは1.9.3を強く推奨します。
 
 h2. Enju Leaf本体のインストール
 
