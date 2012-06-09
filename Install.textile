@@ -51,13 +51,13 @@ $ wget http://yum.postgresql.org/9.1/redhat/rhel-6-x86_64/pgdg-centos91-9.1-4.no
 $ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
 % wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
 % yum install nodejs-stable-release.noarch.rpm
-$ sudo yum install ImageMagick memcached \
- git gcc-c++ libxslt-devel curl-devel \
- readline-devel libffi-devel make nodejs
+$ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
+ git gcc-c++ libxslt-devel curl-devel openssl-devel \
+ readline-devel libffi-devel make nodejs zlib-devel
 $ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
-$ sudo service postgresql initdb # PostgreSQLを使用する場合
-$ sudo chkconfig postgresql on # PostgreSQLを使用する場合
-$ sudo service postgresql start # PostgreSQLを使用する場合
+$ sudo service postgresql-9.1 initdb # PostgreSQLを使用する場合
+$ sudo chkconfig postgresql-9.1 on # PostgreSQLを使用する場合
+$ sudo service postgresql-9.1 start # PostgreSQLを使用する場合
 $ sudo yum install mysql-server mysql-devel # MySQLを使用する場合
 $ sudo chkconfig mysqld on # MySQLを使用する場合
 $ sudo service mysqld start # MySQLを使用する場合
