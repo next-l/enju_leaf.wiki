@@ -52,7 +52,7 @@ $ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
 % wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
 % yum install nodejs-stable-release.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
- git gcc-c++ libxslt-devel curl-devel openssl-devel \
+ git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make nodejs zlib-devel
 $ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
 $ sudo service postgresql-9.1 initdb # PostgreSQLを使用する場合
