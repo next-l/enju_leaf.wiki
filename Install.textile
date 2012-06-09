@@ -61,6 +61,8 @@ $ sudo service postgresql-9.1 start # PostgreSQLを使用する場合
 $ sudo yum install mysql-server mysql-devel # MySQLを使用する場合
 $ sudo chkconfig mysqld on # MySQLを使用する場合
 $ sudo service mysqld start # MySQLを使用する場合
+$ sudo chkconfig memcached on
+$ sudo service memcached start
 </pre>
 
 h3. MacOSX
