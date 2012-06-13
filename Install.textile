@@ -50,7 +50,7 @@ $ sudo rpm -ivh epel-release-6-7.noarch.rpm
 $ wget http://yum.postgresql.org/9.1/redhat/rhel-6-x86_64/pgdg-centos91-9.1-4.noarch.rpm
 $ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
 % wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
-% yum install nodejs-stable-release.noarch.rpm
+$ sudo rpm -ivh nodejs-stable-release.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make nodejs zlib-devel
