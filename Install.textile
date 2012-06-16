@@ -331,5 +331,5 @@ WebサーバはCtrl + Cで停止します。検索サーバは以下のように
 
 <pre>
  $ rake sunspot:solr:start RAILS_ENV=production
- $ rails server -e production
+ $ rails server -e production -p 3000
 </pre>
