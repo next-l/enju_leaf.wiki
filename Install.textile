@@ -275,8 +275,8 @@ $ vi config/initializers/secret_token.rb
 </pre>
 
 <pre>
-# line 7. replace 'your token' with your secret code
-EnjuLeaf::Application.config.secret_token = 'your token'
+# line 7. replace 'change this' with your secret code
+EnjuLeaf::Application.config.secret_token = 'change this'
 </pre>
 
 検索サーバを起動します。
