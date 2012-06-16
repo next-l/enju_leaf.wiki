@@ -323,9 +323,13 @@ Go to http://localhost:3000/ with your web browser. The default account is "admi
 
 WebサーバはCtrl + Cで停止します。検索サーバは以下のようにして停止します。
 
+<pre>
  $ rake sunspot:solr:stop RAILS_ENV=production
+</pre>
 
 再度起動する場合は、検索サーバ→Webサーバの順に起動します。
 
+<pre>
  $ rake sunspot:solr:start RAILS_ENV=production
  $ rails server -e production
+</pre>
