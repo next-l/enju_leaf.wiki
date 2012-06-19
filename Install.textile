@@ -300,7 +300,7 @@ $ vi config/schedule.rb
 
 <pre>
 # line 22. change the path
-# eg. set :path, '/home/nabeta/enju_leaf'
+# enju_leafを展開したディレクトリを指定する。 eg. set :path, '/home/nabeta/enju_leaf'
 set :path, '/path/to/enju_leaf'
 </pre>
 
