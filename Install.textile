@@ -11,7 +11,7 @@ h4. 必須
 ** Ruby > 1.9.3
 * Ruby on Rails 3.2
 * Java SE 6
-* PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0
+* PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * "memcached":http://memcached.org/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
 * "node.js":http://nodejs.org/
@@ -23,9 +23,7 @@ h4. 推奨
 h3. クライアント側
 
 * Internet Explorer 8 以上
-* Firefox 4 以上
-* Safari 5 以上
-* Opera 11 以上
+* 2011年以降にリリースされた Mozilla Firefox / Safari / Opera / Google Chrome
 
 h2. セットアップ / Setup
 
