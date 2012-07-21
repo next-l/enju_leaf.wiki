@@ -17,7 +17,7 @@ h4. 必須
 * "node.js":http://nodejs.org/
 * "redis":http://redis.io/
 
-h4. 推奨 （1.0.5以降必須になります）
+h4. 推奨
 * Solr > 3.5.0
 
 h3. クライアント側
