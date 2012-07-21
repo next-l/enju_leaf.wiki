@@ -15,7 +15,7 @@ h4. 必須
 * "memcached":http://memcached.org/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
 * "node.js":http://nodejs.org/
-* "redis":http://redis.io/
+* "Redis":http://redis.io/
 
 h4. 推奨
 * Solr > 3.5.0
@@ -69,7 +69,10 @@ h3. MacOSX
 "Xcode":http://developer.apple.com/xcode/ と "Homebrew":http://mxcl.github.com/homebrew/ をインストールした後、以下のコマンドを実行します。
 
 <pre>
-$ brew install ruby memcached imagemagick node redis
+$ brew install readline openssl
+$ brew link readline openssl
+$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p194
+$ brew install memcached imagemagick node redis
 </pre>
 
 PostgreSQLを使用する場合:
