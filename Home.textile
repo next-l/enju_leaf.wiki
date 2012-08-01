@@ -23,6 +23,11 @@ h2. 今後の開発計画 (roadmap)
 
 [[Roadmap]] を参照してください。
 
+h2. Continuous Integration
+
+"CIのページ":https://github.com/nabeta/next-l/CI を参照してください。
+
+
 h2. 連絡先 (contact)
 
 このソースコードリポジトリは、 "田辺浩介":http://mwr.mediacom.keio.ac.jp/~tanabe/ が管理しています。
