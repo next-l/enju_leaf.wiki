@@ -25,7 +25,7 @@ h2. 今後の開発計画 (roadmap)
 
 h2. Continuous Integration
 
-"CIのページ":https://github.com/nabeta/next-l/wiki/CI を参照してください。
+"CIのページ":https://github.com/next-l/next-l/wiki/CI を参照してください。
 
 
 h2. 連絡先 (contact)
