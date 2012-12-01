@@ -19,6 +19,7 @@ $ sudo su postgres -l -c 'createuser -d ec2-user'
 $ sudo ln -s /usr/bin/ruby1.9 /usr/local/bin/ruby
 $ source ~/.bash_profile
 $ git clone git://github.com/nabeta/enju_leaf.git
+$ cd enju_leaf
 $ ruby script/enju_setup pgsql
 </pre>
 
