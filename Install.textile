@@ -29,7 +29,7 @@ Ubuntuは12.04以降を推奨します。
 
 <pre>
 $ sudo apt-get install ruby1.9.1-dev
-$ sudo apt-get install memcached imagemagick \
+$ sudo apt-get install memcached imagemagick libicu-dev \
  openjdk-6-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
@@ -46,7 +46,7 @@ $ wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
 $ sudo rpm -ivh nodejs-stable-release.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
- readline-devel libffi-devel make nodejs zlib-devel redis
+ readline-devel libffi-devel make nodejs zlib-devel redis libicu-devel
 $ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
 $ sudo service postgresql-9.1 initdb # PostgreSQLを使用する場合
 $ sudo chkconfig postgresql-9.1 on # PostgreSQLを使用する場合
