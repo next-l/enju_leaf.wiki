@@ -132,3 +132,5 @@ Webサーバを起動します。
 <pre>
 $ rails s -e production
 </pre>
+
+Amazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。
