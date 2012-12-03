@@ -7,7 +7,7 @@ h2. 必要なもの / Requirement
 h3. サーバ側
 
 * Ruby
-** Ruby > 1.9.3
+** Ruby > 1.9.3 （1.8系では動作しません）
 * Ruby on Rails 3.2
 * Java SE 6
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
