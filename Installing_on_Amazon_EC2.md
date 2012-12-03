@@ -72,13 +72,6 @@ Gemfileを編集します。
 $ vi Gemfile
 </pre>
 
-86行目を編集します。
-
-<pre>
-gem 'acts_as_list', '0.1.7'
-gem 'bigdecimal' # この行を追加
-</pre>
-
 118行目を編集します。
 
 <pre>
