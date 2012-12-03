@@ -77,13 +77,6 @@ Herokuでmemcachedアドオンを追加します。
 $ heroku addons:add memcache:5mb
 </pre>
 
-config/application.rb の67行目を編集します。
-
-<pre>
-    # Enable the asset pipeline
-    config.assets.enabled = false # trueから変更
-</pre>
-
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。config/sunspot.yml を編集します。
 
 <pre>
@@ -113,3 +106,5 @@ $ git push heroku master
 $ heroku run rake db:migrate
 $ heroku run rake db:seed
 </pre>
+
+http://enigmatic-earth-xxxx.herouapp.com をWebブラウザで開きます。
