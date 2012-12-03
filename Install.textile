@@ -69,7 +69,7 @@ h3. MacOSX
 <pre>
 $ brew install readline openssl
 $ brew link readline openssl
-$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p194
+$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p327
 $ brew install memcached imagemagick node redis
 </pre>
 
