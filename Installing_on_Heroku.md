@@ -7,6 +7,8 @@ $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.p
 </pre>
 
 <pre>
+# ここからAmazon EC2のサーバでの作業
+
 $ sudo yum update
 $ sudo yum install tomcat7 git
 $ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.1/apache-solr-3.6.1.tgz
@@ -17,6 +19,9 @@ $ sudo cp -a enju_leaf/solr/ /var/lib/tomcat7/
 $ sudo chown -R tomcat /var/lib/tomcat7/solr/
 $ sudo /etc/init.d/tomcat7 start
 $ sudo chkconfig tomcat7 on
+$ exit
+
+# ここまでAmazon EC2のサーバでの作業
 </pre>
 
 この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
