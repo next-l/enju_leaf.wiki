@@ -13,7 +13,6 @@ h3. サーバ側
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * "memcached":http://memcached.org/
 * "ImageMagick":http://www.imagemagick.org/script/index.php
-* "node.js":http://nodejs.org/
 * "Redis":http://redis.io/
 
 h3. クライアント側
@@ -42,11 +41,9 @@ $ wget http://ftp.riken.jp/Linux/ fedora/epel/6/i386/epel-release-6-7.noarch.rpm
 $ sudo rpm -ivh epel-release-6-7.noarch.rpm
 $ wget http://yum.postgresql.org/9.1/redhat/rhel-6-x86_64/pgdg-centos91-9.1-4.noarch.rpm
 $ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
-$ wget http://nodejs.tchol.org/repocfg/el/nodejs-stable-release.noarch.rpm
-$ sudo rpm -ivh nodejs-stable-release.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
- readline-devel libffi-devel make nodejs zlib-devel redis libicu-devel
+ readline-devel libffi-devel make zlib-devel redis libicu-devel
 $ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
 $ sudo service postgresql-9.1 initdb # PostgreSQLを使用する場合
 $ sudo chkconfig postgresql-9.1 on # PostgreSQLを使用する場合
@@ -255,6 +252,13 @@ $ vi ./Gemfile
 ***
 
 h2. Enju Leaf本体のインストール(続)
+
+Gemfileの118行目を編集します。
+
+<pre>
+  # See https://github.com/sstephenson/execjs#readme for more supported runtimes
+  gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
+</pre>
 
 必要なライブラリをインストールします。
 
