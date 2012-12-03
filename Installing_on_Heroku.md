@@ -1,4 +1,6 @@
-Solrを動作させるサーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスでかまいません。
+[Heroku](http://www.heroku.com/)のアカウントを取得し、[Heroku Tookbelt](https://toolbelt.heroku.com/)をインストールします。
+
+次に、Solrを動作させるサーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスでかまいません。
 
 ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com とします。
 
@@ -26,17 +28,11 @@ $ exit
 
 この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
 
-次に[Heroku](http://www.heroku.com/)のアカウントを取得し、[Heroku Tookbelt](https://toolbelt.heroku.com/)をインストールします。
-
-enju_leafのソースコードを取得します。
+ローカルでの作業に戻ります。enju_leafのソースコードを取得します。
 
 <pre>
 $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
-</pre>
-
-<pre>
-$ scp solr/conf/schema.xml 
 </pre>
 
 初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
