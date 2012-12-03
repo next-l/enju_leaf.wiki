@@ -2,6 +2,7 @@ h1. インストール / How to install Next-L Enju Leaf
 
 -お急ぎの方は、[[VirtualMachine]]をお試しください。- バージョン1.0.5以降の仮想マシンはまだ作成していません。
 -Amazon EC2でのインストールは、[[Installing_on_Amazon_EC2]]を参照してください。
+-Heroukでのインストールは、[[Installing_on_Heroku]]を参照してください。
 
 h2. 必要なもの / Requirement
 
