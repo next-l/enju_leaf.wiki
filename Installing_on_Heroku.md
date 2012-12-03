@@ -1,0 +1,91 @@
+Solrを動作させるサーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスでかまいません。
+
+ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com とします。
+
+<pre>
+$ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
+</pre>
+
+<pre>
+$ sudo yum update
+$ sudo yum install tomcat7 git
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.1/apache-solr-3.6.1.tgz
+$ tar zxvf apache-solr-3.6.1.tgz
+$ git clone git://github.com/nabeta/enju_leaf.git
+$ sudo cp apache-solr-3.6.1/example/webapps/solr.war /var/lib/tomcat7/webapps/
+$ sudo cp -a enju_leaf/solr/ /var/lib/tomcat7/
+$ sudo chown -R tomcat /var/lib/tomcat7/solr/
+$ sudo /etc/init.d/tomcat7 start
+$ sudo chkconfig tomcat7 on
+</pre>
+
+この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
+
+次に[Heroku](http://www.heroku.com/)のアカウントを取得し、[Heroku Tookbelt](https://toolbelt.heroku.com/)をインストールします。
+
+enju_leafのソースコードを取得します。
+
+<pre>
+$ git clone git://github.com/nabeta/enju_leaf.git
+$ cd enju_leaf
+</pre>
+
+<pre>
+$ scp solr/conf/schema.xml 
+</pre>
+
+初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
+
+<pre>
+$ ruby script/enju_setup pgsql
+$ gem install bundler
+$ bundle
+</pre>
+
+CSSとJavaScriptのキャッシュを作成します。
+
+<pre>
+$ rake assets:precompile
+</pre>
+
+トークンを生成します。
+
+<pre>
+$ rake secret
+$ vi config/initializers/secret_token.rb
+</pre>
+
+Heroku上にアプリケーションを作成します。ここではenigmatic-earth-xxxxという名前で作成されています。
+
+<pre>
+$ heroku login
+$ heroku create
+Creating enigmatic-earth-xxxx... done, stack is cedar
+http://enigmatic-earth-xxxx.herokuapp.com/ | git@heroku.com:enigmatic-earth-xxxx.git
+Git remote heroku added
+$ heroku git:remote -a enigmatic-earth-xxxx
+</pre>
+
+config/application.rb の67行目を編集します。
+
+<pre>
+    # Enable the asset pipeline
+    config.assets.enabled = false # trueから変更
+</pre>
+
+Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。config/sunspot.yml を編集します。
+
+<pre>
+production:
+  solr:
+    hostname: ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com # localhostから変更
+    port: 8080 # 8983から変更
+    log_level: WARNING
+</pre>
+
+リポジトリにファイルを追加し、コミットします。
+
+<pre>
+$ git add .
+$ git commit -a
+</pre>
