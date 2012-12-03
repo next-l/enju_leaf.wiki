@@ -35,6 +35,12 @@ $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
 </pre>
 
+Herokuではcharlock_holmesが使用できないので無効にします。Gemfileの40行目を編集します。
+
+<pre>
+  #gem 'charlock_holmes' # 行頭に"#"を追加する
+</pre>
+
 初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
 
 <pre>
