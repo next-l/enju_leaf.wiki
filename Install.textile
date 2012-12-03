@@ -253,7 +253,7 @@ $ vi ./Gemfile
 
 h2. Enju Leaf本体のインストール(続)
 
-Gemfileの118行目を編集します。
+node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの118行目を編集します。
 
 <pre>
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
