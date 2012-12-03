@@ -66,6 +66,12 @@ Git remote heroku added
 $ heroku git:remote -a enigmatic-earth-xxxx
 </pre>
 
+Herokuでmemcachedアドオンを追加します。
+
+<pre>
+$ heroku addons:add memcache:5mb
+</pre>
+
 config/application.rb の67行目を編集します。
 
 <pre>
@@ -88,4 +94,17 @@ production:
 <pre>
 $ git add .
 $ git commit -a
+</pre>
+
+Herokuにデプロイします。
+
+<pre>
+$ git push heroku master
+</pre>
+
+データベースを作成し、初期データを登録します。
+
+<pre>
+$ heroku run rake db:migrate
+$ heroku run rake db:seed
 </pre>
