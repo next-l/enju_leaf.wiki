@@ -35,7 +35,7 @@ $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
 </pre>
 
-Herokuではcharlock_holmesが使用できないので無効にします。Gemfileの40行目を編集します。
+Herokuではcharlock_holmes（文字コード判別・変換に使用するライブラリ）が使用できないので無効にします。Gemfileの40行目を編集します。
 
 <pre>
   #gem 'charlock_holmes' # 行頭に"#"を追加する
