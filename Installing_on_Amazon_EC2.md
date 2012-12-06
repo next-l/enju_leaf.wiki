@@ -89,7 +89,9 @@ $ bundle update
 初期設定を行います。
 
 <pre>
+$ cp config/application.rb.sample config/application.rb
 $ rake enju:setup RAILS_ENV=production
+$ rake assets:precompile
 </pre>
 
 Solrを起動します。
