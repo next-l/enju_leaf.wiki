@@ -86,33 +86,10 @@ $ gem1.9 install bundler
 $ bundle update
 </pre>
 
-Cookie用のトークンを設定します。rake secretを実行します。
+初期設定を行います。
 
 <pre>
-$ rake secret
-</pre>
-
-rake secretの出力結果を、config/initializers/secret_token.rbの7行目に記述します。
-
-<pre>
-$ vi config/initializers/secret_token.rb
-</pre>
-
-<pre>
-EnjuLeaf::Application.config.secret_token = '（rake secretの出力）'
-</pre>
-
-データベースを作成し、初期データを登録します。
-
-<pre>
-$ rake db:create:all
-$ rake db:migrate RAILS_ENV=production
-</pre>
-
-CSSとJavaScriptを生成します。
-
-<pre>
-$ rake assets:precompile
+$ rake enju:setup RAILS_ENV=production
 </pre>
 
 Solrを起動します。
