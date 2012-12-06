@@ -118,7 +118,7 @@ $ ruby -v
 ruby 1.9.3p327 (2012-11-10 revision 37606) [x86_64-linux]
 ```
 
-Rubyがインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。バージョンは1.9.3を強く推奨します。
+Ruby 1.9.3がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
 
 ## Enju Leaf本体のインストール
 
@@ -184,7 +184,7 @@ MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OS�
 Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
 
 ```bash
-$ vi /etc/my.cnf ※OSや環境によって場所は異なります
+$ vi /etc/my.cnf # OSや環境によって場所は異なります
 ```
 
 以下の行がなければ追加します。
