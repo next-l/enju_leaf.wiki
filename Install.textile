@@ -268,7 +268,7 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
 $ bundle
 </pre>
 
-初期設定を行います。データベースや設定ファイルの作成が行われます。
+初期設定を行います。データベース、設定ファイル、CSSとJavaScriptのキャッシュの作成が行われます。
 
 <pre>
 $ rake enju:setup RAILS_ENV=production
@@ -280,7 +280,7 @@ $ rake enju:setup RAILS_ENV=production
 $ rake sunspot:solr:start RAILS_ENV=production
 </pre>
 
-初期データを登録します。また、JavaScriptとCSSのキャッシュを作成します。
+初期データを登録します。
 
 <pre>
 $ rake db:seed RAILS_ENV=production
