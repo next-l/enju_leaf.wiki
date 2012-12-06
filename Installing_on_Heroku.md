@@ -1,6 +1,6 @@
-[Heroku](http://www.heroku.com/)のアカウントを取得し、[Heroku Tookbelt](https://toolbelt.heroku.com/)をインストールします。
+[Heroku](http://www.heroku.com/)のアカウントを取得し、[Heroku Tookbelt](https://toolbelt.heroku.com/)をインストールします。後でMemcacheアドオンを利用するため、Herokuのアカウントにクレジットカードの情報を登録しておいてください。
 
-次に、Solrを動作させるサーバを用意します。Herokuの[Websolrアドオン](https://addons.heroku.com/catalog/websolr)を使用する方法もありますが、最小のプランでも月20ドルかかるため、今回は自分でサーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスであれば月10ドル程度（Reserved Instanceを使用）で運用できます。
+次に、Solrを動作させる検索サーバを用意します。Herokuの[Websolrアドオン](https://addons.heroku.com/catalog/websolr)を使用する方法もありますが、最小のプランでも月20ドルかかるため、今回は自分で検索サーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスであれば月10ドル程度（Reserved Instanceを使用）で運用できます。
 
 ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。
 
@@ -15,7 +15,7 @@ $ sudo yum update
 $ sudo yum install tomcat7 git
 $ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.1/apache-solr-3.6.1.tgz
 $ tar zxvf apache-solr-3.6.1.tgz
-$ git clone git://github.com/nabeta/enju_leaf.git
+$ git clone git://github.com/nabeta/enju_leaf.git # Solrの設定のひな形を使用するため、enju_leafのソースコードをダウンロードしている
 $ sudo cp apache-solr-3.6.1/example/webapps/solr.war /var/lib/tomcat7/webapps/
 $ sudo cp -a enju_leaf/solr/ /var/lib/tomcat7/
 $ sudo chown -R tomcat /var/lib/tomcat7/solr/
@@ -49,31 +49,25 @@ $ gem install bundler
 $ bundle
 </pre>
 
-CSSとJavaScriptのキャッシュを作成します。
+初期設定ファイルをコピーし、CSSとJavaScriptのキャッシュを作成します。
 
 <pre>
+$ cp config/application.rb.sample config/application.rb
+$ rake enju:copy_config_files
 $ rake assets:precompile
 </pre>
 
-トークンを生成します。
-
-<pre>
-$ rake secret
-$ vi config/initializers/secret_token.rb
-</pre>
-
-Heroku上にアプリケーションを作成します。ここではenigmatic-earth-xxxxという名前で作成されています。
+Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
 
 <pre>
 $ heroku login
-$ heroku create
-Creating enigmatic-earth-xxxx... done, stack is cedar
-http://enigmatic-earth-xxxx.herokuapp.com/ | git@heroku.com:enigmatic-earth-xxxx.git
+$ heroku create enju-sample
+Creating enju-sample... done, stack is cedar
+http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
 Git remote heroku added
-$ heroku git:remote -a enigmatic-earth-xxxx
 </pre>
 
-Herokuでmemcachedアドオンを追加します。
+HerokuのMemcacheアドオンを追加します。
 
 <pre>
 $ heroku addons:add memcache:5mb
@@ -107,6 +101,7 @@ $ git push heroku master
 <pre>
 $ heroku run rake db:migrate
 $ heroku run rake db:seed
+$ heroku restart
 </pre>
 
-http://enigmatic-earth-xxxx.herouapp.com をWebブラウザで開きます。
+http://enju-sample.herouapp.com をWebブラウザで開きます。
