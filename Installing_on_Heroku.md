@@ -23,10 +23,10 @@ $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 </pre>
 
 ```xml
-    <?xml version="1.0" encoding="utf-8"?>
-    <Context docBase="/opt/solr/example/solr/solr.war" debug="0" crossContext="true">
-      <Environment name="solr/home" type="java.lang.String" value="/opt/solr/example/solr" override="true"/>
-    </Context>
+<?xml version="1.0" encoding="utf-8"?>
+<Context docBase="/opt/solr/example/solr/solr.war" debug="0" crossContext="true">
+  <Environment name="solr/home" type="java.lang.String" value="/opt/solr/example/solr" override="true"/>
+</Context>
 ```
 
 <pre>
