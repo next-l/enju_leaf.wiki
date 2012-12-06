@@ -111,15 +111,10 @@ export PATH=/usr/local/bin:$PATH
 
 ***
 
-Rubyがインストールされているかどうかを確認します。
+Rubyがインストールされているかどうかを確認します。以下のように実行結果が返ってきたら、Rubyがインストールされています。
 
 ```bash
 $ which ruby
-```
-
-以下のように実行結果が返ってきたら、Rubyがインストールされています。
-
-```bash
 /usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
 ```
 
