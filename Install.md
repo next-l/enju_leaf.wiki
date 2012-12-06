@@ -41,8 +41,6 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ```bash
 $ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-7.noarch.rpm
 $ sudo rpm -ivh epel-release-6-7.noarch.rpm
-$ wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-6.noarch.rpm
-$ sudo rpm -ivh pgdg-centos92-9.2-6.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
@@ -53,6 +51,8 @@ $ sudo service memcached start
 PostgreSQLを使用する場合:
 
 ```bash
+$ wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-6.noarch.rpm
+$ sudo rpm -ivh pgdg-centos92-9.2-6.noarch.rpm
 $ sudo yum install postgresql92-server postgresql92-devel
 $ sudo service postgresql-9.2 initdb
 $ sudo chkconfig postgresql-9.2 on
