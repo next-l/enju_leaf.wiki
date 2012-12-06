@@ -24,8 +24,8 @@ $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<Context docBase="/opt/solr/example/solr/solr.war" debug="0" crossContext="true">
-  <Environment name="solr/home" type="java.lang.String" value="/opt/solr/example/solr" override="true"/>
+<Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true">
+  <Environment name="solr/home" type="java.lang.String" value="/var/lib/tomcat7/solr" override="true"/>
 </Context>
 ```
 
