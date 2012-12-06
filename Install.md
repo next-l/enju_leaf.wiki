@@ -9,13 +9,13 @@
 ### サーバ側
 
 * Ruby
-** Ruby > 1.9.3 （1.8系では動作しません）
+ * Ruby > 1.9.3 （1.8系では動作しません）
 * Ruby on Rails 3.2
 * Java SE 6
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
-* "memcached":http://memcached.org/
-* "ImageMagick":http://www.imagemagick.org/script/index.php
-* "Redis":http://redis.io/
+* [memcached](http://memcached.org/)
+* [ImageMagick](http://www.imagemagick.org/script/index.php)
+* [Redis](http://redis.io/)
 
 ### クライアント側
 
@@ -66,7 +66,7 @@ $ sudo install ruby git postgresql-server memcached ImageMagick java-1.7.0-openj
 
 ### MacOSX
 
-"Xcode":http://developer.apple.com/xcode/ と "Homebrew":http://mxcl.github.com/homebrew/ をインストールした後、以下のコマンドを実行します。
+[Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 <pre>
 $ brew install readline openssl
@@ -123,7 +123,7 @@ $ which ruby
 /usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
 </pre>
 
-Rubyがインストールされておらず、またお使いのOSのパッケージに存在しない場合、 "rbenv":https://github.com/sstephenson/rbenv と "ruby-build":https://github.com/sstephenson/ruby-build を使用してインストールしてください。バージョンは1.9.3を強く推奨します。
+Rubyがインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。バージョンは1.9.3を強く推奨します。
 
 ## Enju Leaf本体のインストール
 
