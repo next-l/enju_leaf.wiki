@@ -54,15 +54,15 @@ Herokuではcharlock_holmes（文字コード判別・変換に使用するラ�
 初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
 
 ```bash
+$ cp config/application.rb.sample config/application.rb
+$ cp config/database.yml-pgsql.sample config/database.yml
 $ gem install bundler
+$ bundle
 ```
 
 初期設定ファイルをコピーし、CSSとJavaScriptのキャッシュを作成します。
 
 ```bash
-$ cp config/application.rb.sample config/application.rb
-$ cp config/database.yml-pgsql.sample config/database.yml
-$ bundle
 $ rake enju:copy_config_files
 $ rake enju:generate_secret_token
 $ rake assets:precompile
