@@ -111,11 +111,11 @@ export PATH=/usr/local/bin:$PATH
 
 ***
 
-Rubyがインストールされているかどうかを確認します。以下のように実行結果が返ってきたら、Rubyがインストールされています。
+Ruby 1.9.3がインストールされているかどうかを確認します。以下のように「ruby 1.9.3」という文字が含まれている実行結果が返ってくれば、正しくインストールされています。
 
 ```bash
-$ which ruby
-/usr/bin/ruby # homebrewでインストールした場合は /usr/local/bin/ruby
+$ ruby -v
+ruby 1.9.3p327 (2012-11-10 revision 37606) [x86_64-linux]
 ```
 
 Rubyがインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。バージョンは1.9.3を強く推奨します。
