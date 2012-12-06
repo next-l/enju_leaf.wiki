@@ -104,10 +104,10 @@ $ vi ~/.profile
 
 以下の行を追加します。
 
-<pre>
+```sh
 # 編集後
 export PATH=/usr/local/bin:$PATH
-</pre>
+```
 
 ***
 
@@ -161,13 +161,13 @@ $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
-<pre>
+```yml
     production:
       adapter: postgresql
       database: enju_production
       username: yourdbuser
       password: yourdbpassword
-</pre>
+```
 
 ### MySQL
 
@@ -180,10 +180,10 @@ $ vi ./Gemfile
 
 gem 'pg'の行をコメントアウトして、gem 'mysql2'を追記してください。
 
-<pre>
+```ruby
   #gem 'pg'
   gem 'mysql2'
-</pre>
+```
 
 MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
 Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
@@ -208,14 +208,14 @@ default-storage-engine = innodb
 config/database.yml の17-20, 30-32, 37-39行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
 
-<pre>
+```yml
     production:
       adapter: mysql2
       database: enju_production
       username: yourdbuser
       password: yourdbpassworrd
       socket: /var/run/mysqld/mysqld.sock
-</pre>
+```
 
 MySQLのソケットの場所を確認するには、以下のコマンドを実行します。
 To check the path to MySQL socket, run the following command.
@@ -235,10 +235,10 @@ $ vi ./Gemfile
 
 以下のように変更します。
 
-<pre>
+```ruby
   #gem 'pg'
   gem 'sqlite3'
-</pre>
+```
 
 ***
 
@@ -246,10 +246,10 @@ $ vi ./Gemfile
 
 node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの118行目を編集します。
 
-<pre>
+```
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
-</pre>
+```
 
 必要なライブラリをインストールします。
 
@@ -271,11 +271,11 @@ $ rake assets:precompile
 $ vi config/schedule.rb
 </pre>
 
-<pre>
+```ruby
 # line 22. change the path
 # enju_leafを展開したディレクトリを指定する。 eg. set :path, '/home/nabeta/enju_leaf'
 set :path, '/path/to/enju_leaf'
-</pre>
+```
 
 処理を登録します。
 
