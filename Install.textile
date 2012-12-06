@@ -268,23 +268,10 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
 $ bundle
 </pre>
 
-データベースを作成します。
+初期設定のためのファイルを作成します。
 
 <pre>
-$ rake db:create:all
-$ rake db:migrate RAILS_ENV=production
-</pre>
-
-設定ファイルにランダムな文字列を登録します。
-
-<pre>
-$ rake secret # generate a secret code
-$ vi config/initializers/secret_token.rb
-</pre>
-
-<pre>
-# line 7. replace 'change this' with your secret code
-EnjuLeaf::Application.config.secret_token = 'change this'
+$ rake enju:setup RAILS_ENV=production
 </pre>
 
 検索サーバを起動します。
@@ -297,7 +284,6 @@ $ rake sunspot:solr:start RAILS_ENV=production
 
 <pre>
 $ rake db:seed RAILS_ENV=production
-$ rake assets:precompile
 </pre>
 
 定時に実行される処理(cronタスク)の設定ファイルを編集します。
