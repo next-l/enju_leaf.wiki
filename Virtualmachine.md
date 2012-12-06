@@ -16,15 +16,15 @@ Enju Leafインストール済みの仮想マシン(Ubuntu Server 11.10 32bit/64
 * 仮想マシンが起動したら、VMware仮想マシンのコンソールにログインします。ユーザ名はenju, パスワードはenjupasswordです。
 * 以下のコマンドを実行してEnjuを起動します。
 
-<pre>
+```bash
 $ sudo enju start
-</pre>
+```
 
 * 以下のコマンドを実行してIPアドレスを確認します。
 
-<pre>
+```bash
 $ /sbin/ifconfig
-</pre>
+```
 
 * 上記で確認したIPアドレスを、Webブラウザーのアドレス欄に入力してください。初回のアクセスには時間がかかります。
 * Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。コンソールにログインするときのものと異なるので注意してください。
@@ -33,11 +33,11 @@ $ /sbin/ifconfig
 
 以下の手順で行ってください。
 
-<pre>
+```bash
 $ cd enju_leaf
 $ git pull origin 1.0
 $ gem update
 $ bundle update
 $ rake db:migrate RAILS_ENV=production
 $ sudo /etc/init.d/apache2 restart
-</pre>
+```
