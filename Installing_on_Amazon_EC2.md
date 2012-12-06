@@ -42,14 +42,10 @@ $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
 </pre>
 
-初期設定スクリプトを実行します。ここではPostgreSQLを使用する例を示しています。
-<pre>
-$ rake enju:copy_config_files DATABASE=pgsql
-</pre>
-
-データベースの設定ファイルを編集します。
+データベースの設定ファイルを編集します。ここではPostgreSQLを使用する例を示しています。
 
 <pre>
+$ cp config/database.yml-pgsql.sample config/database.yml
 $ vi config/database.yml
 </pre>
 
