@@ -294,6 +294,10 @@ $ rake sunspot:solr:start RAILS_ENV=production
 $ rake db:seed RAILS_ENV=production
 ```
 
+インストール作業はこれで完了です。
+
+## サーバの起動
+
 Webサーバと非同期処理用サーバを起動します。
 
 ```bash
