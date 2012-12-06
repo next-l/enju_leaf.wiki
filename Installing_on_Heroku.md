@@ -15,7 +15,7 @@ $ sudo yum update
 $ sudo yum install tomcat7 git
 $ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.1/apache-solr-3.6.1.tgz
 $ tar zxvf apache-solr-3.6.1.tgz
-$ git clone git://github.com/nabeta/enju_leaf.git # Solrの設定のひな形を使用するため、enju_leafのソースコードをダウンロードしている
+$ git clone git://github.com/nabeta/enju_leaf.git
 $ sudo cp apache-solr-3.6.1/example/webapps/solr.war /var/lib/tomcat7/webapps/
 $ sudo cp -a enju_leaf/solr/ /var/lib/tomcat7/
 $ sudo chown -R tomcat /var/lib/tomcat7/solr/
