@@ -87,7 +87,7 @@ $ heroku addons:add memcache:5mb
 
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。config/sunspot.yml を編集します。
 
-```ruby
+```yaml
 production:
   solr:
     hostname: ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com # localhostから変更
