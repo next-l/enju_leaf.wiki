@@ -6,54 +6,59 @@
 
 作成したサーバにログインします。
 
-<pre>
+```bash
 $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
-</pre>
+```
 
 必要なパッケージをインストールします。
-<pre>
+
+```bash
 $ sudo yum install ruby19-devel ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
-</pre>
+```
 
 データベースをインストールします。ここではPostgreSQLを選択しています。
-<pre>
+
+```bash
 $ sudo yum install postgresql9-devel postgresql9-server
 $ sudo service postgresql initdb
-</pre>
+```
 
 PostgreSQLとmemcachedを起動し、自動起動を設定します。
-<pre>
+
+```bash
 $ sudo /etc/init.d/postgresql start
 $ sudo /etc/init.d/memcached start
 $ sudo chkconfig postgresql on
 $ sudo chkconfig memcached on
-</pre>
+```
 
 PostgreSQLのユーザを作成します。
-<pre>
+
+```bash
 $ sudo su postgres -l -c 'createuser -d ec2-user'
-</pre>
+```
 
 enju_leafのソースコードを取得します。
-<pre>
+
+```bash
 $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
-</pre>
+```
 
 データベースの設定ファイルを編集します。ここではPostgreSQLを使用する例を示しています。
 
-<pre>
+```bash
 $ cp config/database.yml-pgsql.sample config/database.yml
 $ vi config/database.yml
-</pre>
+```
 
 Gemfileを編集します。
 
-<pre>
+```bash
 $ vi Gemfile
-</pre>
+```
 
 118行目を編集します。
 
@@ -64,35 +69,35 @@ $ vi Gemfile
 
 Gemfileを保存し、依存ライブラリをインストールします。
 
-<pre>
+```bash
 $ gem1.9 install bundler
 $ bundle update
-</pre>
+```
 
 初期設定を行います。
 
-<pre>
+```bash
 $ cp config/application.rb.sample config/application.rb
 $ rake enju:setup RAILS_ENV=production
 $ rake assets:precompile
-</pre>
+```
 
 Solrを起動します。
 
-<pre>
+```bash
 $ rake sunspot:solr:start RAILS_ENV=production
-</pre>
+```
 
 初期データを登録します。
 
-<pre>
+```bash
 $ rake db:seed RAILS_ENV=production
-</pre>
+```
 
 Webサーバを起動します。
 
-<pre>
+```bash
 $ rails s -e production
-</pre>
+```
 
 Amazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。変更が確認できたら、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:3000 をWebブラウザで開きます。
