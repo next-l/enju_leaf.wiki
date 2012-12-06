@@ -51,9 +51,10 @@ $ gem install bundler
 
 <pre>
 $ cp config/application.rb.sample config/application.rb
-$ cp config/database.yml-psql.sample config/database.yml
+$ cp config/database.yml-pgsql.sample config/database.yml
 $ bundle
 $ rake enju:copy_config_files
+$ rake enju:generate_secret_token
 $ rake assets:precompile
 </pre>
 
