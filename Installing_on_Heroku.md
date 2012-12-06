@@ -48,9 +48,9 @@ $ cd enju_leaf
 
 Herokuではcharlock_holmes（文字コード判別・変換に使用するライブラリ）が使用できないので無効にします。Gemfileの40行目を編集します。
 
-<pre>
+```ruby
   #gem 'charlock_holmes' # 行頭に"#"を追加する
-</pre>
+````
 
 初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
 
@@ -87,13 +87,13 @@ $ heroku addons:add memcache:5mb
 
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。config/sunspot.yml を編集します。
 
-<pre>
+```ruby
 production:
   solr:
     hostname: ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com # localhostから変更
     port: 8080 # 8983から変更
     log_level: WARNING
-</pre>
+```
 
 リポジトリにファイルを追加し、コミットします。
 
