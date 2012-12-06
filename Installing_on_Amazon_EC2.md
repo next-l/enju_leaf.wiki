@@ -57,10 +57,10 @@ $ vi Gemfile
 
 118行目を編集します。
 
-<pre>
+```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
-</pre>
+```
 
 Gemfileを保存し、依存ライブラリをインストールします。
 
