@@ -1,6 +1,6 @@
 # インストール / How to install Next-L Enju Leaf
 
-* -お急ぎの方は、[[VirtualMachine]]をお試しください。- バージョン1.0.5以降の仮想マシンはまだ作成していません。
+* <s>お急ぎの方は、[[VirtualMachine]]をお試しください。</s> バージョン1.0.5以降の仮想マシンはまだ作成していません。
 * Amazon EC2でのインストールは、[[Installing_on_Amazon_EC2]]を参照してください。
 * Herokuでのインストールは、[[Installing_on_Heroku]]を参照してください。
 
@@ -57,14 +57,14 @@ $ sudo chkconfig memcached on
 $ sudo service memcached start
 </pre>
 
-h3. Fedora
+### Fedora
 
 <pre>
 $ sudo install ruby git postgresql-server memcached ImageMagick java-1.7.0-openjdk \
  curl-devel openssl-devel ruby-devel postgresql-devel gcc-c++ libxslt-devel redis
 </pre>
 
-h3. MacOSX
+### MacOSX
 
 "Xcode":http://developer.apple.com/xcode/ と "Homebrew":http://mxcl.github.com/homebrew/ をインストールした後、以下のコマンドを実行します。
 
