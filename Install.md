@@ -53,18 +53,18 @@ $ sudo service memcached start
 PostgreSQLを使用する場合:
 
 ```bash
-$ sudo yum install postgresql92-server postgresql92-devel # PostgreSQLを使用する場合
-$ sudo service postgresql-9.2 initdb # PostgreSQLを使用する場合
-$ sudo chkconfig postgresql-9.2 on # PostgreSQLを使用する場合
-$ sudo service postgresql-9.2 start # PostgreSQLを使用する場合
+$ sudo yum install postgresql92-server postgresql92-devel
+$ sudo service postgresql-9.2 initdb
+$ sudo chkconfig postgresql-9.2 on
+$ sudo service postgresql-9.2 start
 ```
 
 MySQLを使用する場合:
 
 ```bash
-$ sudo yum install mysql-server mysql-devel # MySQLを使用する場合
-$ sudo chkconfig mysqld on # MySQLを使用する場合
-$ sudo service mysqld start # MySQLを使用する場合
+$ sudo yum install mysql-server mysql-devel
+$ sudo chkconfig mysqld on
+$ sudo service mysqld start
 ```
 
 ### Fedora
