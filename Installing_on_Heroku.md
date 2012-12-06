@@ -104,4 +104,4 @@ $ heroku run rake db:seed
 $ heroku restart
 </pre>
 
-http://enju-sample.herouapp.com をWebブラウザで開きます。
+http://enju-sample.herokuapp.com をWebブラウザで開きます。
