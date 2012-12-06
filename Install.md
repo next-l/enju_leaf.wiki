@@ -139,22 +139,11 @@ $ cd enju_leaf
 
 初期設定ファイルをコピーします。
 
-h3. PostgreSQL
-
 <pre>
-$ script/enju_setup pgsql
-</pre>
-
-h3. MySQL
-
-<pre>
-$ script/enju_setup mysql
-</pre>
-
-h3. SQLite
-
-<pre>
-$ script/enju_setup sqlite
+$ cp config/application.rb.sample config/application.rb
+$ rake enju:copy_config_files DATABASE=pgsql # PostgreSQLを使用する場合
+$ rake enju:copy_config_files DATABASE=mysql # MySQLを使用する場合
+$ rake enju:copy_config_files DATABASE=sqilte # SQLiteを使用する場合
 </pre>
 
 ***
