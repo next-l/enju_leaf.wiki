@@ -2,8 +2,13 @@
 
 動作にはSmallインスタンス以上を強く推奨します。
 
-以下の操作はAmazon Linux AMIを使用した場合のものです。
+ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。また、以下の操作はAmazon Linux AMIを使用した場合のものです。
 
+作成したサーバにログインします。
+
+<pre>
+$ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
+</pre>
 
 必要なパッケージをインストールします。
 <pre>
@@ -112,4 +117,4 @@ Webサーバを起動します。
 $ rails s -e production
 </pre>
 
-Amazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。
+Amazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。変更が確認できたら、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:3000 をWebブラウザで開きます。
