@@ -46,15 +46,25 @@ $ sudo rpm -ivh pgdg-centos92-9.2-6.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
+$ sudo chkconfig memcached on
+$ sudo service memcached start
+```
+
+PostgreSQLを使用する場合:
+
+```bash
 $ sudo yum install postgresql92-server postgresql92-devel # PostgreSQLを使用する場合
 $ sudo service postgresql-9.2 initdb # PostgreSQLを使用する場合
 $ sudo chkconfig postgresql-9.2 on # PostgreSQLを使用する場合
 $ sudo service postgresql-9.2 start # PostgreSQLを使用する場合
+```
+
+MySQLを使用する場合:
+
+```bash
 $ sudo yum install mysql-server mysql-devel # MySQLを使用する場合
 $ sudo chkconfig mysqld on # MySQLを使用する場合
 $ sudo service mysqld start # MySQLを使用する場合
-$ sudo chkconfig memcached on
-$ sudo service memcached start
 ```
 
 ### Fedora
