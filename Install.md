@@ -1,12 +1,12 @@
-h1. インストール / How to install Next-L Enju Leaf
+# インストール / How to install Next-L Enju Leaf
 
 * -お急ぎの方は、[[VirtualMachine]]をお試しください。- バージョン1.0.5以降の仮想マシンはまだ作成していません。
 * Amazon EC2でのインストールは、[[Installing_on_Amazon_EC2]]を参照してください。
 * Herokuでのインストールは、[[Installing_on_Heroku]]を参照してください。
 
-h2. 必要なもの / Requirement
+## 必要なもの / Requirement
 
-h3. サーバ側
+### サーバ側
 
 * Ruby
 ** Ruby > 1.9.3 （1.8系では動作しません）
@@ -17,14 +17,14 @@ h3. サーバ側
 * "ImageMagick":http://www.imagemagick.org/script/index.php
 * "Redis":http://redis.io/
 
-h3. クライアント側
+### クライアント側
 
 * Internet Explorer 8 以上
 * 2011年以降にリリースされた Mozilla Firefox / Safari / Opera / Google Chrome
 
-h2. セットアップ / Setup
+## セットアップ / Setup
 
-h3. Debian / Ubuntu
+### Debian / Ubuntu
 
 Ubuntuは12.04以降を推奨します。
 
@@ -36,20 +36,20 @@ $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 </pre>
 
-h3. CentOS / Scientific Linux
+### CentOS / Scientific Linux
 
 <pre>
-$ wget http://ftp.riken.jp/Linux/ fedora/epel/6/i386/epel-release-6-7.noarch.rpm
+$ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-7.noarch.rpm
 $ sudo rpm -ivh epel-release-6-7.noarch.rpm
-$ wget http://yum.postgresql.org/9.1/redhat/rhel-6-x86_64/pgdg-centos91-9.1-4.noarch.rpm
-$ sudo rpm -ivh pgdg-centos91-9.1-4.noarch.rpm
+$ wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-6.noarch.rpm
+$ sudo rpm -ivh pgdg-centos92-9.2-6.noarch.rpm
 $ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
 $ sudo yum install postgresql91-server postgresql91-devel # PostgreSQLを使用する場合
-$ sudo service postgresql-9.1 initdb # PostgreSQLを使用する場合
-$ sudo chkconfig postgresql-9.1 on # PostgreSQLを使用する場合
-$ sudo service postgresql-9.1 start # PostgreSQLを使用する場合
+$ sudo service postgresql-9.2 initdb # PostgreSQLを使用する場合
+$ sudo chkconfig postgresql-9.2 on # PostgreSQLを使用する場合
+$ sudo service postgresql-9.2 start # PostgreSQLを使用する場合
 $ sudo yum install mysql-server mysql-devel # MySQLを使用する場合
 $ sudo chkconfig mysqld on # MySQLを使用する場合
 $ sudo service mysqld start # MySQLを使用する場合
@@ -81,7 +81,7 @@ PostgreSQLを使用する場合:
 $ brew install postgresql
 $ initdb /usr/local/var/postgres
 $ mkdir -p ~/Library/LaunchAgents
-$ cp /usr/local/Cellar/postgresql/9.1.3/homebrew.mxcl.postgresql.plist ~/Library/LaunchAgents/
+$ cp /usr/local/Cellar/postgresql/9.2.1/homebrew.mxcl.postgresql.plist ~/Library/LaunchAgents/
 $ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 </pre>
 
@@ -125,7 +125,7 @@ $ which ruby
 
 Rubyがインストールされておらず、またお使いのOSのパッケージに存在しない場合、 "rbenv":https://github.com/sstephenson/rbenv と "ruby-build":https://github.com/sstephenson/ruby-build を使用してインストールしてください。バージョンは1.9.3を強く推奨します。
 
-h2. Enju Leaf本体のインストール
+## Enju Leaf本体のインストール
 
 Next-L Enjuのソースコードを取得します。
 
@@ -141,16 +141,16 @@ $ cd enju_leaf
 
 <pre>
 $ cp config/application.rb.sample config/application.rb
-$ rake enju:copy_config_files DATABASE=pgsql # PostgreSQLを使用する場合
-$ rake enju:copy_config_files DATABASE=mysql # MySQLを使用する場合
-$ rake enju:copy_config_files DATABASE=sqilte # SQLiteを使用する場合
+$ cp config/database.yml-pgsql config/database.yml # PostgreSQLを使用する場合
+$ cp config/database.yml-mysql config/database.yml # MySQLを使用する場合
+$ cp config/database.yml-sqlite config/database.yml # SQLiteを使用する場合
 </pre>
 
 ***
 
 データベースの設定を行います。
 
-h3. PostgreSQL
+### PostgreSQL
 
 PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
 
@@ -169,7 +169,7 @@ Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
       password: yourdbpassword
 </pre>
 
-h3. MySQL
+### MySQL
 
 Gemfile を編集します。
 Edit Gemfile.
@@ -224,7 +224,7 @@ To check the path to MySQL socket, run the following command.
 $ mysqladmin variables -u root -p yourdbpassword | grep socket
 </pre>
 
-h3. SQLite
+### SQLite
 
 Gemファイルを編集します。
 Edit Gemfile.
@@ -242,7 +242,7 @@ $ vi ./Gemfile
 
 ***
 
-h2. Enju Leaf本体のインストール(続)
+## Enju Leaf本体のインストール(続)
 
 node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの118行目を編集します。
 
