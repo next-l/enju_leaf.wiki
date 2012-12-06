@@ -50,7 +50,7 @@ Herokuではcharlock_holmes（文字コード判別・変換に使用するラ�
 
 ```ruby
   #gem 'charlock_holmes' # 行頭に"#"を追加する
-````
+```
 
 初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
 
