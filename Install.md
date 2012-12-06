@@ -161,7 +161,7 @@ $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
-```yml
+```yaml
     production:
       adapter: postgresql
       database: enju_production
@@ -208,12 +208,12 @@ default-storage-engine = innodb
 config/database.yml の17-20, 30-32, 37-39行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
 
-```yml
+```yaml
     production:
       adapter: mysql2
       database: enju_production
       username: yourdbuser
-      password: yourdbpassworrd
+      password: yourdbpassword
       socket: /var/run/mysqld/mysqld.sock
 ```
 
