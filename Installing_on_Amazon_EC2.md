@@ -42,27 +42,9 @@ $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
 </pre>
 
-Amazon Linux AMIではrubyが/usr/bin/ruby1.9としてインストールされるため、初期設定スクリプトが動作しません。このため、初期設定スクリプトを書き換えます。script/enju_setupの1行目を編集します。
-
-<pre>
-$ vi script/enju_setup
-</pre>
-
-変更前:
-
-<pre>
-#!/usr/bin/env ruby
-</pre>
-
-変更後:
-
-<pre>
-#!/usr/bin/env ruby1.9
-</pre>
-
 初期設定スクリプトを実行します。ここではPostgreSQLを使用する例を示しています。
 <pre>
-$ ruby script/enju_setup pgsql
+$ rake enju:copy_config_files DATABASE=pgsql
 </pre>
 
 データベースの設定ファイルを編集します。
