@@ -268,10 +268,12 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
 $ bundle
 </pre>
 
-初期設定を行います。データベース、設定ファイル、CSSとJavaScriptのキャッシュの作成が行われます。
+データベース、初期設定ファイル、CSSとJavaScriptのキャッシュの作成を行います。
 
 <pre>
+$ cp config/application.rb.sample config/application.rb
 $ rake enju:setup RAILS_ENV=production
+$ rake assets:precompile
 </pre>
 
 検索サーバを起動します。
