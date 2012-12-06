@@ -142,24 +142,16 @@ $ cd enju_leaf
 
 (以下、特に断りのない限り、enju_leaf/以下での作業となります。)
 
-初期設定ファイルをコピーします。
-
-```bash
-$ cp config/application.rb.sample config/application.rb
-$ cp config/database.yml-pgsql config/database.yml # PostgreSQLを使用する場合
-$ cp config/database.yml-mysql config/database.yml # MySQLを使用する場合
-$ cp config/database.yml-sqlite config/database.yml # SQLiteを使用する場合
-```
-
 ***
 
 データベースの設定を行います。
 
 ### PostgreSQL
 
-PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
+設定ファイルをコピーし、PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
 
 ```bash
+$ cp config/database.yml-pgsql config/database.yml
 $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 ```
 
@@ -176,10 +168,11 @@ Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
 ### MySQL
 
-Gemfile を編集します。
+設定ファイルをコピーし、Gemfile を編集します。
 Edit Gemfile.
 
 ```bash
+$ cp config/database.yml-mysql config/database.yml
 $ vi ./Gemfile
 ```
 
@@ -231,10 +224,11 @@ $ mysqladmin variables -u root -p yourdbpassword | grep socket
 
 ### SQLite
 
-Gemファイルを編集します。
+設定ファイルをコピーし、Gemファイルを編集します。
 Edit Gemfile.
 
 ```bash
+$ cp config/database.yml-sqlite config/database.yml
 $ vi ./Gemfile
 ```
 
