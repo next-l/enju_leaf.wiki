@@ -19,6 +19,21 @@ $ git clone git://github.com/nabeta/enju_leaf.git
 $ sudo cp apache-solr-3.6.1/example/webapps/solr.war /var/lib/tomcat7/webapps/
 $ sudo cp -a enju_leaf/solr/ /var/lib/tomcat7/
 $ sudo chown -R tomcat /var/lib/tomcat7/solr/
+</pre>
+
+<pre>
+$ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
+</pre>
+
+<pre>
+# /etc/tomcat7/Catalina/localhost/solr.xml
+<?xml version="1.0" encoding="utf-8"?>
+<Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true">
+  <Environment name="solr/home" type="java.lang.String" value="/var/lib/tomcat7/solr" override="true"/>
+</Context>
+</pre>
+
+<pre>
 $ sudo /etc/init.d/tomcat7 start
 $ sudo chkconfig tomcat7 on
 $ exit
