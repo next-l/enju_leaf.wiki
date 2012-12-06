@@ -265,18 +265,6 @@ $ rake enju:setup RAILS_ENV=production
 $ rake assets:precompile
 </pre>
 
-検索サーバを起動します。
-
-<pre>
-$ rake sunspot:solr:start RAILS_ENV=production
-</pre>
-
-初期データを登録します。
-
-<pre>
-$ rake db:seed RAILS_ENV=production
-</pre>
-
 定時に実行される処理(cronタスク)の設定ファイルを編集します。
 
 <pre>
@@ -293,6 +281,18 @@ set :path, '/path/to/enju_leaf'
 
 <pre>
 $ whenever --update-crontab
+</pre>
+
+検索サーバを起動します。
+
+<pre>
+$ rake sunspot:solr:start RAILS_ENV=production
+</pre>
+
+初期データを登録します。
+
+<pre>
+$ rake db:seed RAILS_ENV=production
 </pre>
 
 Webサーバと非同期処理用サーバを起動します。
