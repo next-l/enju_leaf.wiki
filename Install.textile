@@ -268,7 +268,7 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
 $ bundle
 </pre>
 
-初期設定のためのファイルを作成します。
+初期設定を行います。データベースや設定ファイルの作成が行われます。
 
 <pre>
 $ rake enju:setup RAILS_ENV=production
