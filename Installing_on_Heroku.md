@@ -11,7 +11,6 @@ $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.p
 
 ```bash
 # ここからAmazon EC2のサーバでの作業
-$ sudo yum update
 $ sudo yum install tomcat7 git
 $ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.1/apache-solr-3.6.1.tgz
 $ tar zxvf apache-solr-3.6.1.tgz
