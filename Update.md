@@ -72,6 +72,7 @@ libicu-devをインストールします。
 $ sudo yum install libicu-dev # Debian/Ubuntuの場合
 $ sudo yum install libicu-devel # Centos/Fedoraの場合
 $ brew install icu4c # OSXの場合
+$ gem install charlock_holmes --with-icu-dir=/usr
 ```
 
 その後は通常のアップデートの手順と同じです。
