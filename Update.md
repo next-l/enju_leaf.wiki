@@ -66,4 +66,12 @@ $ git pull origin master
 $ rake enju:copy_config_files
 ```
 
+libicu-devをインストールします。
+
+```bash
+$ sudo yum install libicu-dev # Debian/Ubuntuの場合
+$ sudo yum install libicu-devel # Centos/Fedoraの場合
+$ brew install icu4c # OSXの場合
+```
+
 その後は通常のアップデートの手順と同じです。
