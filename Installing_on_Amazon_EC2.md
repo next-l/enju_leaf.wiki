@@ -71,6 +71,7 @@ Gemfileを保存し、依存ライブラリをインストールします。
 
 ```bash
 $ gem1.9 install bundler
+$ gem1.9 install charlock_holmes -- --with-icu-dir=/usr
 $ bundle update
 ```
 
