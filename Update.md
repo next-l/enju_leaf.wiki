@@ -2,8 +2,8 @@
 
 ```bash
 $ cd enju_leaf
-$ git pull origin 1.0
-$ bundle update
+$ git pull origin master
+$ bundle
 $ rake db:migrate RAILS_ENV=production
 $ rake assets:precompile
 ```
@@ -40,6 +40,7 @@ $ rake assets:precompile
 6. アップデート用のスクリプトを実行します。
 ```bash
 $ rake enju:update:to_1_0_5 RAILS_ENV=production
+$ rake enju:copy_config_files
 ```
 
 7. 定時に実行される処理(cronタスク)を再設定します。
@@ -55,3 +56,14 @@ set :path, '/path/to/enju_leaf'
 ```bash
 $ whenever --update-crontab
 ```
+
+## 1.1.0.beta1からのアップデート
+
+設定ファイルをコピーします。
+
+```bash
+$ git pull origin master
+$ rake enju:copy_config_files
+```
+
+その後は通常のアップデートの手順と同じです。
