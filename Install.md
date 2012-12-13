@@ -140,10 +140,10 @@ $ git clone git://github.com/nabeta/enju_leaf.git
 $ cd enju_leaf
 ```
 
-言語の判別にcharlock_holmesを使用する場合、charlock_holmesをインストールします。
+言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、charlock_holmesをインストールします。
 
 ```bash
-$ gem install charlock_holmes --with-icu-dir=/usr
+$ gem install charlock_holmes -- --with-icu-dir=/usr
 ```
 
 使用しない（できない）場合、charlock_holmesを無効にします。Gemfileの40行目をコメントアウトします。
