@@ -31,7 +31,7 @@ Ubuntuは12.04以降を推奨します。
 ```bash
 $ sudo apt-get install ruby1.9.1-dev
 $ sudo apt-get install memcached imagemagick libicu-dev \
- openjdk-6-jre-headless git libxslt1-dev build-essential nodejs redis-server
+ openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 ```
