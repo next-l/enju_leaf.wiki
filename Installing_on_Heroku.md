@@ -54,7 +54,7 @@ Herokuではcharlock_holmes（文字コード判別・変換に使用するラ�
 
 ```bash
 $ cp config/application.rb.sample config/application.rb
-$ cp config/database.yml-pgsql.sample config/database.yml
+$ cp config/database.yml.sample-pgsql config/database.yml
 $ gem install bundler
 $ bundle
 ```
