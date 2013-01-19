@@ -50,7 +50,7 @@ $ cd enju_leaf
 データベースの設定ファイルを編集します。ここではPostgreSQLを使用する例を示しています。
 
 ```bash
-$ cp config/database.yml-pgsql.sample config/database.yml
+$ cp config/database.yml.sample-pgsql config/database.yml
 $ vi config/database.yml
 ```
 
