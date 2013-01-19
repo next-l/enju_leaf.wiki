@@ -165,7 +165,7 @@ end
 設定ファイルをコピーし、PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
 
 ```bash
-$ cp config/database.yml-pgsql config/database.yml
+$ cp config/database.yml.sample-pgsql config/database.yml
 $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 ```
 
@@ -186,7 +186,7 @@ Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 Edit Gemfile.
 
 ```bash
-$ cp config/database.yml-mysql config/database.yml
+$ cp config/database.yml.sample-mysql config/database.yml
 $ vi ./Gemfile
 ```
 
@@ -242,7 +242,7 @@ $ mysqladmin variables -u root -p yourdbpassword | grep socket
 Edit Gemfile.
 
 ```bash
-$ cp config/database.yml-sqlite config/database.yml
+$ cp config/database.yml.sample-sqlite config/database.yml
 $ vi ./Gemfile
 ```
 
