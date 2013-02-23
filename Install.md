@@ -122,7 +122,7 @@ export PATH=/usr/local/bin:$PATH
 変更を反映させます。
 
 ```bash
-$ source ~/.bash_profile
+$ source ~/.profile
 ```
 
 ***
