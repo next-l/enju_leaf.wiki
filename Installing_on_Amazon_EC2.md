@@ -81,6 +81,7 @@ $ bundle update
 
 ```bash
 $ rails g enju_leaf:setup
+$ rake db:create:all
 $ rake db:migrate RAILS_ENV=production
 $ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
