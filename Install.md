@@ -268,12 +268,25 @@ $ mysqladmin variables -u root -p yourdbpassword | grep socket
 $ bundle install
 ```
 
-データベース、初期設定ファイル、CSSとJavaScriptのキャッシュの作成を行います。
+インストールスクリプトを実行します。
 
 ```bash
 $ rails g enju_leaf:setup
 $ rake db:migrate RAILS_ENV=production
 $ RAILS_ENV=production rails g enju_leaf:quick_install
+```
+
+検索サーバを起動します。
+
+```bash
+$ rake sunspot:solr:start RAILS_ENV=production
+```
+
+初期設定ファイル、CSSとJavaScriptのキャッシュの作成を行います。
+
+```bash
+$ rake db:seed RAILS_ENV=production
+$ rake assets:precompile
 ```
 
 定時に実行される処理(cronタスク)を登録します。
