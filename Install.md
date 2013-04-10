@@ -299,7 +299,7 @@ $ whenever --update-crontab
 
 ## アプリケーションの起動
 
-Webサーバと非同期処理用サーバを起動します。
+非同期処理用サーバとWebサーバを起動します。
 
 ```bash
 $ rake resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
