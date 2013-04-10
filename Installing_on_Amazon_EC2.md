@@ -30,8 +30,10 @@ PostgreSQLとmemcachedを起動し、自動起動を設定します。
 ```bash
 $ sudo /etc/init.d/postgresql start
 $ sudo /etc/init.d/memcached start
+$ sudo /etc/init.d/redis start
 $ sudo chkconfig postgresql on
 $ sudo chkconfig memcached on
+$ sudo chkconfig redis on
 ```
 
 PostgreSQLのユーザを作成します。
@@ -96,9 +98,10 @@ $ rake db:seed RAILS_ENV=production
 $ rake assets:precompile
 ```
 
-Webサーバを起動します。
+非同期処理用サーバとWebサーバを起動します。
 
 ```bash
+$ rake resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
 $ rails s -e production
 ```
 
