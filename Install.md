@@ -9,9 +9,9 @@
 ### サーバ側
 
 * Ruby
- * Ruby > 1.9.3 （1.8系では動作しません）
+ * Ruby 1.9.3, 2.0.0 （1.8系では動作しません）
 * Ruby on Rails 3.2 （最新版を推奨）
-* Java SE 6 / 7
+* Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
@@ -138,29 +138,53 @@ Ruby 1.9.3がインストールされておらず、またお使いのOSのパ�
 
 ## Enju Leaf本体のインストール
 
-Next-L Enjuのソースコードを取得します。
+railsをインストールし、新しいRailsアプリケーションを作成します。
 
 ```bash
 $ gem install bundler
-$ git clone git://github.com/nabeta/enju_leaf.git
-$ cd enju_leaf
+$ gem install rails
+$ rails new your_enju -d postgresql # PostgreSQLを使用する場合
+$ rails new your_enju -d mysql # MySQLを使用する場合
+$ rails new your_enju -d sqlite3 # SQLiteを使用する場合
 ```
 
-言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、charlock_holmesをインストールします。
+アプリケーションのディレクトリに移動し、Gemfileを編集します。
+
+```bash
+$ cd your_enju
+$ vi Gemfile
+```
+
+Gemfileに次の行を追加します。
+
+```ruby
+gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_flower'
+gem 'enju_ndl'
+gem 'enju_circulation'
+gem 'enju_subject'
+gem 'sunspot_solr'
+```
+
+言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、charlock_holmesをインストールし、Gemfileに追加します。
 
 ```bash
 $ gem install charlock_holmes -- --with-icu-dir=/usr
+$ vi Gemfile
 ```
 
-使用しない（できない）場合、charlock_holmesを無効にします。Gemfileの40行目をコメントアウトします。
-
-```ruby
-  gem 'kgio'
-  # gem 'charlock_holmes' # コメントアウト
-end
+```
+gem 'charlock_holmes' # この行を追加
 ```
 
-(以下、特に断りのない限り、enju_leaf/以下での作業となります。)
+node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集します。
+
+```
+  # See https://github.com/sstephenson/execjs#readme for more supported runtimes
+  gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
+```
+
+(以下、特に断りのない限り、your_enju/以下での作業となります。)
 
 ***
 
@@ -168,10 +192,9 @@ end
 
 ### PostgreSQL
 
-設定ファイルをコピーし、PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
+PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
 
 ```bash
-$ cp config/database.yml.sample-pgsql config/database.yml
 $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 ```
 
@@ -179,7 +202,7 @@ config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。コロ�
 Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 
 ```yaml
-    production:
+    development:
       adapter: postgresql
       database: enju_production
       username: yourdbuser
@@ -187,21 +210,6 @@ Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
 ```
 
 ### MySQL
-
-設定ファイルをコピーし、Gemfile を編集します。
-Edit Gemfile.
-
-```bash
-$ cp config/database.yml.sample-mysql config/database.yml
-$ vi ./Gemfile
-```
-
-gem 'pg'の行をコメントアウトして、gem 'mysql2'を追記してください。
-
-```ruby
-  #gem 'pg'
-  gem 'mysql2'
-```
 
 MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
 Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
@@ -212,7 +220,7 @@ $ vi /etc/my.cnf # OSや環境によって場所は異なります
 
 以下の行がなければ追加します。
 
-<pre>
+```
 [mysql]
 default-character-set=utf8
 
@@ -221,13 +229,13 @@ default-character-set=utf8
 character_set_server=utf8
 skip-character-set-client-handshake
 default-storage-engine = innodb
-</pre>
+```
 
 config/database.yml の17-20, 30-32, 37-39行目を編集します。コロン(:)の前には必ずスペースを入れてください。
 Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
 
 ```yaml
-    production:
+    development:
       adapter: mysql2
       database: enju_production
       username: yourdbuser
@@ -244,74 +252,30 @@ $ mysqladmin variables -u root -p yourdbpassword | grep socket
 
 ### SQLite
 
-設定ファイルをコピーし、Gemファイルを編集します。
-Edit Gemfile.
-
-```bash
-$ cp config/database.yml.sample-sqlite config/database.yml
-$ vi ./Gemfile
-```
-
-以下のように変更します。
-
-```ruby
-  #gem 'pg'
-  gem 'sqlite3'
-```
+特に設定することはありません。
 
 ***
 
 ## Enju Leaf本体のインストール(続)
 
-node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの118行目を編集します。
-
-```
-  # See https://github.com/sstephenson/execjs#readme for more supported runtimes
-  gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
-```
-
 必要なライブラリをインストールします。
 
 ```bash
-$ bundle
+$ bundle install
 ```
 
 データベース、初期設定ファイル、CSSとJavaScriptのキャッシュの作成を行います。
 
 ```bash
-$ cp config/application.rb.sample config/application.rb
-$ rake enju:setup RAILS_ENV=production
-$ rake assets:precompile
+$ rails g enju_leaf:setup
+$ rake db:migrate RAILS_ENV=production
+$ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
 
-定時に実行される処理(cronタスク)の設定ファイルを編集します。
-
-```bash
-$ vi config/schedule.rb
-```
-
-```ruby
-# line 22. change the path
-# enju_leafを展開したディレクトリを指定する。 eg. set :path, '/home/nabeta/enju_leaf'
-set :path, '/path/to/enju_leaf'
-```
-
-処理を登録します。
+定時に実行される処理(cronタスク)を登録します。
 
 ```bash
 $ whenever --update-crontab
-```
-
-検索サーバを起動します。
-
-```bash
-$ rake sunspot:solr:start RAILS_ENV=production
-```
-
-初期データを登録します。
-
-```bash
-$ rake db:seed RAILS_ENV=production
 ```
 
 インストール作業はこれで完了です。
@@ -321,8 +285,8 @@ $ rake db:seed RAILS_ENV=production
 Webサーバと非同期処理用サーバを起動します。
 
 ```bash
-$ rake resque:work RAILS_ENV=production QUEUE=* BACKGROUND=yes
-$ rails server -e production -p 3000
+$ rake resque:work QUEUE=* BACKGROUND=yes
+$ rails server -p 3000
 ```
 
 Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
@@ -332,12 +296,12 @@ Go to http://localhost:3000/ with your web browser. The default account is "admi
 WebサーバはCtrl + Cで停止します。検索サーバは以下のようにして停止します。
 
 ```bash
-$ rake sunspot:solr:stop RAILS_ENV=production
+$ rake sunspot:solr:stop
 ```
 
 再度起動する場合は、検索サーバ→Webサーバの順に起動します。
 
 ```bash
-$ rake sunspot:solr:start RAILS_ENV=production
-$ rails server -e production -p 3000
+$ rake sunspot:solr:start
+$ rails server -p 3000
 ```
