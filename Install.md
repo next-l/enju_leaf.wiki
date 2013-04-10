@@ -285,8 +285,8 @@ $ whenever --update-crontab
 Webサーバと非同期処理用サーバを起動します。
 
 ```bash
-$ rake resque:work QUEUE=* BACKGROUND=yes
-$ rails server -p 3000
+$ rake resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+$ rails server -p 3000 -e production
 ```
 
 Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
@@ -296,12 +296,12 @@ Go to http://localhost:3000/ with your web browser. The default account is "admi
 WebサーバはCtrl + Cで停止します。検索サーバは以下のようにして停止します。
 
 ```bash
-$ rake sunspot:solr:stop
+$ rake sunspot:solr:stop RAILS_ENV=production
 ```
 
 再度起動する場合は、検索サーバ→Webサーバの順に起動します。
 
 ```bash
 $ rake sunspot:solr:start
-$ rails server -p 3000
+$ rails server -p 3000 -e production
 ```
