@@ -37,24 +37,18 @@ $ exit
 
 この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
 
-ローカルでの作業に戻ります。enju_leafのソースコードを取得します。
+ローカルでの作業に戻ります。新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
 
 ```bash
-$ git clone git://github.com/nabeta/enju_leaf.git
-$ cd enju_leaf
+$ rails new enju_heroku -d postgresql --skip-bundle
+$ cd enju_heroku
 ```
 
-Herokuではcharlock_holmes（文字コード判別・変換に使用するライブラリ）が使用できないので無効にします。Gemfileの40行目を編集します。
+Herokuではcharlock_holmes（文字コード判別・変換に使用するライブラリ）が使用できません。
 
-```ruby
-  #gem 'charlock_holmes' # 行頭に"#"を追加する
-```
-
-初期設定ファイルを作成し、依存ライブラリをインストールします。HerokuではPostgreSQLを使用します。
+初期設定ファイルを作成し、依存ライブラリをインストールします。
 
 ```bash
-$ cp config/application.rb.sample config/application.rb
-$ cp config/database.yml.sample-pgsql config/database.yml
 $ gem install bundler
 $ bundle
 ```
@@ -62,8 +56,9 @@ $ bundle
 初期設定ファイルをコピーし、CSSとJavaScriptのキャッシュを作成します。
 
 ```bash
-$ rake enju:copy_config_files
-$ rake enju:generate_secret_token
+$ rails g enju_leaf:setup
+$ rake db:migrate RAILS_ENV=production
+$ RAILS_ENV=production rails g enju_leaf:quick_install
 $ rake assets:precompile
 ```
 
