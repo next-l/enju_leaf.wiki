@@ -227,12 +227,6 @@ $ rake db:create:all
 
 ## Enju Leaf本体のインストール(続)
 
-必要なライブラリをインストールします。
-
-```bash
-$ bundle install
-```
-
 インストールスクリプトを実行します。
 
 ```bash
