@@ -202,17 +202,6 @@ PostgreSQLのユーザを追加します。以下の例では、ユーザ名をy
 $ sudo su postgres -c createuser yourdbuser -P yourdbpassword
 ```
 
-config/database.yml の10, 11, 37, 38, 43, 44行目を編集します。コロン(:)の前には必ずスペースを入れてください。
-Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
-
-```yaml
-    development:
-      adapter: postgresql
-      database: enju_production
-      username: yourdbuser
-      password: yourdbpassword
-```
-
 データベースを作成します。
 
 ```bash
@@ -239,25 +228,6 @@ default-character-set=utf8
 character_set_server=utf8
 skip-character-set-client-handshake
 default-storage-engine = innodb
-```
-
-config/database.yml の17-20, 30-32, 37-39行目を編集します。コロン(:)の前には必ずスペースを入れてください。
-Edit config/database.yml at the line 17-20, line 30-32, line 37-39.
-
-```yaml
-    development:
-      adapter: mysql2
-      database: enju_production
-      username: yourdbuser
-      password: yourdbpassword
-      socket: /var/run/mysqld/mysqld.sock
-```
-
-MySQLのソケットの場所を確認するには、以下のコマンドを実行します。
-To check the path to MySQL socket, run the following command.
-
-```bash
-$ mysqladmin variables -u root -p yourdbpassword | grep socket
 ```
 
 データベースを作成します。
