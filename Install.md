@@ -147,27 +147,9 @@ railsをインストールし、新しいRailsアプリケーションを作成�
 ```bash
 $ gem install bundler
 $ gem install rails
-$ rails new your_enju -d postgresql --skip-bundle # PostgreSQLを使用する場合
-$ rails new your_enju -d mysql --skip-bundle  # MySQLを使用する場合
-$ rails new your_enju -d sqlite3 --skip-bundle  # SQLiteを使用する場合
-```
-
-アプリケーションのディレクトリに移動し、Gemfileを編集します。
-
-```bash
-$ cd your_enju
-$ vi Gemfile
-```
-
-Gemfileに次の行を追加します。
-
-```ruby
-gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
-gem 'enju_flower', '~> 0.1.0.pre3'
-gem 'enju_ndl', '~> 0.1.0.pre13'
-gem 'enju_circulation', '~> 0.1.0.pre18'
-gem 'enju_subject', '~> 0.1.0.pre10'
-gem 'sunspot_solr'
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle # PostgreSQLを使用する場合
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle  # MySQLを使用する場合
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle  # SQLiteを使用する場合
 ```
 
 言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、charlock_holmesをインストールし、Gemfileに追加します。
