@@ -196,10 +196,10 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
 
 ### PostgreSQL
 
-PostgreSQLのユーザを追加します。以下の例では、ユーザ名をyourdbuser, パスワードをyourdbpasswordとしています。
+PostgreSQLのユーザを追加します。以下の例では、ログイン中のユーザ名をyourdbuserとしています。
 
 ```bash
-$ sudo su postgres -c createuser yourdbuser -P yourdbpassword
+$ sudo su postgres -c createuser yourdbuser
 ```
 
 データベースを作成します。
