@@ -40,29 +40,29 @@ PostgreSQLのユーザを作成します。
 $ sudo su postgres -l -c 'createuser -d ec2-user'
 ```
 
-enju_leafのソースコードを取得します。
+アプリケーションを作成します。ここではPostgreSQLを使用する例を示しています。
 
 ```bash
-$ git clone git://github.com/nabeta/enju_leaf.git
-$ cd enju_leaf
-```
-
-データベースの設定ファイルを編集します。ここではPostgreSQLを使用する例を示しています。
-
-```bash
-$ cp config/database.yml.sample-pgsql config/database.yml
-$ vi config/database.yml
+$ rails new enju_ec2 -d postgresql --skip-bundle
 ```
 
 Gemfileを編集します。
 
 ```bash
+$ cd enju_ec2
 $ vi Gemfile
 ```
 
-118行目を編集します。
-
 ```ruby
+# 以下の行を追加
+gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_flower', '~> 0.1.0.pre3'
+gem 'enju_ndl', '~> 0.1.0.pre13'
+gem 'enju_circulation', '~> 0.1.0.pre18'
+gem 'enju_subject', '~> 0.1.0.pre10'
+gem 'charlock_holmes'
+gem 'sunspot_solr'
+
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
@@ -75,12 +75,12 @@ $ gem1.9 install charlock_holmes -- --with-icu-dir=/usr
 $ bundle update
 ```
 
-初期設定を行います。
+初期設定を行います。インストールスクリプトを実行します。
 
 ```bash
-$ cp config/application.rb.sample config/application.rb
-$ rake enju:setup RAILS_ENV=production
-$ rake assets:precompile
+$ rails g enju_leaf:setup
+$ rake db:migrate RAILS_ENV=production
+$ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
 
 Solrを起動します。
@@ -89,10 +89,11 @@ Solrを起動します。
 $ rake sunspot:solr:start RAILS_ENV=production
 ```
 
-初期データを登録します。
+初期設定ファイル、CSSとJavaScriptのキャッシュの作成を行います。
 
 ```bash
 $ rake db:seed RAILS_ENV=production
+$ rake assets:precompile
 ```
 
 Webサーバを起動します。
