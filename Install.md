@@ -143,9 +143,9 @@ railsをインストールし、新しいRailsアプリケーションを作成�
 ```bash
 $ gem install bundler
 $ gem install rails
-$ rails new your_enju -d postgresql # PostgreSQLを使用する場合
-$ rails new your_enju -d mysql # MySQLを使用する場合
-$ rails new your_enju -d sqlite3 # SQLiteを使用する場合
+$ rails new your_enju -d postgresql --skip-bundle # PostgreSQLを使用する場合
+$ rails new your_enju -d mysql --skip-bundle  # MySQLを使用する場合
+$ rails new your_enju -d sqlite3 --skip-bundle  # SQLiteを使用する場合
 ```
 
 アプリケーションのディレクトリに移動し、Gemfileを編集します。
@@ -159,10 +159,10 @@ Gemfileに次の行を追加します。
 
 ```ruby
 gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
-gem 'enju_flower'
-gem 'enju_ndl'
-gem 'enju_circulation'
-gem 'enju_subject'
+gem 'enju_flower', '~> 0.1.0.pre3'
+gem 'enju_ndl', '~> 0.1.0.pre13'
+gem 'enju_circulation', '~> 0.1.0.pre18'
+gem 'enju_subject', '~> 0.1.0.pre10'
 gem 'sunspot_solr'
 ```
 
