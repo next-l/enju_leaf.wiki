@@ -47,7 +47,7 @@ $ sudo yum install java-1.7.0-openjdk ImageMagick memcached \
 $ sudo chkconfig memcached on
 $ sudo service memcached start
 $ sudo chkconfig redis on
-$ sudo service redid start
+$ sudo service redis start
 ```
 
 PostgreSQLを使用する場合:
