@@ -148,8 +148,8 @@ railsをインストールし、新しいRailsアプリケーションを作成�
 $ gem install bundler
 $ gem install rails
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle # PostgreSQLを使用する場合
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle  # MySQLを使用する場合
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle  # SQLiteを使用する場合
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle # MySQLを使用する場合
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle # SQLiteを使用する場合
 $ cd your_enju
 ```
 
