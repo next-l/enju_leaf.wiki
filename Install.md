@@ -150,6 +150,7 @@ $ gem install rails
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle # PostgreSQLを使用する場合
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle  # MySQLを使用する場合
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle  # SQLiteを使用する場合
+$ cd your_enju
 ```
 
 言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、charlock_holmesをインストールし、Gemfileに追加します。
