@@ -302,6 +302,6 @@ $ rake sunspot:solr:stop RAILS_ENV=production
 再度起動する場合は、検索サーバ→Webサーバの順に起動します。
 
 ```bash
-$ rake sunspot:solr:start
+$ rake sunspot:solr:start RAILS_ENV=production
 $ rails server -p 3000 -e production
 ```
