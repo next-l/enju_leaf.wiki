@@ -2,42 +2,7 @@
 
 次に、Solrを動作させる検索サーバを用意します。Herokuの[Websolrアドオン](https://addons.heroku.com/catalog/websolr)を使用する方法もありますが、最小のプランでも月20ドルかかるため、今回は自分で検索サーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスであれば月10ドル程度（Reserved Instanceを使用）で運用できます。
 
-ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。
-
-```bash
-$ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
-```
-
-
-```bash
-# ここからAmazon EC2のサーバでの作業
-$ sudo yum install tomcat7 git
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.2/apache-solr-3.6.2.tgz
-$ tar zxvf apache-solr-3.6.2.tgz
-$ git clone git://github.com/nabeta/enju_leaf.git
-$ sudo cp apache-solr-3.6.2/example/webapps/solr.war /var/lib/tomcat7/webapps/
-$ sudo cp -a enju_leaf/solr/ /var/lib/tomcat7/
-$ sudo chown -R tomcat /var/lib/tomcat7/solr/
-$ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
-```
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true">
-  <Environment name="solr/home" type="java.lang.String" value="/var/lib/tomcat7/solr" override="true"/>
-</Context>
-```
-
-```bash
-$ sudo /etc/init.d/tomcat7 start
-$ sudo chkconfig tomcat7 on
-$ exit
-# ここまでAmazon EC2のサーバでの作業
-```
-
-この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
-
-ローカルでの作業に戻ります。新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
+新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
 
 ```bash
 $ rails new enju_heroku -d postgresql --skip-bundle
@@ -77,6 +42,43 @@ HerokuのMemcacheアドオンを追加します。
 ```bash
 $ heroku addons:add memcache:5mb
 ```
+
+次に、Amazon EC2上のサーバにログインします。ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。
+
+```bash
+$ scp -r solr ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:~/ -i ~/.ssh/ec2key.pem
+$ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
+```
+
+
+```bash
+# ここからAmazon EC2のサーバでの作業
+$ sudo yum install tomcat7 git
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.2/apache-solr-3.6.2.tgz
+$ tar zxvf apache-solr-3.6.2.tgz
+$ sudo cp apache-solr-3.6.2/example/webapps/solr.war /var/lib/tomcat7/webapps/
+$ sudo cp -a ~/solr /var/lib/tomcat7/
+$ sudo chown -R tomcat /var/lib/tomcat7/solr/
+$ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
+```
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true">
+  <Environment name="solr/home" type="java.lang.String" value="/var/lib/tomcat7/solr" override="true"/>
+</Context>
+```
+
+```bash
+$ sudo /etc/init.d/tomcat7 start
+$ sudo chkconfig tomcat7 on
+$ exit
+# ここまでAmazon EC2のサーバでの作業
+```
+
+この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
+
+ローカルでの作業に戻ります。
 
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。config/sunspot.yml を編集します。
 
