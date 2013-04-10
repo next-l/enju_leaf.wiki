@@ -41,11 +41,13 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ```bash
 $ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-7.noarch.rpm
 $ sudo rpm -ivh epel-release-6-7.noarch.rpm
-$ sudo yum install java-1.6.0-openjdk ImageMagick memcached \
+$ sudo yum install java-1.7.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
 $ sudo chkconfig memcached on
 $ sudo service memcached start
+$ sudo chkconfig redis on
+$ sudo service redid start
 ```
 
 PostgreSQLを使用する場合:
@@ -83,6 +85,8 @@ $ brew install readline openssl
 $ brew link readline openssl
 $ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p392
 $ brew install memcached imagemagick node redis
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.memcached.plist
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
 ```
 
 PostgreSQLを使用する場合:
@@ -173,13 +177,13 @@ $ gem install charlock_holmes -- --with-icu-dir=/usr
 $ vi Gemfile
 ```
 
-```
+```ruby
 gem 'charlock_holmes' # この行を追加
 ```
 
 node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集します。
 
-```
+```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
