@@ -213,6 +213,12 @@ Edit config/database.yml at the line 10, 11, 37 ,38, 43, 44.
       password: yourdbpassword
 ```
 
+データベースを作成します。
+
+```bash
+$ rake db:create:all
+```
+
 ### MySQL
 
 MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
@@ -252,6 +258,12 @@ To check the path to MySQL socket, run the following command.
 
 ```bash
 $ mysqladmin variables -u root -p yourdbpassword | grep socket
+```
+
+データベースを作成します。
+
+```bash
+$ rake db:create:all
 ```
 
 ### SQLite
