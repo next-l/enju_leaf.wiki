@@ -81,7 +81,7 @@ $ sudo install ruby git postgresql-server memcached ImageMagick java-1.7.0-openj
 ```bash
 $ brew install readline openssl
 $ brew link readline openssl
-$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p385
+$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p392
 $ brew install memcached imagemagick node redis
 ```
 
@@ -131,7 +131,7 @@ Ruby 1.9.3がインストールされているかどうかを確認します。�
 
 ```bash
 $ ruby -v
-ruby 1.9.3p385 (2013-02-06 revision 39114) [x86_64-darwin12.2.0]
+ruby 1.9.3p392 (2013-02-22 revision 39386) [x86_64-darwin12.2.0]
 ```
 
 Ruby 1.9.3がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
