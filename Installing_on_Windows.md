@@ -7,7 +7,7 @@
 * [Couchbase Server](http://www.couchbase.com/download)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows)
 
-以下はdevelopment環境でのインストールです。操作はすべて"Command Prompt with Ruby and Rails"のウインドウで行います。
+以下はdevelopment環境でのインストールです。操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
 
 以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
 
@@ -53,6 +53,12 @@ rake sunspot:solr:run
 
 ```
 rake db:seed
+```
+
+以下の出力があれば登録に成功しています。
+
+```
+Administrator account created.
 ```
 
 Webサーバを起動します。
