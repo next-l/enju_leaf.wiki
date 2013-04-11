@@ -1,0 +1,57 @@
+## How to install Next-L Enju on Windows
+
+### 必要なもの (Prerequisites)
+
+* [RailsInstaller](http://railsinstaller.org/)
+* [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Couchbase Server](http://www.couchbase.com/download)
+* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows)
+
+以下の内容のテキストファイルを作ります。ファイル名は template.txt とします。
+
+```ruby
+gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_flower', '~> 0.1.0.pre3'
+gem 'enju_ndl', '~> 0.1.0.pre14'
+gem 'enju_circulation', '~> 0.1.0.pre19'
+gem 'enju_subject', '~> 0.1.0.pre11'
+gem 'sunspot_solr'
+```
+
+アプリケーションを作成します。
+
+```
+rails new your_enju -m template.txt -d sqlite3
+cd your_enju
+
+インストールスクリプトを実行します。
+
+```
+rails g enju_leaf:setup
+rake db:migrate
+rails g enju_leaf:quick_install
+```
+
+Windowsは検索サーバの起動と終了の方法が異なります。以下のコマンドで起動します。
+
+```
+rake sunspot:solr:run
+```
+
+検索サーバが起動しているウインドウは閉じないでください。
+
+"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。
+
+```
+rake db:seed
+```
+
+Webサーバを起動します。
+
+```
+rails server
+```
+
+Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
+
+WebサーバとWebサーバは、それぞれのコマンドプロンプトの画面からCtrl + Cで停止します。
