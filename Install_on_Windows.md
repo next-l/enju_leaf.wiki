@@ -7,7 +7,9 @@
 * [Couchbase Server](http://www.couchbase.com/download)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows)
 
-以下の内容のテキストファイルを作ります。ファイル名は template.txt とします。
+操作はすべて"Command Prompt with Ruby and Rails"のウインドウで行います。
+
+以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
 
 ```ruby
 gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
@@ -21,7 +23,7 @@ gem 'sunspot_solr'
 アプリケーションを作成します。
 
 ```
-rails new your_enju -m template.txt -d sqlite3
+rails new your_enju -m C:\Sites\template.txt -d sqlite3
 cd your_enju
 ```
 
