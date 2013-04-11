@@ -4,8 +4,8 @@
 
 * [RailsInstaller](http://railsinstaller.org/)
 * [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [Couchbase Server](http://www.couchbase.com/download)
-* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows)
+* [Couchbase Server](http://www.couchbase.com/download) (Community Edition)
+* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
 
 以下はdevelopment環境でのインストールです。操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
 
