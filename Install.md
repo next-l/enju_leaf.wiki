@@ -147,18 +147,30 @@ railsをインストールし、新しいRailsアプリケーションを作成�
 ```bash
 $ gem install bundler
 $ gem install rails
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql # PostgreSQLを使用する場合
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql # MySQLを使用する場合
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 # SQLiteを使用する場合
+$ rails new your_enju -d postgresql # PostgreSQLを使用する場合
+$ rails new your_enju -d mysql # MySQLを使用する場合
+$ rails new your_enju -d sqlite3 #SQLiteを使用する場合
 $ cd your_enju
 ```
 
-言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、charlock_holmesをインストールし、Gemfileに追加します。
+Gemfileを編集します。
 
 ```bash
-$ gem install charlock_holmes -- --with-icu-dir=/usr
 $ vi Gemfile
 ```
+
+以下の行を追加します。
+
+```ruby
+gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_flower', '~> 0.1.0.pre3'
+gem 'enju_ndl', '~> 0.1.0.pre13'
+gem 'enju_circulation', '~> 0.1.0.pre18'
+gem 'enju_subject', '~> 0.1.0.pre10'
+gem 'sunspot_solr'
+```
+
+言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、以下の行を追加します。
 
 ```ruby
 gem 'charlock_holmes' # この行を追加
@@ -169,6 +181,29 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
 ```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
+```
+
+charlock_holmesを使用する場合、ライブラリを手動でインストールします。
+
+```bash
+$ gem install charlock_holmes -- --with-icu-dir=/usr
+```
+
+その他の依存ライブラリをインストールします。
+
+```bash
+$ bundle
+```
+
+なお、以上の手順を簡略化するためのテンプレートを用意しています。charlock_holmesやtherubyracerを使用する必要がある場合は、手動でGemfileを修正してください。
+
+```bash
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql # PostgreSQLを使用する場合
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql # MySQLを使用する場合
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 # SQLiteを使用する場合
+$ cd your_enju
+$ vi Gemfile # Gemfileを編集ある場合
+$ bundle update # Gemfileを編集した場合
 ```
 
 (以下、特に断りのない限り、your_enju/以下での作業となります。)
