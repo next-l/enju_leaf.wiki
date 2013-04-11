@@ -69,6 +69,12 @@ $ sudo chkconfig mysqld on
 $ sudo service mysqld start
 ```
 
+SQLiteを使用する場合:
+
+```bash
+$ sudo yum install sqlite-devel
+```
+
 ### Fedora
 
 ```bash
