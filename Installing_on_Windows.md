@@ -7,7 +7,7 @@
 * [Couchbase Server](http://www.couchbase.com/download)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows)
 
-操作はすべて"Command Prompt with Ruby and Rails"のウインドウで行います。
+以下はdevelopment環境でのインストールです。操作はすべて"Command Prompt with Ruby and Rails"のウインドウで行います。
 
 以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
 
