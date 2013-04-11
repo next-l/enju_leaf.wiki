@@ -289,6 +289,12 @@ $ rake sunspot:solr:start RAILS_ENV=production
 $ rake db:seed RAILS_ENV=production
 ```
 
+以下の出力があれば登録に成功しています。
+
+```
+Administrator account created.
+```
+
 定時に実行される処理(cronタスク)を登録します。
 
 ```bash
