@@ -23,6 +23,7 @@ gem 'sunspot_solr'
 ```
 rails new your_enju -m template.txt -d sqlite3
 cd your_enju
+```
 
 インストールスクリプトを実行します。
 
