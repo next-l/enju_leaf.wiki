@@ -301,7 +301,7 @@ $ whenever --update-crontab
 非同期処理用サーバとWebサーバを起動します。
 
 ```bash
-$ rake resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+$ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
 $ rails server -p 3000 -e production
 ```
 
