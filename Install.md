@@ -207,7 +207,7 @@ $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql # Pos
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql # MySQLを使用する場合
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 # SQLiteを使用する場合
 $ cd your_enju
-$ vi Gemfile # Gemfileを編集ある場合
+$ vi Gemfile # Gemfileを編集する場合
 $ bundle update # Gemfileを編集した場合
 ```
 
