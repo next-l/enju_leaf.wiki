@@ -145,8 +145,7 @@ Ruby 1.9.3がインストールされておらず、またお使いのOSのパ�
 railsをインストールし、新しいRailsアプリケーションを作成します。
 
 ```bash
-$ gem install bundler
-$ gem install rails
+$ gem install bundler rails
 $ rails new your_enju -d postgresql --skip-bundle # PostgreSQLを使用する場合
 $ rails new your_enju -d mysql --skip-bundle # MySQLを使用する場合
 $ rails new your_enju -d sqlite3 --skip-bundle #SQLiteを使用する場合
