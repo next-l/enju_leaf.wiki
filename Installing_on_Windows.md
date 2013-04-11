@@ -41,9 +41,15 @@ Windowsは検索サーバの起動と終了の方法が異なります。以下�
 rake sunspot:solr:run
 ```
 
+以下の出力があれば起動に成功しています。
+
+```
+2013-04-12 03:38:10.457:INFO::Started SocketConnector@0.0.0.0:8982
+```
+
 検索サーバが起動しているウインドウは閉じないでください。
 
-"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。
+"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
 
 ```
 rake db:seed
