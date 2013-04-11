@@ -52,7 +52,7 @@ rake db:seed
 Webサーバを起動します。
 
 ```
-rails server
+rails s
 ```
 
 Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
