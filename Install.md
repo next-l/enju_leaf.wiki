@@ -302,7 +302,7 @@ $ whenever --update-crontab
 
 ```bash
 $ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
-$ rails server -p 3000 -e production
+$ rails s -p 3000 -e production
 ```
 
 Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
@@ -319,5 +319,5 @@ $ rake sunspot:solr:stop RAILS_ENV=production
 
 ```bash
 $ rake sunspot:solr:start RAILS_ENV=production
-$ rails server -p 3000 -e production
+$ rails s -p 3000 -e production
 ```
