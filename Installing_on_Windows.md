@@ -24,23 +24,23 @@ gem 'sunspot_solr'
 アプリケーションを作成します。
 
 ```
-rails new your_enju -m C:\Sites\template.txt -d sqlite3
-cd your_enju
+> rails new your_enju -m C:\Sites\template.txt -d sqlite3
+> cd your_enju
 ```
 
 インストールスクリプトを実行します。
 
 ```
-rails g enju_leaf:setup
-set RAILS_ENV=production
-rake db:migrate
-rails g enju_leaf:quick_install
+> rails g enju_leaf:setup
+> set RAILS_ENV=production
+> rake db:migrate
+> rails g enju_leaf:quick_install
 ```
 
 Windowsは検索サーバの起動と終了の方法が異なります。以下のコマンドで起動します。
 
 ```
-rake sunspot:solr:run
+> rake sunspot:solr:run
 ```
 
 以下の出力があれば起動に成功しています。
@@ -54,7 +54,7 @@ rake sunspot:solr:run
 "Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
 
 ```
-rake db:seed RAILS_ENV=production
+> rake db:seed RAILS_ENV=production
 ```
 
 以下の出力があれば登録に成功しています。
@@ -66,7 +66,7 @@ Administrator account created.
 Webサーバを起動します。
 
 ```
-rails s -e production
+> rails s -e production
 ```
 
 Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
