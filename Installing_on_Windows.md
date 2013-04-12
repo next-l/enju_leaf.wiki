@@ -1,3 +1,5 @@
+Unix系OSでの一般的なインストールの手順は、 [[Install]] をご覧ください。
+
 ## How to install Next-L Enju on Windows
 
 ### 必要なもの (Prerequisites)
