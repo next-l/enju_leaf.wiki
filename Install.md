@@ -218,7 +218,7 @@ charlock_holmesを使用する場合、ライブラリを手動でインスト�
 $ gem install charlock_holmes -- --with-icu-dir=/usr
 ```
 
-その他の依存ライブラリをインストール、初期設定用のファイルをコピーします。
+その他の依存ライブラリをインストールし、初期設定用のファイルをコピーします。
 
 ```bash
 $ bundle
