@@ -153,9 +153,9 @@ railsをインストールし、新しいRailsアプリケーションを作成�
 
 ```bash
 $ gem install bundler rails
-$ rails new your_enju -d postgresql --skip-bundle # PostgreSQLを使用する場合
-$ rails new your_enju -d mysql --skip-bundle # MySQLを使用する場合
-$ rails new your_enju -d sqlite3 --skip-bundle #SQLiteを使用する場合
+# 以下はPostgreSQLを使用する場合。MySQLを使用する場合は"postgresql"を"mysql"に、
+# SQLiteを使用する場合は"sqlite3"に変更すること
+$ rails new your_enju -d postgresql --skip-bundle
 $ cd your_enju
 ```
 
