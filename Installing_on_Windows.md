@@ -46,7 +46,7 @@ rake sunspot:solr:run
 以下の出力があれば起動に成功しています。
 
 ```
-2013-04-12 03:38:10.457:INFO::Started SocketConnector@0.0.0.0:8982
+2013-04-12 03:38:10.457:INFO::Started SocketConnector@0.0.0.0:8983
 ```
 
 検索サーバが起動しているウインドウは閉じないでください。
