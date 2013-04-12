@@ -4,6 +4,7 @@
 
 * [RailsInstaller](http://railsinstaller.org/)
 * [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [node.js](http://nodejs.org/)
 * [Couchbase Server](http://www.couchbase.com/download) (Community Edition)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
 
@@ -31,6 +32,7 @@ cd your_enju
 
 ```
 rails g enju_leaf:setup
+set RAILS_ENV=production
 rake db:migrate
 rails g enju_leaf:quick_install
 ```
@@ -64,7 +66,7 @@ Administrator account created.
 Webサーバを起動します。
 
 ```
-rails s
+rails s -e production
 ```
 
 Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
