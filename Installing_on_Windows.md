@@ -23,6 +23,10 @@ gem 'enju_ndl', '~> 0.1.0.pre13'
 gem 'enju_circulation', '~> 0.1.0.pre19'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
+
+run 'bundle'
+
+generate 'enju_leaf:setup'
 ```
 
 アプリケーションを作成します。
@@ -35,7 +39,6 @@ gem 'sunspot_solr'
 インストールスクリプトを実行します。
 
 ```
-> rails g enju_leaf:setup
 > set RAILS_ENV=production
 > rake db:migrate
 > rails g enju_leaf:quick_install
