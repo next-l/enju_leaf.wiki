@@ -168,11 +168,11 @@ $ vi Gemfile
 以下の行を追加します。
 
 ```ruby
-gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_leaf', '~> 1.1.0.beta3'
 gem 'enju_flower', '~> 0.1.0.pre3'
 gem 'enju_ndl', '~> 0.1.0.pre13'
-gem 'enju_circulation', '~> 0.1.0.pre18'
-gem 'enju_subject', '~> 0.1.0.pre10'
+gem 'enju_circulation', '~> 0.1.0.pre19'
+gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
 ```
 
