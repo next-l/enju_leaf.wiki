@@ -5,7 +5,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 ### 必要なもの (Prerequisites)
 
 * [RailsInstaller](http://railsinstaller.org/)
-* [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Java SE 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [node.js](http://nodejs.org/)
 * [Couchbase Server](http://www.couchbase.com/download) (Community Edition)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
