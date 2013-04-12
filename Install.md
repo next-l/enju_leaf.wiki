@@ -80,7 +80,7 @@ $ sudo yum install sqlite-devel
 
 ```bash
 $ sudo yum install ruby git memcached ImageMagick java-1.7.0-openjdk \
- curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis
+ curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis nodejs
 ```
 
 PostgreSQLを使用する場合:
@@ -200,7 +200,7 @@ gem 'sunspot_solr'
 gem 'charlock_holmes' # この行を追加
 ```
 
-node.jsをインストールしていない場合（上記の例ではCentOSやFedora）、Gemfileの以下の行を編集します。
+node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集します。
 
 ```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
