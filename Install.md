@@ -204,9 +204,9 @@ $ bundle
 なお、以上の手順を簡略化するためのテンプレートを用意しています。charlock_holmesやtherubyracerを使用する必要がある場合は、手動でGemfileを修正してください。
 
 ```bash
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql # PostgreSQLを使用する場合
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql # MySQLを使用する場合
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 # SQLiteを使用する場合
+# 以下はPostgreSQLを使用する場合。MySQLを使用する場合は"postgresql"を"mysql"に、
+# SQLiteを使用する場合は"sqlite3"に変更すること
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql
 $ cd your_enju
 $ vi Gemfile # Gemfileを編集する場合
 $ bundle update # Gemfileを編集した場合
