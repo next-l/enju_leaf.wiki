@@ -205,7 +205,7 @@ gem 'sunspot_solr'
 gem 'charlock_holmes' # この行を追加
 ```
 
-node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集します。
+node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集し、therubyracerを有効にします。
 
 ```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
