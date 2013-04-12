@@ -71,6 +71,6 @@ Webサーバを起動します。
 > rails s -e production
 ```
 
-Webブラウザで http://localhost:3000/ を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
+Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
 
 検索サーバとWebサーバは、それぞれのコマンドプロンプトの画面からCtrl + Cで停止します。
