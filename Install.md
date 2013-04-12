@@ -197,6 +197,10 @@ gem 'enju_ndl', '~> 0.1.0.pre13'
 gem 'enju_circulation', '~> 0.1.0.pre19'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
+
+run 'bundle'
+
+generate 'enju_leaf:setup'
 ```
 
 言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、以下の行を追加します。
@@ -218,10 +222,11 @@ charlock_holmesを使用する場合、ライブラリを手動でインスト�
 $ gem install charlock_holmes -- --with-icu-dir=/usr
 ```
 
-その他の依存ライブラリをインストールします。
+その他の依存ライブラリをインストール、初期設定用のファイルをコピーします。
 
 ```bash
 $ bundle
+$ rails g enju_leaf:setup
 ```
 
 なお、以上の手順を簡略化するためのテンプレートを用意しています。charlock_holmesやtherubyracerを使用する必要がある場合は、手動でGemfileを修正してください。
@@ -295,7 +300,6 @@ $ rake db:create:all
 インストールスクリプトを実行します。
 
 ```bash
-$ rails g enju_leaf:setup
 $ rake db:migrate RAILS_ENV=production
 $ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
