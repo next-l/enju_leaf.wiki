@@ -79,8 +79,26 @@ $ sudo yum install sqlite-devel
 ### Fedora
 
 ```bash
-$ sudo install ruby git postgresql-server memcached ImageMagick java-1.7.0-openjdk \
- curl-devel openssl-devel ruby-devel postgresql-devel gcc-c++ libxslt-devel redis
+$ sudo yum install ruby git memcached ImageMagick java-1.7.0-openjdk \
+ curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis
+```
+
+PostgreSQLを使用する場合:
+
+```bash
+$ sudo yum install postgresql-server postgresql-devel
+```
+
+MySQLを使用する場合:
+
+```bash
+$ sudo yum install mysql-server mysql-devel
+```
+
+SQLiteを使用する場合:
+
+```bash
+$ sudo yum install sqlite-devel
 ```
 
 ### MacOSX
@@ -155,7 +173,7 @@ railsをインストールし、新しいRailsアプリケーションを作成�
 $ gem install bundler rails
 # 以下はPostgreSQLを使用する場合。MySQLを使用する場合は"postgresql"を"mysql"に、
 # SQLiteを使用する場合は"sqlite3"に変更すること
-$ rails new your_enju -d postgresql --skip-bundle
+$ rails new your_enju --skip-bundle -d postgresql
 $ cd your_enju
 ```
 
@@ -182,7 +200,7 @@ gem 'sunspot_solr'
 gem 'charlock_holmes' # この行を追加
 ```
 
-node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集します。
+node.jsをインストールしていない場合（上記の例ではCentOSやFedora）、Gemfileの以下の行を編集します。
 
 ```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
