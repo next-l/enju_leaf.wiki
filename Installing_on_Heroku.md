@@ -24,7 +24,6 @@ $ bundle
 $ rails g enju_leaf:setup
 $ rake db:migrate RAILS_ENV=production
 $ RAILS_ENV=production rails g enju_leaf:quick_install
-$ rake assets:precompile
 ```
 
 Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
