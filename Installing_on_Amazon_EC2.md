@@ -57,14 +57,15 @@ $ vi Gemfile
 
 ```ruby
 # 以下の行を追加
-gem 'enju_leaf', :git => 'git://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_leaf', '~> 1.1.0.beta3'
 gem 'enju_flower', '~> 0.1.0.pre3'
 gem 'enju_ndl', '~> 0.1.0.pre13'
-gem 'enju_circulation', '~> 0.1.0.pre18'
-gem 'enju_subject', '~> 0.1.0.pre10'
-gem 'charlock_holmes'
+gem 'enju_circulation', '~> 0.1.0.pre19'
+gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
+```
 
+```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
@@ -102,7 +103,7 @@ $ rake assets:precompile
 非同期処理用サーバとWebサーバを起動します。
 
 ```bash
-$ rake resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+$ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
 $ rails s -e production
 ```
 
