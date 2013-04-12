@@ -10,7 +10,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 * [Couchbase Server](http://www.couchbase.com/download) (Community Edition)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
 
-以下はdevelopment環境でのインストールです。操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
+以下はproduction環境でのインストールです。操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
 
 以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
 
