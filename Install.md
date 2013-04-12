@@ -87,12 +87,17 @@ PostgreSQLを使用する場合:
 
 ```bash
 $ sudo yum install postgresql-server postgresql-devel
+$ sudo service postgresql initdb
+$ sudo chkconfig postgresql on
+$ sudo service postgresql start
 ```
 
 MySQLを使用する場合:
 
 ```bash
 $ sudo yum install mysql-server mysql-devel
+$ sudo chkconfig mysqld on
+$ sudo service mysqld start
 ```
 
 SQLiteを使用する場合:
