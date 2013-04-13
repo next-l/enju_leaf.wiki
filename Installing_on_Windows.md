@@ -40,7 +40,10 @@ generate 'enju_leaf:setup'
 インストールスクリプトを実行します。
 
 ```
-> set RAILS_ENV=production # development環境の場合は入力しないこと
+# development環境の場合は、次の行は入力しないこと
+> set RAILS_ENV=production
+
+# 以下の行はdevelopment/productionとも共通
 > rake db:migrate
 > rails g enju_leaf:quick_install
 ```
