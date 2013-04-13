@@ -11,10 +11,9 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 * [Couchbase Server](http://www.couchbase.com/download) (Community Edition) (development環境では不要）
 
 いずれもインストール時の選択肢はデフォルト（「次へ」を選択する）でかまいません。
-
-以下はproduction環境でのインストールです。development環境でのインストールの場合、
-
 操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
+
+以下はproduction環境でのインストールです。development環境でのインストールの場合、一部のコマンドのオプションが異なりますので注意してください。
 
 以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
 
