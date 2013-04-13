@@ -12,7 +12,9 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 
 いずれもインストール時の選択肢はデフォルト（「次へ」を選択する）でかまいません。
 
-以下はproduction環境でのインストールです。操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
+以下はproduction環境でのインストールです。development環境でのインストールの場合、
+
+操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
 
 以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
 
@@ -39,7 +41,7 @@ generate 'enju_leaf:setup'
 インストールスクリプトを実行します。
 
 ```
-> set RAILS_ENV=production
+> set RAILS_ENV=production # development環境の場合は入力しないこと
 > rake db:migrate
 > rails g enju_leaf:quick_install
 ```
@@ -61,6 +63,7 @@ Windowsは検索サーバの起動と終了の方法が異なります。以下�
 "Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
 
 ```
+# development環境の場合、"RAILS_ENV=production"は不要
 > rake db:seed RAILS_ENV=production
 ```
 
@@ -73,6 +76,7 @@ Administrator account created.
 Webサーバを起動します。
 
 ```
+# development環境の場合、"-e production"は不要
 > rails s -e production
 ```
 
