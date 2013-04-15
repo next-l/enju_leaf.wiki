@@ -197,16 +197,11 @@ gem 'enju_ndl', '~> 0.1.0.pre13'
 gem 'enju_circulation', '~> 0.1.0.pre19'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
+gem 'charlock_holmes'
 
 gem 'exception_notification'
 gem 'whenever', :require => false
 gem 'resque-scheduler', :require => 'resque_scheduler'
-```
-
-言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、以下の行を追加します。
-
-```ruby
-gem 'charlock_holmes' # この行を追加
 ```
 
 node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集し、therubyracerを有効にします。
@@ -216,20 +211,14 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
 
-charlock_holmesを使用する場合、ライブラリを手動でインストールします。
-
-```bash
-$ gem install charlock_holmes -- --with-icu-dir=/usr
-```
-
-その他の依存ライブラリをインストールし、初期設定用のファイルをコピーします。
+依存ライブラリをインストールし、初期設定用のファイルをコピーします。
 
 ```bash
 $ bundle
 $ rails g enju_leaf:setup
 ```
 
-なお、以上の手順を簡略化するためのテンプレートを用意しています。charlock_holmesやtherubyracerを使用する必要がある場合は、手動でGemfileを修正してください。
+なお、以上の手順を簡略化するためのテンプレートを用意しています。
 
 ```bash
 # 以下はPostgreSQLを使用する場合。MySQLを使用する場合は"postgresql"を"mysql"に、
