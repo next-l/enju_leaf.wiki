@@ -197,6 +197,10 @@ gem 'enju_ndl', '~> 0.1.0.pre13'
 gem 'enju_circulation', '~> 0.1.0.pre19'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
+
+gem 'exception_notification'
+gem 'whenever', :require => false
+gem 'resque-scheduler', :require => 'resque_scheduler'
 ```
 
 言語の判別にcharlock_holmesを使用する場合（多言語を扱う場合に推奨します）、以下の行を追加します。
