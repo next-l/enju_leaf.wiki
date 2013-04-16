@@ -24,8 +24,11 @@ gem 'enju_ndl', '~> 0.1.0.pre14'
 gem 'enju_circulation', '~> 0.1.0.pre20'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
+gem 'charlock_holmes', :platforms => :mri
 
-run 'bundle'
+gem 'exception_notification'
+gem 'whenever', :require => false
+# gem 'resque-scheduler', :require => 'resque_scheduler'
 ```
 
 アプリケーションを作成します。
