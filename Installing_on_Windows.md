@@ -56,7 +56,6 @@ gem 'whenever', :require => false
 "Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
 
 ```
-> cd your_enju
 # development環境の場合、"RAILS_ENV=production"は不要
 > rake enju_leaf:create_initial_index RAILS_ENV=production
 ```
