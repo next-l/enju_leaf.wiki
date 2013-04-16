@@ -31,16 +31,11 @@ gem 'whenever', :require => false
 # gem 'resque-scheduler', :require => 'resque_scheduler'
 ```
 
-アプリケーションを作成します。
+アプリケーションを作成し、インストールスクリプトを実行します。
 
 ```
 > rails new your_enju -m C:\Sites\template.txt -d sqlite3
 > cd your_enju
-```
-
-インストールスクリプトを実行します。
-
-```
 > rails g enju_leaf:setup
 
 # development環境の場合は、次の行は入力しないこと
