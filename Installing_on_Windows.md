@@ -39,17 +39,10 @@ gem 'whenever', :require => false
 > rails g enju_leaf:setup
 
 # development環境の場合は、次の行は入力しないこと
-> set RAILS_ENV=production
+> set ENJU_ENV=production
 
 # 以下の行はdevelopment/productionとも共通
-> rake db:migrate
 > rails g enju_leaf:quick_install
-```
-
-Windowsは検索サーバの起動と終了の方法が異なります。以下のコマンドで起動します。
-
-```
-> rake sunspot:solr:run
 ```
 
 以下の出力があれば起動に成功しています。
@@ -65,7 +58,7 @@ Windowsは検索サーバの起動と終了の方法が異なります。以下�
 ```
 > cd your_enju
 # development環境の場合、"RAILS_ENV=production"は不要
-> rake db:seed RAILS_ENV=production
+> rake enju_leaf:create_initial_index RAILS_ENV=production
 ```
 
 以下の出力があれば登録に成功しています。
@@ -74,7 +67,20 @@ Windowsは検索サーバの起動と終了の方法が異なります。以下�
 Administrator account created.
 ```
 
-Webサーバを起動します。
+検索サーバが起動しているウインドウで、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
+
+これでインストール作業は完了です。
+
+## アプリケーションの起動
+
+Windowsは検索サーバの起動と終了の方法が異なります。以下のコマンドで起動します。
+
+```
+# development環境の場合、"RAILS_ENV=production"は不要
+> rake sunspot:solr:run RAILS_ENV=production
+```
+
+検索サーバが起動しているウインドウは閉じないでください。次に"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、Webサーバを起動します。
 
 ```
 # development環境の場合、"-e production"は不要
