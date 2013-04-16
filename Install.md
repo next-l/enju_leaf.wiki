@@ -49,6 +49,13 @@ $ sudo chkconfig memcached on
 $ sudo service memcached start
 $ sudo chkconfig redis on
 $ sudo service redis start
+
+# Node.jsのインストール
+$ wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz
+$ tar zxvf node-v0.10.4.tar.gz
+$ cd node-v0.10.4
+$ ./configure && make
+$ sudo make install
 ```
 
 PostgreSQLを使用する場合:
@@ -202,13 +209,6 @@ gem 'charlock_holmes', :platforms => :mri
 gem 'exception_notification'
 gem 'whenever', :require => false
 # gem 'resque-scheduler', :require => 'resque_scheduler'
-```
-
-node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集し、therubyracerを有効にします。
-
-```ruby
-  # See https://github.com/sstephenson/execjs#readme for more supported runtimes
-  gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
 
 依存ライブラリをインストールします。
