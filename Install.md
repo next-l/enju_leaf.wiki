@@ -191,17 +191,17 @@ $ vi Gemfile
 以下の行を追加します。
 
 ```ruby
-gem 'enju_leaf', '~> 1.1.0.beta3'
+gem 'enju_leaf', :git => 'https://github.com/nabeta/enju_leaf.git', :branch => 'gem'
 gem 'enju_flower', '~> 0.1.0.pre3'
 gem 'enju_ndl', '~> 0.1.0.pre14'
 gem 'enju_circulation', '~> 0.1.0.pre20'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
-gem 'charlock_holmes'
+gem 'charlock_holmes', :platforms => :mri
 
 gem 'exception_notification'
 gem 'whenever', :require => false
-gem 'resque-scheduler', :require => 'resque_scheduler'
+# gem 'resque-scheduler', :require => 'resque_scheduler'
 ```
 
 node.jsをインストールしていない場合（上記の例ではCentOS）、Gemfileの以下の行を編集し、therubyracerを有効にします。
@@ -211,11 +211,10 @@ node.jsをインストールしていない場合（上記の例ではCentOS）�
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
 
-依存ライブラリをインストールし、初期設定用のファイルをコピーします。
+依存ライブラリをインストールします。
 
 ```bash
 $ bundle
-$ rails g enju_leaf:setup
 ```
 
 なお、以上の手順を簡略化するためのテンプレートを用意しています。
@@ -244,12 +243,6 @@ PostgreSQLのユーザを追加します。以下の例では、ログイン中�
 $ sudo su postgres -c createuser yourdbuser # -p yourpassword 
 ```
 
-データベースを作成します。
-
-```bash
-$ rake db:create:all
-```
-
 ### MySQL
 
 MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
@@ -272,12 +265,6 @@ skip-character-set-client-handshake
 default-storage-engine = innodb
 ```
 
-データベースを作成します。
-
-```bash
-$ rake db:create:all
-```
-
 ### SQLite
 
 特に設定することはありません。
@@ -289,26 +276,14 @@ $ rake db:create:all
 インストールスクリプトを実行します。
 
 ```bash
-$ rake db:migrate RAILS_ENV=production
-$ RAILS_ENV=production rails g enju_leaf:quick_install
-```
-
-検索サーバを起動します。
-
-```bash
-$ rake sunspot:solr:start RAILS_ENV=production
-```
-
-初期設定ファイルの登録を行います。
-
-```bash
-$ rake db:seed RAILS_ENV=production
+$ rails g enju_leaf:setup
+$ ENJU_ENV=production rails g enju_leaf:quick_install
 ```
 
 以下の出力があれば登録に成功しています。
 
 ```
-Administrator account created.
+indexing completed.
 ```
 
 定時に実行される処理(cronタスク)を登録します。
@@ -321,10 +296,11 @@ $ whenever --update-crontab
 
 ## アプリケーションの起動
 
-非同期処理用サーバとWebサーバを起動します。
+非同期処理用サーバと検索サーバ、Webサーバを起動します。
 
 ```bash
 $ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+$ rake sunspot:solr:start RAILS_ENV=production
 $ rails s -p 3000 -e production
 ```
 
