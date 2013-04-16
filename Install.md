@@ -250,9 +250,7 @@ $ vi config/database.yml
 
 ***
 
-## Enju Leaf本体のインストール(続)
-
-インストールスクリプトを実行します。
+enju_leafのインストールスクリプトを実行します。
 
 ```bash
 $ rails g enju_leaf:setup
