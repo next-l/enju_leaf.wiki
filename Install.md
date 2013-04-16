@@ -199,6 +199,8 @@ $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql
 $ cd your_enju
 ```
 
+***
+
 データベースの設定を行います。
 
 ### PostgreSQL
