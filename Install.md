@@ -187,9 +187,10 @@ $ gem install bundler rails
 # 以下はPostgreSQLを使用する場合。MySQLを使用する場合は末尾の"postgresql"を"mysql"に、
 # SQLiteを使用する場合は"sqlite3"に変更すること
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql
+$ cd your_enju
 ```
 
-(以下、特に断りのない限り、your_enju/以下での作業となります。)
+以下、特に断りのない限り、your_enjuディレクトリでの作業となります。
 
 ***
 
