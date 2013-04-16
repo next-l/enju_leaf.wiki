@@ -26,8 +26,6 @@ gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
 
 run 'bundle'
-
-generate 'enju_leaf:setup'
 ```
 
 アプリケーションを作成します。
@@ -40,6 +38,8 @@ generate 'enju_leaf:setup'
 インストールスクリプトを実行します。
 
 ```
+> rails g enju_leaf:setup
+
 # development環境の場合は、次の行は入力しないこと
 > set RAILS_ENV=production
 
