@@ -212,7 +212,7 @@ $ sudo su postgres -c createuser yourdbuser # -p yourpassword
 
 必要に応じて、データベースの接続情報を編集します。
 
-```
+```bash
 $ vi config/database.yml
 ```
 
@@ -240,7 +240,7 @@ default-storage-engine = innodb
 
 必要に応じて、データベースの接続情報を編集します。
 
-```
+```bash
 $ vi config/database.yml
 ```
 
