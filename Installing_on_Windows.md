@@ -45,15 +45,15 @@ gem 'whenever', :require => false
 > rails g enju_leaf:quick_install
 ```
 
-以下の出力があれば起動に成功しています。
+以下の出力があれば成功です。
 
 ```
 2013-04-12 03:38:10.457:INFO::Started SocketConnector@0.0.0.0:8983
 ```
 
-検索サーバが起動しているウインドウは閉じないでください。
+このウインドウでは、検索サーバが起動しています。インストール作業中は閉じないでください。
 
-"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、初期設定ファイルの登録を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
+次に、"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、インデックスの作成を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
 
 ```
 # development環境の場合、"RAILS_ENV=production"は不要
@@ -66,7 +66,7 @@ gem 'whenever', :require => false
 Administrator account created.
 ```
 
-検索サーバが起動しているウインドウで、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
+検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
 
 これでインストール作業は完了です。
 
