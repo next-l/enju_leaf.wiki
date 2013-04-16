@@ -20,8 +20,8 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 ```ruby
 gem 'enju_leaf', '~> 1.1.0.beta3'
 gem 'enju_flower', '~> 0.1.0.pre3'
-gem 'enju_ndl', '~> 0.1.0.pre13'
-gem 'enju_circulation', '~> 0.1.0.pre19'
+gem 'enju_ndl', '~> 0.1.0.pre14'
+gem 'enju_circulation', '~> 0.1.0.pre20'
 gem 'enju_subject', '~> 0.1.0.pre11'
 gem 'sunspot_solr'
 
