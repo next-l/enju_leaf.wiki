@@ -15,26 +15,10 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 
 以下はproduction環境でのインストールです。development環境でのインストールの場合、一部のコマンドのオプションが異なりますので注意してください。
 
-以下の内容のテキストファイルを作ります。ファイル名は template.txt とし、 C:\Sites に保存します。
-
-```ruby
-gem 'enju_leaf', :git => 'https://github.com/nabeta/enju_leaf.git', :branch => 'gem'
-gem 'enju_flower', '~> 0.1.0.pre3'
-gem 'enju_ndl', '~> 0.1.0.pre14'
-gem 'enju_circulation', '~> 0.1.0.pre20'
-gem 'enju_subject', '~> 0.1.0.pre11'
-gem 'sunspot_solr'
-gem 'charlock_holmes', :platforms => :mri
-
-gem 'exception_notification'
-gem 'whenever', :require => false
-# gem 'resque-scheduler', :require => 'resque_scheduler'
-```
-
 アプリケーションを作成し、インストールスクリプトを実行します。
 
 ```
-> rails new your_enju -m C:\Sites\template.txt -d sqlite3
+> rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
 > cd your_enju
 > rails g enju_leaf:setup
 
