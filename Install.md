@@ -179,53 +179,14 @@ Ruby 1.9.3がインストールされておらず、またお使いのOSのパ�
 
 ## Enju Leaf本体のインストール
 
-railsをインストールし、新しいRailsアプリケーションを作成します。
+railsをインストールし、新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
 
 ```bash
 $ gem install bundler rails
-# 以下はPostgreSQLを使用する場合。MySQLを使用する場合は"postgresql"を"mysql"に、
-# SQLiteを使用する場合は"sqlite3"に変更すること
-$ rails new your_enju --skip-bundle -d postgresql
-$ cd your_enju
-```
 
-Gemfileを編集します。
-
-```bash
-$ vi Gemfile
-```
-
-以下の行を追加します。
-
-```ruby
-gem 'enju_leaf', :git => 'https://github.com/nabeta/enju_leaf.git', :branch => 'gem'
-gem 'enju_flower', '~> 0.1.0.pre3'
-gem 'enju_ndl', '~> 0.1.0.pre14'
-gem 'enju_circulation', '~> 0.1.0.pre20'
-gem 'enju_subject', '~> 0.1.0.pre11'
-gem 'sunspot_solr'
-gem 'charlock_holmes', :platforms => :mri
-
-gem 'exception_notification'
-gem 'whenever', :require => false
-# gem 'resque-scheduler', :require => 'resque_scheduler'
-```
-
-依存ライブラリをインストールします。
-
-```bash
-$ bundle
-```
-
-なお、以上の手順を簡略化するためのテンプレートを用意しています。
-
-```bash
-# 以下はPostgreSQLを使用する場合。MySQLを使用する場合は"postgresql"を"mysql"に、
+# 以下はPostgreSQLを使用する場合。MySQLを使用する場合は末尾の"postgresql"を"mysql"に、
 # SQLiteを使用する場合は"sqlite3"に変更すること
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql
-$ cd your_enju
-$ vi Gemfile # Gemfileを編集する場合
-$ bundle update # Gemfileを編集した場合
 ```
 
 (以下、特に断りのない限り、your_enju/以下での作業となります。)
