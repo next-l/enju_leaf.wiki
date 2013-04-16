@@ -188,7 +188,7 @@ $ gem install bundler rails
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
 以下の例ではSQLite3を使用しています。
 
-```
+```bash
 # 以下はPostgreSQLを使用する場合。PostgreSQLを使用する場合は末尾の"sqlite3"を"postgresql"に、
 # MySQLを使用する場合は"mysql"に変更すること
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
@@ -196,7 +196,7 @@ $ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
 
 作成したアプリケーションのディレクトリに移動します。
 
-```
+```bash
 $ cd your_enju
 ```
 
