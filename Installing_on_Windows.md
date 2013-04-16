@@ -63,7 +63,7 @@ gem 'whenever', :require => false
 以下の出力があれば登録に成功しています。
 
 ```
-Administrator account created.
+indexing completed.
 ```
 
 検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
