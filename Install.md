@@ -179,20 +179,25 @@ Ruby 1.9.3がインストールされておらず、またお使いのOSのパ�
 
 ## Enju Leaf本体のインストール
 
-railsをインストールし、新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
+railsをインストールします。
 
 ```bash
 $ gem install bundler rails
+```
 
+新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
+
+```
 # 以下はPostgreSQLを使用する場合。MySQLを使用する場合は末尾の"postgresql"を"mysql"に、
 # SQLiteを使用する場合は"sqlite3"に変更すること
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql
-$ cd your_enju
 ```
 
-以下、特に断りのない限り、your_enjuディレクトリでの作業となります。
+作成したアプリケーションのディレクトリに移動します。
 
-***
+```
+$ cd your_enju
+```
 
 データベースの設定を行います。
 
@@ -203,6 +208,12 @@ PostgreSQLのユーザを追加します。以下の例では、ログイン中�
 ```bash
 # 必要に応じて -p オプションでパスワードを設定すること
 $ sudo su postgres -c createuser yourdbuser # -p yourpassword 
+```
+
+必要に応じて、データベースの接続情報を編集します。
+
+```
+$ vi config/database.yml
 ```
 
 ### MySQL
@@ -227,6 +238,12 @@ skip-character-set-client-handshake
 default-storage-engine = innodb
 ```
 
+必要に応じて、データベースの接続情報を編集します。
+
+```
+$ vi config/database.yml
+```
+
 ### SQLite
 
 特に設定することはありません。
@@ -242,10 +259,10 @@ $ rails g enju_leaf:setup
 $ ENJU_ENV=production rails g enju_leaf:quick_install
 ```
 
-以下の出力があれば登録に成功しています。
+以下のような出力があれば、インストールスクリプトの実行は成功しています。
 
 ```
-indexing completed.
+Successfully stopped Solr ...
 ```
 
 定時に実行される処理(cronタスク)を登録します。
