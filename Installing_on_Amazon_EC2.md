@@ -79,8 +79,8 @@ $ ENJU_ENV=production rails g enju_leaf:quick_install
 
 
 ```bash
-$ rake sunspot:solr:start RAILS_ENV=production
 $ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+$ rake sunspot:solr:start RAILS_ENV=production
 $ rails s -e production
 ```
 
