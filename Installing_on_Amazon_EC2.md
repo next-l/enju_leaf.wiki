@@ -70,6 +70,7 @@ $ bundle update
 初期設定を行います。インストールスクリプトを実行します。
 
 ```bash
+$ rake db:create:all
 $ rails g enju_leaf:setup
 $ ENJU_ENV=production rails g enju_leaf:quick_install
 ```
