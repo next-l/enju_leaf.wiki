@@ -65,10 +65,11 @@ $ sudo yum install tomcat7
 $ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.2/apache-solr-3.6.2.tgz
 $ tar zxvf apache-solr-3.6.2.tgz
 $ sudo cp apache-solr-3.6.2/example/webapps/solr.war /var/lib/tomcat7/webapps/
+```
 
 Solrの設定ファイルを作成します。
 
-```
+```bash
 $ sudo cp -a ~/solr /var/lib/tomcat7/
 $ sudo chown -R tomcat /var/lib/tomcat7/solr/
 $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
