@@ -27,7 +27,7 @@ gem 'charlock_holmes_bundle_icu' # for Heroku # 行頭の"#"を削除
 $ bundle update
 ```
 
-初期設定ファイルをコピーし、CSSとJavaScriptのキャッシュを作成します。
+インストールスクリプトを実行します。
 
 ```bash
 $ rails g enju_leaf:setup
