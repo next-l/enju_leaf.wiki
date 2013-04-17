@@ -219,6 +219,12 @@ $ sudo su postgres -c createuser yourdbuser # -p yourpassword
 $ vi config/database.yml
 ```
 
+データベースを作成します。
+
+```bash
+$ rake db:create:all
+```
+
 ### MySQL
 
 MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
@@ -245,6 +251,12 @@ default-storage-engine = innodb
 
 ```bash
 $ vi config/database.yml
+```
+
+データベースを作成します。
+
+```bash
+$ rake db:create:all
 ```
 
 ### SQLite
