@@ -45,7 +45,8 @@ $ sudo su postgres -l -c 'createuser -d ec2-user'
 アプリケーションを作成します。ここではPostgreSQLを使用する例を示しています。
 
 ```bash
-$ rails new enju_ec2 -d postgresql --skip-bundle
+$ gem1.9 install bundler rails
+$ rails new enju_ec2 -m https://gist.github.com/5357321.txt -d postgresql
 ```
 
 Gemfileを編集します。
@@ -56,16 +57,6 @@ $ vi Gemfile
 ```
 
 ```ruby
-# 以下の行を追加
-gem 'enju_leaf', '~> 1.1.0.beta3'
-gem 'enju_flower', '~> 0.1.0.pre3'
-gem 'enju_ndl', '~> 0.1.0.pre13'
-gem 'enju_circulation', '~> 0.1.0.pre19'
-gem 'enju_subject', '~> 0.1.0.pre11'
-gem 'sunspot_solr'
-```
-
-```ruby
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
 ```
@@ -73,8 +64,6 @@ gem 'sunspot_solr'
 Gemfileを保存し、依存ライブラリをインストールします。
 
 ```bash
-$ gem1.9 install bundler
-$ gem1.9 install charlock_holmes -- --with-icu-dir=/usr
 $ bundle update
 ```
 
@@ -82,27 +71,14 @@ $ bundle update
 
 ```bash
 $ rails g enju_leaf:setup
-$ rake db:create:all
-$ rake db:migrate RAILS_ENV=production
-$ RAILS_ENV=production rails g enju_leaf:quick_install
+$ ENJU_ENV=production rails g enju_leaf:quick_install
 ```
 
-Solrを起動します。
+非同期処理用サーバ、検索サーバ、Webサーバを起動します。
+
 
 ```bash
 $ rake sunspot:solr:start RAILS_ENV=production
-```
-
-初期設定ファイル、CSSとJavaScriptのキャッシュの作成を行います。
-
-```bash
-$ rake db:seed RAILS_ENV=production
-$ rake assets:precompile
-```
-
-非同期処理用サーバとWebサーバを起動します。
-
-```bash
 $ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
 $ rails s -e production
 ```
