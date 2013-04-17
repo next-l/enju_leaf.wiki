@@ -5,25 +5,33 @@
 新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
 
 ```bash
-$ rails new enju_heroku -d postgresql --skip-bundle
-$ cd enju_heroku
+$ gem install bundler rails
+$ rails new enju_ec2 -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
-Herokuではcharlock_holmes（文字コード判別・変換に使用するライブラリ）が使用できません。
-
-初期設定ファイルを作成し、依存ライブラリをインストールします。
+Gemfileを編集します。
 
 ```bash
-$ gem install bundler
-$ bundle
+$ cd enju_heroku
+$ vi Gemfile
+```
+
+```ruby
+# gem 'charlock_holmes', :platforms => :mri # 行頭に"#"を追加
+gem 'charlock_holmes_bundle_icu' # for Heroku # 行頭の"#"を削除
+```
+
+依存ライブラリをインストールします。
+
+```bash
+$ bundle update
 ```
 
 初期設定ファイルをコピーし、CSSとJavaScriptのキャッシュを作成します。
 
 ```bash
 $ rails g enju_leaf:setup
-$ rake db:migrate RAILS_ENV=production
-$ RAILS_ENV=production rails g enju_leaf:quick_install
+$ ENJU_ENV=production rails g enju_leaf:quick_install
 ```
 
 Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
@@ -49,17 +57,24 @@ $ scp -r solr ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:~/ -i ~/.ssh/
 $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
 ```
 
+必要なソフトウェアを用意します。
 
 ```bash
 # ここからAmazon EC2のサーバでの作業
-$ sudo yum install tomcat7 git
+$ sudo yum install tomcat7
 $ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.2/apache-solr-3.6.2.tgz
 $ tar zxvf apache-solr-3.6.2.tgz
 $ sudo cp apache-solr-3.6.2/example/webapps/solr.war /var/lib/tomcat7/webapps/
+
+Solrの設定ファイルを作成します。
+
+```
 $ sudo cp -a ~/solr /var/lib/tomcat7/
 $ sudo chown -R tomcat /var/lib/tomcat7/solr/
 $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 ```
+
+solr.xmlは以下の内容で作成します。
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -67,6 +82,8 @@ $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
   <Environment name="solr/home" type="java.lang.String" value="/var/lib/tomcat7/solr" override="true"/>
 </Context>
 ```
+
+SolrをTomcat経由で起動します。
 
 ```bash
 $ sudo /etc/init.d/tomcat7 start
@@ -106,7 +123,9 @@ $ git push heroku master
 
 ```bash
 $ heroku run rake db:migrate
+$ heroku run rake enju_leaf:setup
 $ heroku run rake db:seed
+$ heroku run rake enju_leaf:create_initial_index
 $ heroku restart
 ```
 
