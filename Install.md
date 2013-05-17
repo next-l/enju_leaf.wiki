@@ -120,7 +120,7 @@ $ sudo yum install sqlite-devel
 ```bash
 $ brew install readline openssl
 $ brew link readline openssl
-$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 1.9.3-p392
+$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 2.0.0-p195
 $ brew install memcached imagemagick node redis
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.memcached.plist
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
