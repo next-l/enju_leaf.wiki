@@ -14,7 +14,7 @@ gem 'enju_leaf', '~> 1.1.0.rc2', :git => 'https://github.com/nabeta/enju_leaf.gi
 
 app/controllers/application_controller.rbを編集します。以下の行を追加します。
 
-```
+```ruby
   private
   def mobylette_options
     @mobylette_options ||= ApplicationController.send(:mobylette_options).merge(
@@ -23,6 +23,17 @@ app/controllers/application_controller.rbを編集します。以下の行を追
       }
     )
   end
+```
+
+config/application.ymlを編集します。
+
+```yml
+defaults: &defaults
+  enju:
+    erms_url:
+    # 以下の2行を追加
+    skip_mobile_agents:
+      - ipad
 ```
 
 ```bash
