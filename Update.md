@@ -4,6 +4,15 @@
 
 ```bash
 $ cd your_enju
+'''
+
+Gemfileを編集します。
+
+'''ruby
+gem 'enju_leaf', '~> 1.1.0.rc2', :git => 'https://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+'''
+
+'''bash
 $ bundle update
 $ rake enju_biblio_engine:install:migrations
 $ rake enju_subject_engine:install:migrations
