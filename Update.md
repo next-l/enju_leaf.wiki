@@ -1,10 +1,24 @@
 # アップデート (Update)
 
+## gemを使用してインストールしている場合
+
+```bash
+$ cd your_enju
+$ bundle update
+$ rake enju_biblio_engine:install:migrations
+$ rake enju_subject_engine:install:migrations
+$ rake db:migrate
+```
+
+## gemを使用せずにインストールしている場合
+
 ```bash
 $ cd enju_leaf
 $ git pull origin master
 $ bundle
-$ rake db:migrate RAILS_ENV=production
+$ rake enju_biblio_engine:install:migrations
+$ rake enju_subject_engine:install:migrations
+$ rake db:migrate
 $ rake assets:precompile
 ```
 
