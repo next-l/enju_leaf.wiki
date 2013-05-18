@@ -12,6 +12,19 @@ Gemfileを編集します。
 gem 'enju_leaf', '~> 1.1.0.rc2', :git => 'https://github.com/nabeta/enju_leaf.git', :branch => 'gem'
 ```
 
+app/controllers/application_controller.rbを編集します。以下の行を追加します。
+
+```
+  private
+  def mobylette_options
+    @mobylette_options ||= ApplicationController.send(:mobylette_options).merge(
+      {
+        :skip_xhr_requests => false
+      }
+    )
+  end
+```
+
 ```bash
 $ bundle update
 $ rake enju_biblio_engine:install:migrations
