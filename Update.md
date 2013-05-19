@@ -36,6 +36,8 @@ defaults: &defaults
       - ipad
 ```
 
+以下のコマンドを実行します。
+
 ```bash
 $ bundle update
 $ rake enju_biblio_engine:install:migrations
