@@ -91,7 +91,7 @@ $ rake db:migrate
 $ rake assets:precompile
 ```
 
-の後、Webサーバを再起動してください。 Restart the web server.
+検索サーバとWebサーバを再起動してください。
 
 ## 1.0.5.rc1以前からのアップデート
 
