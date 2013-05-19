@@ -43,7 +43,10 @@ $ bundle update
 $ rake enju_biblio_engine:install:migrations
 $ rake enju_subject_engine:install:migrations
 $ rake db:migrate
+$ rake assets:precompile # production環境の場合
 ```
+
+検索サーバとWebサーバを再起動してください。
 
 ## gemを使用せずにインストールしている場合
 
