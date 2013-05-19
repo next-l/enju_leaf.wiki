@@ -1,6 +1,8 @@
 # アップデート (Update)
 
-## gemを使用してインストールしている場合
+## 1.1.0.beta3から1.1.0.rc2へのアップデート
+
+### gemを使用してインストールしている場合
 
 ```bash
 $ cd your_enju
@@ -9,7 +11,7 @@ $ cd your_enju
 Gemfileを編集します。
 
 ```ruby
-gem 'enju_leaf', '~> 1.1.0.rc2', :git => 'https://github.com/nabeta/enju_leaf.git', :branch => 'gem'
+gem 'enju_leaf', '~> 1.1.0.rc2'
 ```
 
 app/controllers/application_controller.rbを編集します。以下の行を追加します。
@@ -48,7 +50,7 @@ $ rake assets:precompile # production環境の場合
 
 検索サーバとWebサーバを再起動してください。
 
-## gemを使用せずにインストールしている場合
+### gemを使用せずにインストールしている場合
 
 ```bash
 $ cd enju_leaf
