@@ -55,6 +55,35 @@ $ rake assets:precompile # production環境の場合
 ```bash
 $ cd enju_leaf
 $ git pull origin master
+```
+
+app/controllers/application_controller.rbを編集します。以下の行を追加します。
+
+```ruby
+  private
+  def mobylette_options
+    @mobylette_options ||= ApplicationController.send(:mobylette_options).merge(
+      {
+        :skip_xhr_requests => false
+      }
+    )
+  end
+```
+
+config/application.ymlを編集します。
+
+```yml
+defaults: &defaults
+  enju:
+    erms_url:
+    # 以下の2行を追加
+    skip_mobile_agents:
+      - ipad
+```
+
+以下のコマンドを実行します。
+
+```
 $ bundle
 $ rake enju_biblio_engine:install:migrations
 $ rake enju_subject_engine:install:migrations
