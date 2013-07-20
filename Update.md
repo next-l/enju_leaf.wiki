@@ -1,5 +1,19 @@
 # アップデート (Update)
 
+## 1.1.0.rc3から1.1.0.rc5へのアップデート
+
+```bash
+$ cd your_enju
+$ rails g migration EnjuLeaf110rc3To110rc5
+      invoke  active_record
+      create    db/migrate/20130720065649_enju_leaf110rc3_to110rc5.rb (*)
+$ wget https://gist.github.com/nabeta/5972570/raw/6e94d61ddb4423cf06988d16390be7e9728ecfca/enju_leaf_110rc3_to_110rc5_migration.rb
+
+# 上記の(*)で作成されたファイルに、ダウンロードしたファイルを上書き
+$ mv enju_leaf_110rc3_to_110rc5_migration.rb db/migrate/20130720065649_enju_leaf110rc3_to110rc5.rb
+$ rake db:migrate
+```
+
 ## 1.1.0.beta3から1.1.0.rc2へのアップデート
 
 ### gemを使用してインストールしている場合
