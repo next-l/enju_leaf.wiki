@@ -11,7 +11,7 @@
 
 * Ruby
  * Ruby 1.9.3, 2.0.0 （1.8系では動作しません）
-* Ruby on Rails 3.2 （最新版を推奨）
+* Ruby on Rails 3.2 （4.0系では動作しません）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
@@ -191,7 +191,7 @@ $ gem install bundler rails
 ```bash
 # 以下はSQLiteを使用する場合。PostgreSQLを使用する場合は末尾の"sqlite3"を"postgresql"に、
 # MySQLを使用する場合は"mysql"に変更すること
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
+$ rails _3.2.13_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
 ```
 
 作成したアプリケーションのディレクトリに移動します。
