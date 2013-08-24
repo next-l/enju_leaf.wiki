@@ -6,6 +6,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 
 * [RailsInstaller](http://railsinstaller.org/)
 * [Java SE 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+** RailsInstallerを使用してインストールする場合、必ず32bit版のJREを使用してください。
 * [node.js](http://nodejs.org/)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
 * [Couchbase Server](http://www.couchbase.com/download) (Community Edition) (development環境では不要）
