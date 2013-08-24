@@ -19,6 +19,7 @@ $ vi Gemfile
 ```ruby
 # gem 'charlock_holmes', :platforms => :mri # 行頭に"#"を追加
 gem 'charlock_holmes_bundle_icu' # for Heroku # 行頭の"#"を削除
+gem 'memcachier' # この行を追加
 ```
 
 依存ライブラリをインストールします。
@@ -44,10 +45,10 @@ http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
 Git remote heroku added
 ```
 
-HerokuのMemcacheアドオンを追加します。
+HerokuのMemcachierアドオンを追加します。
 
 ```bash
-$ heroku addons:add memcache:5mb
+$ heroku addons:add memcachier:dev
 ```
 
 次に、Amazon EC2上のサーバにログインします。ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。
