@@ -18,7 +18,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 アプリケーションを作成し、インストールスクリプトを実行します。
 
 ```sh
-> rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
+> rails new your_enju -m http://gist.github.com/5357321.txt -d sqlite3
 > cd your_enju
 > rails g enju_leaf:setup
 
