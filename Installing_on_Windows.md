@@ -15,10 +15,12 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 
 以下はproduction環境でのインストールです。development環境でのインストールの場合、一部のコマンドのオプションが異なりますので注意してください。
 
+Webブラウザで http://gist.github.com/5357321.txt にアクセスし、ファイルを C:\Sites に保存します。
+
 アプリケーションを作成し、インストールスクリプトを実行します。
 
 ```sh
-> rails new your_enju -m http://gist.github.com/5357321.txt -d sqlite3
+> rails new your_enju -m 5357321.txt -d sqlite3
 > cd your_enju
 > rails g enju_leaf:setup
 
