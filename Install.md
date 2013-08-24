@@ -10,7 +10,7 @@
 ### サーバ側
 
 * Ruby
- * Ruby 1.9.3, 2.0.0 （1.8系では動作しません）
+ * Ruby 1.9.3, 2.0.0 （2.0系を推奨。1.8系では動作しません）
 * Ruby on Rails > 3.2.14 （4.0系対応版はrails4ブランチで開発中です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
