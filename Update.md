@@ -3,15 +3,9 @@
 ## 1.1.0.rc3から1.1.0.rc5へのアップデート
 
 ```bash
-$ cd your_enju
-$ rails g migration RenamePatronToAgent
-      invoke  active_record
-      create    db/migrate/20130720065649_rename_patron_to_agent.rb (*)
-$ wget https://gist.github.com/nabeta/5972570/raw/6e94d61ddb4423cf06988d16390be7e9728ecfca/enju_leaf_110rc3_to_110rc5_migration.rb
-
-# 上記の(*)で作成されたファイルに、ダウンロードしたファイルを上書き
-$ mv enju_leaf_110rc3_to_110rc5_migration.rb db/migrate/20130720065649_rename_patron_to_agent.rb
-$ rake db:migrate
+$ cd your_enju/db/migrate
+$ wget https://gist.github.com/nabeta/5972570/raw/1b62a8b461b787a3c536733418da947ad862cddd/20130828014440_rename_patron_to_agent_migration.rb
+$ rake db:migrate RAILS_ENV=production
 ```
 
 ## 1.1.0.beta3から1.1.0.rc2へのアップデート
