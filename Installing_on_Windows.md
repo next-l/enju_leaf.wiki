@@ -46,6 +46,7 @@ Webブラウザで http://gist.github.com/5357321.txt にアクセスし、フ�
 
 ```
 # development環境の場合、"RAILS_ENV=production"は不要
+> cd your_enju
 > rake enju_leaf:create_initial_index RAILS_ENV=production
 ```
 
