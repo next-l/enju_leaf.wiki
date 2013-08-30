@@ -8,7 +8,7 @@ h2. オープンソース統合図書館システム / open source integrated li
 This is a project page for Next-L Enju Leaf, an open source integrated library system.
 
 h2. デモンストレーション (demonstration)
-* "http://enju3.slis.doshisha.ac.jp/":http://enju3.slis.doshisha.ac.jp/
+* "http://enju.next-l.jp/":http://enju.next-l.jp/
 * "http://enju.herokuapp.com/":http://enju.herokuapp.com/
 
 h2. インストール (install)
