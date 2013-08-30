@@ -9,12 +9,14 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
   * RailsInstallerを使用する場合、必ず32bit版のJREをインストールしてください。
 * [node.js](http://nodejs.org/)
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
-* [Couchbase Server](http://www.couchbase.com/download) (Community Edition) (development環境では不要）
+* [memcached](http://s3.amazonaws.com/downloads.northscale.com/memcached-1.4.5-x86.zip) (development環境では不要）
 
 いずれもインストール時の選択肢はデフォルト（「次へ」を選択する）でかまいません。
 操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
 
 以下はproduction環境でのインストールです。development環境でのインストールの場合、一部のコマンドのオプションが異なりますので注意してください。
+
+memcachedを起動します。ダウンロードしたzipファイルを展開し、memcached.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度memcached.exeを実行してください。
 
 Webブラウザで http://gist.github.com/5357321.txt にアクセスし、ファイルを C:\Sites に保存します。
 
