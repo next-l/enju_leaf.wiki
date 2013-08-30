@@ -73,6 +73,7 @@ Windowsは検索サーバの起動と終了の方法が異なります。以下�
 
 ```
 # development環境の場合、"-e production"は不要
+> your_enju
 > rails s -e production
 ```
 
