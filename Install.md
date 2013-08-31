@@ -182,7 +182,8 @@ Ruby 1.9.3がインストールされておらず、またお使いのOSのパ�
 railsをインストールします。
 
 ```bash
-$ gem install bundler rails --version=3.2.14
+$ gem install bundler
+$ gem install rails --version=3.2.14
 ```
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
