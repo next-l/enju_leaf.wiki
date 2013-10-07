@@ -6,7 +6,7 @@
 
 ```bash
 $ gem install bundler rails
-$ rails new enju_ec2 -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+$ rails new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
 Gemfileを編集します。
