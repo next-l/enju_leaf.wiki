@@ -120,7 +120,7 @@ $ sudo yum install sqlite-devel
 ```bash
 $ brew install readline openssl rbenv ruby-build
 $ brew link readline openssl
-$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 2.0.0-p195
+$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 2.0.0-p247
 $ brew install memcached imagemagick node redis
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.memcached.plist
 $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
@@ -168,7 +168,7 @@ $ source ~/.profile
 
 ***
 
-Ruby 1.9.3がインストールされているかどうかを確認します。以下のように「ruby 1.9.3」という文字が含まれている実行結果が返ってくれば、正しくインストールされています。
+Rubyがインストールされているかどうかを確認します。以下のように「ruby」という文字が含まれている実行結果が返ってくれば、正しくインストールされています。
 
 ```bash
 $ ruby -v
@@ -183,7 +183,7 @@ railsをインストールします。
 
 ```bash
 $ gem install bundler
-$ gem install rails --version=3.2.14
+$ gem install rails --version=3.2.15
 ```
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
@@ -192,7 +192,7 @@ $ gem install rails --version=3.2.14
 ```bash
 # 以下はSQLiteを使用する場合。PostgreSQLを使用する場合は末尾の"sqlite3"を"postgresql"に、
 # MySQLを使用する場合は"mysql"に変更すること
-$ rails _3.2.14_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
+$ rails _3.2.15_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
 $ rails _4.0.0_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3
