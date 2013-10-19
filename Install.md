@@ -11,7 +11,7 @@
 
 * Ruby
  * Ruby 1.9.3, 2.0.0 （2.0系を推奨。1.8系では動作しません）
-* Ruby on Rails > 3.2.14 （4.0系対応版はrails4ブランチで開発中です）
+* Ruby on Rails > 3.2.15 （4.0系対応版はrails4ブランチで開発中です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
@@ -20,7 +20,7 @@
 
 ### クライアント側
 
-* Internet Explorer 8 以上
+* Internet Explorer 9 以上
 * 2011年以降にリリースされた Mozilla Firefox / Safari / Opera / Google Chrome
 
 ## セットアップ / Setup
@@ -30,7 +30,7 @@
 Ubuntuは12.04以降を推奨します。
 
 ```bash
-$ sudo apt-get install ruby1.9.1-dev
+$ sudo apt-get install ruby1.9.1-dev # Ubuntu 13.10以降は"ruby2.0-dev"
 $ sudo apt-get install memcached imagemagick libicu-dev \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
