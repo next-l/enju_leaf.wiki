@@ -282,7 +282,7 @@ $ ENJU_ENV=production rails g enju_leaf:quick_install
 Successfully stopped Solr ...
 ```
 
-定時に実行される処理(cronタスク)を登録します。
+定時に実行される処理(cronタスク)を登録します。この作業は、ローカル環境でテストする場合は必要ありません。
 
 ```bash
 $ whenever --update-crontab
@@ -292,10 +292,15 @@ $ whenever --update-crontab
 
 ## アプリケーションの起動
 
-非同期処理用サーバと検索サーバ、Webサーバを起動します。
+非同期処理用サーバを起動します。この作業は、ローカル環境でテストする場合は必要ありません。
 
 ```bash
 $ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+```
+
+検索サーバとWebサーバを起動します。
+
+```bash
 $ rake sunspot:solr:start RAILS_ENV=production
 $ rails s -p 3000 -e production
 ```
