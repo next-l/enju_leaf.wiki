@@ -118,7 +118,7 @@ $ sudo yum install sqlite-devel
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
-$ brew install readline openssl
+$ brew install readline openssl rbenv ruby-build
 $ brew link readline openssl
 $ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 2.0.0-p195
 $ brew install memcached imagemagick node redis
