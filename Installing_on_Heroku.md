@@ -42,7 +42,7 @@ $ heroku login
 $ heroku create enju-sample
 Creating enju-sample... done, stack is cedar
 http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
-$git remote add heroku git@heroku.com:enju-sample.git
+$ git remote add heroku git@heroku.com:enju-sample.git
 ```
 
 HerokuのMemcachierアドオンを追加します。
