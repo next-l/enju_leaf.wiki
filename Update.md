@@ -4,7 +4,7 @@
 
 ```bash
 $ cd your_enju/db/migrate
-$ wget https://gist.github.com/nabeta/5972570/raw/1b62a8b461b787a3c536733418da947ad862cddd/20130828014440_rename_patron_to_agent_migration.rb
+$ wget https://gist.github.com/nabeta/5972570/raw/1b62a8b461b787a3c536733418da947ad862cddd/20130828014440_rename_patron_to_agent.rb
 $ rake db:migrate RAILS_ENV=production
 ```
 
