@@ -42,7 +42,7 @@ $ heroku login
 $ heroku create enju-sample
 Creating enju-sample... done, stack is cedar
 http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
-Git remote heroku added
+$git remote add heroku git@heroku.com:enju-sample.git
 ```
 
 HerokuのMemcachierアドオンを追加します。
@@ -63,9 +63,9 @@ $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.p
 ```bash
 # ここからAmazon EC2のサーバでの作業
 $ sudo yum install tomcat7
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/3.6.2/apache-solr-3.6.2.tgz
-$ tar zxvf apache-solr-3.6.2.tgz
-$ sudo cp apache-solr-3.6.2/example/webapps/solr.war /var/lib/tomcat7/webapps/
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.5.0/apache-solr-4.5.0.tgz
+$ tar zxvf apache-solr-4.5.0.tgz
+$ sudo cp apache-solr-4.5.0/example/webapps/solr.war /var/lib/tomcat7/webapps/
 ```
 
 Solrの設定ファイルを作成します。
