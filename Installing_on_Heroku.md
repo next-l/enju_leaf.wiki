@@ -63,9 +63,9 @@ $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.p
 ```bash
 # ここからAmazon EC2のサーバでの作業
 $ sudo yum install tomcat7
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.5.0/apache-solr-4.5.0.tgz
-$ tar zxvf apache-solr-4.5.0.tgz
-$ sudo cp apache-solr-4.5.0/example/webapps/solr.war /var/lib/tomcat7/webapps/
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.5.0/solr-4.5.0.tgz
+$ tar zxvf solr-4.5.0.tgz
+$ sudo cp solr-4.5.0/example/webapps/solr.war /var/lib/tomcat7/webapps/
 ```
 
 Solrの設定ファイルを作成します。
