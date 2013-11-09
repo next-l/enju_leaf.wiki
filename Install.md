@@ -340,7 +340,7 @@ solr: bundle exec rake sunspot:solr:run
 memcached: memcached # すでにmemcachedが自動起動している場合は不要
 ```
 
-以後は以下の手順で、Webサーバや検索サーバが一度に起動できるようになります。
+以後は以下の手順で、Webサーバや検索サーバが一度に起動できるようになります。停止はCtrl+Cキーで行います。
 
 ```bash
 $ RAILS_ENV=production foreman start
