@@ -195,7 +195,7 @@ $ gem install rails --version=3.2.15
 $ rails _3.2.15_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
-$ rails _4.0.0_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3
+$ rails _4.0.1_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3
 ```
 
 作成したアプリケーションのディレクトリに移動します。
@@ -320,4 +320,28 @@ $ rake sunspot:solr:stop RAILS_ENV=production
 ```bash
 $ rake sunspot:solr:start RAILS_ENV=production
 $ rails s -p 3000 -e production
+```
+
+### 便利な起動手順
+
+サーバの起動には、foremanを使用すると便利です。
+
+foremanをインストールします。
+
+```bash
+$ gem install foreman
+```
+
+以下のような内容のファイルを"Procfile"という名前で作成し、your_enjuディレクトリに保存します。
+
+```text
+web: bundle exec rails s
+solr: bundle exec rake sunspot:solr:run
+memcached: memcached # すでにmemcachedが自動起動している場合は不要
+```
+
+以後は以下の手順で、Webサーバや検索サーバが一度に起動できるようになります。
+
+```bash
+$ RAILS_ENV=production foreman start
 ```
