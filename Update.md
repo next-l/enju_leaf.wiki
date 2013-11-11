@@ -1,6 +1,6 @@
 # アップデート (Update)
 
-## 1.1.0.rc3から1.1.0.rc5へのアップデート
+## 1.1.0.rc3から1.1.0.rc7へのアップデート
 
 ```bash
 $ cd your_enju/db/migrate
