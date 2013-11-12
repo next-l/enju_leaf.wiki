@@ -6,7 +6,7 @@
 
 ```bash
 $ gem install bundler rails
-$ rails _3.2.15_ new enju_heroku -m https://gist.github.com/6319160.txt -d postgresql --skip-bundle
+$ rails _3.2.15_ new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
 Gemfileを編集します。
@@ -20,6 +20,8 @@ $ vi Gemfile
 # gem 'charlock_holmes', :platforms => :mri # 行頭に"#"を追加
 gem 'charlock_holmes_bundle_icu' # for Heroku # 行頭の"#"を削除
 gem 'memcachier' # この行を追加
+
+OS X Mavericksの場合は gem 'charlock_holmes', github: "tooky/charlock_holmes", branch: "bundle-icu" をする。
 ```
 
 依存ライブラリをインストールします。
