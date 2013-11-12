@@ -21,7 +21,8 @@ $ vi Gemfile
 gem 'charlock_holmes_bundle_icu' # for Heroku # 行頭の"#"を削除
 gem 'memcachier' # この行を追加
 
-OS X Mavericksの場合は gem 'charlock_holmes', github: "tooky/charlock_holmes", branch: "bundle-icu" をする。
+#OS X Mavericksの場合は
+gem 'charlock_holmes', github: "tooky/charlock_holmes", branch: "bundle-icu"
 ```
 
 依存ライブラリをインストールします。
