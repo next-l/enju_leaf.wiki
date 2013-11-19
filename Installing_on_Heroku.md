@@ -50,10 +50,12 @@ $ git remote add heroku git@heroku.com:enju-sample.git
 # $ git init の後に行う
 ```
 
-HerokuのMemcachierアドオンを追加します。
+HerokuのPostgresqlとMemcachierアドオンを追加します。
 
 ```bash
-$ heroku addons:add memcachier:dev
+$ heroku addons:add memcachier:dev heroku-postgresql
+#利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
+# $ heroku addons:add heroku-postgresql:hobby-basic
 ```
 
 次に、Amazon EC2上のサーバにログインします。ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。
