@@ -46,6 +46,8 @@ $ heroku create enju-sample
 Creating enju-sample... done, stack is cedar
 http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
 $ git remote add heroku git@heroku.com:enju-sample.git
+#fatal: Not a git repository (or any of the parent directories): .git のエラーの場合
+# $ git init の後に行う
 ```
 
 HerokuのMemcachierアドオンを追加します。
