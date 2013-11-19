@@ -59,10 +59,12 @@ $ heroku addons:add memcachier:dev heroku-postgresql
 ```
 
 次に、Amazon EC2上のサーバにログインします。ここでは、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。
+ec2key.pemは.sshディレクトリに置きます。
 
 ```bash
-$ scp -r solr ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:~/ -i ~/.ssh/ec2key.pem
-$ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.pem
+#$ scp -r solr ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:~/ -i ~/.ssh/ec2key.pem
+#不要？
+$ ssh ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -i ~/.ssh/ec2key.pem
 ```
 
 必要なソフトウェアを用意します。
