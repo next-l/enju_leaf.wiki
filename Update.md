@@ -148,13 +148,16 @@ set :path, '/path/to/enju_leaf'
 $ whenever --update-crontab
 ```
 
-## 1.1.0.beta1からのアップデート
+## 1.1.0.beta1, beta2からのアップデート
 
 設定ファイルをコピーします。
 
 ```bash
 $ git pull origin master
+#rubyやrailsのバージョンが異なる場合、Gemfileのバージョンも編集する
+#あわせて bundle update を行う
 $ rake enju:copy_config_files
+#Resque::Helpers will be gone with no replacement in Resque 2.0.0. は無視する
 ```
 
 libicu-devをインストールします。
