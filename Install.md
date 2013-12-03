@@ -41,7 +41,7 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 
 ```bash
 $ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
-$ sudo rpm -ivh epel-release-6-7.noarch.rpm
+$ sudo rpm -ivh epel-release-6-8.noarch.rpm
 $ sudo yum install java-1.7.0-openjdk ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
