@@ -51,9 +51,9 @@ $ sudo chkconfig redis on
 $ sudo service redis start
 
 # Node.jsのインストール
-$ wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz
-$ tar zxvf node-v0.10.4.tar.gz
-$ cd node-v0.10.4
+$ wget http://nodejs.org/dist/v0.10.22/node-v0.10.22.tar.gz
+$ tar zxvf node-v0.10.22.tar.gz
+$ cd node-v0.10.22
 $ ./configure && make
 $ sudo make install
 ```
