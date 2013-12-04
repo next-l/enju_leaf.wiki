@@ -22,7 +22,7 @@ Webブラウザで http://gist.github.com/5357321.txt にアクセスし、フ�
 アプリケーションを作成し、インストールスクリプトを実行します。
 
 ```sh
-> gem install rails -v=3.2.15
+> gem install rails -v=3.2.16
 > rails new your_enju -m 5357321.txt -d sqlite3
 > cd your_enju
 > rails g enju_leaf:setup
