@@ -11,7 +11,7 @@
 
 * Ruby
  * Ruby 1.9.3, 2.0.0 （2.0系を推奨。1.8系では動作しません）
-* Ruby on Rails > 3.2.15 （4.0系対応版はrails4ブランチで開発中です）
+* Ruby on Rails > 3.2.16 （4.0系対応版はrails4ブランチで開発中です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
@@ -183,7 +183,7 @@ railsをインストールします。
 
 ```bash
 $ gem install bundler
-$ gem install rails --version=3.2.15
+$ gem install rails --version=3.2.16
 ```
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
@@ -192,10 +192,10 @@ $ gem install rails --version=3.2.15
 ```bash
 # 以下はSQLiteを使用する場合。PostgreSQLを使用する場合は末尾の"sqlite3"を"postgresql"に、
 # MySQLを使用する場合は"mysql"に変更すること
-$ rails _3.2.15_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
+$ rails _3.2.16_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
-$ rails _4.0.1_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3
+$ rails _4.0.2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3
 ```
 
 作成したアプリケーションのディレクトリに移動します。
