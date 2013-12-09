@@ -5,7 +5,7 @@ Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 12.04 3
 ## 用意するもの
 
 * [仮想マシンのイメージ](http://www.next-l.jp/?page=VM) （最新のものをダウンロードしてください）
-* [VMware Player](https://my.vmware.com/jp/web/vmware/info/slug/desktop_end_user_computing/vmware_fusion/6_0) （Windows/Linux、無償）
+* [VMware Player](https://my.vmware.com/jp/web/vmware/free#desktop_end_user_computing/vmware_player/6_0) （Windows/Linux、無償）
 * [VMware Fusion](https://my.vmware.com/jp/web/vmware/info/slug/desktop_end_user_computing/vmware_fusion/6_0) （MacOSX、有償）
 
 ## 使用方法
