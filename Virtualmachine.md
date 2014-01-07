@@ -26,7 +26,7 @@ $ /sbin/ifconfig
 以下の手順で行ってください。
 
 ```bash
-$ cd enju_leaf_1
+$ cd enju
 $ bundle update
 $ rake db:migrate RAILS_ENV=production
 $ sudo reboot
