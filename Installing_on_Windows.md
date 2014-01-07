@@ -7,7 +7,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 * [RailsInstaller](http://railsinstaller.org/)
 * [Java SE 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
   * RailsInstallerを使用する場合、必ず32bit版のJREをインストールしてください。
-* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
+* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.8-1-Q16-x86-dll.exe)
 * [memcached](http://s3.amazonaws.com/downloads.northscale.com/memcached-1.4.5-x86.zip) (development環境では不要）
 * [Redis](https://github.com/MSOpenTech/redis/raw/2.6/bin/release/redisbin.zip)
 * [forego](https://godist.herokuapp.com/projects/ddollar/forego/releases/current/windows-386/forego.exe)
