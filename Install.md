@@ -293,7 +293,7 @@ $ whenever --update-crontab
 
 ## アプリケーションの起動
 
-非同期処理用サーバを起動します。この作業は、ローカル環境でテストする場合は必要ありません。
+非同期処理用サーバを起動します。
 
 ```bash
 $ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
@@ -336,9 +336,11 @@ $ gem install foreman
 以下のような内容のファイルを"Procfile"という名前で作成し、your_enjuディレクトリに保存します。
 
 ```text
-web: bundle exec rails s
-solr: bundle exec rake sunspot:solr:run
 memcached: memcached # すでにmemcachedが自動起動している場合は不要
+redis: redis-server # すでにredis-serverが自動起動している場合は不要
+solr: bundle exec rake sunspot:solr:run
+resque: bundle exec rake environment resque:work QUEUE=*
+web: bundle exec rails s
 ```
 
 以後は以下の手順で、Webサーバや検索サーバが一度に起動できるようになります。停止はCtrl+Cキーで行います。
