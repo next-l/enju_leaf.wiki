@@ -97,7 +97,8 @@ web: bundle exec rails s
 ```
 4. "Command Prompt with Ruby and Rails"でコマンドプロンプトを開きます。enju_leafをインストールしているディレクトリに移動して、foregoを実行します。
 ```
-> set RAILS_ENV=production # production環境で起動する場合。development環境では不要
+# development環境で起動する場合、"production"を"development"に変更すること
+> set RAILS_ENV=production
 > cd your_enju
 > forego start
 ```
