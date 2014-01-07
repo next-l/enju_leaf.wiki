@@ -315,12 +315,6 @@ $ rails s -p 3000 -e production
 
 サーバの起動には、foremanを使用すると便利です。
 
-foremanをインストールします。
-
-```bash
-$ gem install foreman
-```
-
 以下のような内容のファイルを"Procfile"という名前で作成し、your_enjuディレクトリに保存します。
 
 ```text
