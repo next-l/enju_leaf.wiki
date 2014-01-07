@@ -48,28 +48,35 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 ```
 indexing completed.
 ```
-6. 検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。これでインストール作業は完了です。
+6. 検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
+7. memcachedとredisのウインドウに戻り、それぞれCtrl + Cを押して終了させます。これでインストール作業は完了です。
 
-## アプリケーションの起動
+## アプリケーションの起動と終了
 
-Windowsは検索サーバの起動と終了の方法が異なります。以下のコマンドで起動します。
-
+1. memcachedとredisを上述の方法で起動します。
+2. "Command Prompt with Ruby and Rails"でコマンドプロンプトを開き、以下のコマンドで検索サーバを起動します。
 ```
-# development環境の場合、"RAILS_ENV=production"は不要
-> rake sunspot:solr:run RAILS_ENV=production
+# development環境の場合、"set RAILS_ENV=production"は不要
+> set RAILS_ENV=production
+> cd your_enju
+> rake sunspot:solr:run
 ```
-
-検索サーバが起動しているウインドウは閉じないでください。次に"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、Webサーバを起動します。
-
+検索サーバが起動しているウインドウは閉じないでください。
+3. 次に"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、以下のコマンドで非同期処理用サーバを起動します。
+```
+# development環境の場合、"set RAILS_ENV=production"は不要
+> set RAILS_ENV=production
+> cd your_enju
+> rake environment resque:work QUEUE=*
+```
+4. "Command Prompt with Ruby and Rails"でコマンドプロンプトをさらにもう一つ開き、以下のコマンドでWebサーバを起動します。
 ```
 # development環境の場合、"-e production"は不要
 > cd your_enju
 > rails s -e production
 ```
-
-Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
-
-検索サーバとWebサーバは、それぞれのコマンドプロンプトの画面からCtrl + Cで停止します。
+5. Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
+6. 検索サーバとWebサーバは、それぞれのコマンドプロンプトの画面からCtrl + Cで停止します。
 
 ### もっと簡単な起動方法 ###
 
