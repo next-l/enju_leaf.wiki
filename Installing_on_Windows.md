@@ -17,14 +17,10 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 
 以下はproduction環境でのインストールです。development環境でのインストールの場合、一部のコマンドのオプションが異なりますので注意してください。
 
-memcachedを起動します。ダウンロードしたzipファイルを展開し、memcached.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度memcached.exeを実行してください。
-
-redisを起動します。ダウンロードしたzipファイルを展開し、redis-server.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度redis-server.exeを実行してください。
-
-Webブラウザで http://gist.github.com/5357321.txt にアクセスし、ファイルを C:\Sites に保存します。
-
-アプリケーションを作成し、インストールスクリプトを実行します。
-
+1. memcachedを起動します。ダウンロードしたzipファイルを展開し、memcached.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度memcached.exeを実行してください。
+2. redisを起動します。ダウンロードしたzipファイルを展開し、redis-server.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度redis-server.exeを実行してください。
+3. Webブラウザで http://gist.github.com/5357321.txt にアクセスし、ファイルを C:\Sites に保存します。
+4. アプリケーションを作成し、インストールスクリプトを実行します。
 ```sh
 > gem install rails -v=3.2.16
 > rails new your_enju -m 5357321.txt -d sqlite3
@@ -37,32 +33,22 @@ Webブラウザで http://gist.github.com/5357321.txt にアクセスし、フ�
 # 以下の行はdevelopment/productionとも共通
 > rails g enju_leaf:quick_install
 ```
-
 以下の出力があれば成功です。
-
 ```
 2013-04-12 03:38:10.457:INFO::Started SocketConnector@0.0.0.0:8983
 ```
-
 このウインドウでは、検索サーバが起動しています。インストール作業中は閉じないでください。
-
-次に、"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、インデックスの作成を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
-
+5. 次に、"Command Prompt with Ruby and Rails"でコマンドプロンプトをもう一つ開き、インデックスの作成を行います。実行前に、検索サーバが起動しているのを必ず確認してください。
 ```
 # development環境の場合、"RAILS_ENV=production"は不要
 > cd your_enju
 > rake enju_leaf:create_initial_index RAILS_ENV=production
 ```
-
 以下の出力があれば登録に成功しています。
-
 ```
 indexing completed.
 ```
-
-検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
-
-これでインストール作業は完了です。
+6. 検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。これでインストール作業は完了です。
 
 ## アプリケーションの起動
 
