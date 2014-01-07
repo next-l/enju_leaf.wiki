@@ -9,6 +9,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
   * RailsInstallerを使用する場合、必ず32bit版のJREをインストールしてください。
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
 * [memcached](http://s3.amazonaws.com/downloads.northscale.com/memcached-1.4.5-x86.zip) (development環境では不要）
+* [Redis](https://github.com/MSOpenTech/redis/raw/2.6/bin/release/redisbin.zip)
 
 いずれもインストール時の選択肢はデフォルト（「次へ」を選択する）でかまいません。
 操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
