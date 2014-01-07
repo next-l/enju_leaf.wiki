@@ -95,9 +95,9 @@ solr: bundle exec rake sunspot:solr:run
 resque: bundle exec rake environment resque:work QUEUE=*
 web: bundle exec rails s
 ```
-4. "Command Prompt with Ruby and Rails"でコマンドプロンプトを開きます。enju_leafをインストールしているディレクトリに移動して、foregoを実行すると、Webサーバ・検索サーバ・非同期処理用サーバをまとめて起動することができます。
-
+4. "Command Prompt with Ruby and Rails"でコマンドプロンプトを開きます。enju_leafをインストールしているディレクトリに移動して、foregoを実行します。
 ```
 > cd your_enju
 > forego start
 ```
+これで、Webサーバ・検索サーバ・非同期処理用サーバをまとめて起動することができます。
