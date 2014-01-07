@@ -140,20 +140,7 @@ $ unset TMPDIR
 $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
 ```
 
-~/.profile か ~/.bash_profile を開き、
-
-```bash
-$ vi ~/.profile
-```
-
-以下の行を追加します。
-
-```bash
-# 編集後
-export PATH=/usr/local/bin:$PATH
-```
-
-変更を反映させます。
+パスの設定の変更を反映させます。
 
 ```bash
 $ source ~/.profile
