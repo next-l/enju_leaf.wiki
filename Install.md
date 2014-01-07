@@ -123,8 +123,6 @@ $ brew install readline openssl rbenv ruby-build
 $ brew link readline openssl
 $ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 2.0.0-p247
 $ brew install memcached imagemagick node redis
-$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.memcached.plist
-$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
 ```
 
 PostgreSQLを使用する場合:
@@ -132,9 +130,6 @@ PostgreSQLを使用する場合:
 ```bash
 $ brew install postgresql
 $ initdb /usr/local/var/postgres
-$ mkdir -p ~/Library/LaunchAgents
-$ cp /usr/local/Cellar/postgresql/9.2.1/homebrew.mxcl.postgresql.plist ~/Library/LaunchAgents/
-$ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 ```
 
 MySQLを使用する場合:
@@ -143,9 +138,6 @@ MySQLを使用する場合:
 $ brew install mysql
 $ unset TMPDIR
 $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
-$ mkdir -p ~/Library/LaunchAgents
-$ cp /usr/local/Cellar/mysql/5.5.28/homebrew.mxcl.mysql.plist ~/Library/LaunchAgents/
-$ launchctl load -w ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
 ```
 
 ~/.profile か ~/.bash_profile を開き、
@@ -165,6 +157,15 @@ export PATH=/usr/local/bin:$PATH
 
 ```bash
 $ source ~/.profile
+```
+
+memcached, redis-server, PosergreSQL（もしくはMySQL）を起動します。
+
+```bash
+$ memcached &
+$ redis-server &
+$ postgres -D /usr/local/var/postgres & # PostgreSQLの場合
+$ mysql.server start # MySQLの場合
 ```
 
 ***
