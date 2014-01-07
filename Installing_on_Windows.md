@@ -10,6 +10,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 * [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#windows) (ImageMagick-6.8.4-8-Q16-x86-dll.exe)
 * [memcached](http://s3.amazonaws.com/downloads.northscale.com/memcached-1.4.5-x86.zip) (development環境では不要）
 * [Redis](https://github.com/MSOpenTech/redis/raw/2.6/bin/release/redisbin.zip)
+* [forego](https://godist.herokuapp.com/projects/ddollar/forego/releases/current/windows-386/forego.exe)
 
 いずれもインストール時の選択肢はデフォルト（「次へ」を選択する）でかまいません。
 操作はすべて、RailsInstallerの"Command Prompt with Ruby and Rails"から開くウインドウで行います。
@@ -17,6 +18,8 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 以下はproduction環境でのインストールです。development環境でのインストールの場合、一部のコマンドのオプションが異なりますので注意してください。
 
 memcachedを起動します。ダウンロードしたzipファイルを展開し、memcached.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度memcached.exeを実行してください。
+
+redisを起動します。ダウンロードしたzipファイルを展開し、redis-server.exeファイルを開きます。コマンドプロンプトのウインドウが開きますが、このウインドウは閉じないでください。閉じてしまった場合、再度redis-server.exeを実行してください。
 
 Webブラウザで http://gist.github.com/5357321.txt にアクセスし、ファイルを C:\Sites に保存します。
 
@@ -81,3 +84,20 @@ Windowsは検索サーバの起動と終了の方法が異なります。以下�
 Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
 
 検索サーバとWebサーバは、それぞれのコマンドプロンプトの画面からCtrl + Cで停止します。
+
+### もっと簡単な起動方法 ###
+
+1. memcachedとredisを上述の方法で起動します。
+2. ダウンロードしたforego.exeを、enju_leafをインストールしているディレクトリ（ここまでの例ではyour_enjuディレクトリ）に保存します。
+3. 以下の内容のテキストファイルを作成し、"Procfile"という名前でenju_leafをインストールしているディレクトリに保存します。拡張子はつけないでください。
+```
+solr: bundle exec rake sunspot:solr:run
+resque: bundle exec rake environment resque:work QUEUE=*
+web: bundle exec rails s
+```
+4. "Command Prompt with Ruby and Rails"でコマンドプロンプトを開きます。enju_leafをインストールしているディレクトリに移動して、foregoを実行すると、Webサーバ・検索サーバ・非同期処理用サーバをまとめて起動することができます。
+
+```
+> cd your_enju
+> forego start
+```
