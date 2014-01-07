@@ -53,7 +53,7 @@ indexing completed.
 
 ## アプリケーションの起動と終了
 
-1. memcachedとredisを上述の方法で起動します。
+1. memcachedとredis-serverを上述の方法で起動します。
 2. "Command Prompt with Ruby and Rails"でコマンドプロンプトを開き、以下のコマンドで検索サーバを起動します。
 ```
 # development環境の場合、"set RAILS_ENV=production"は不要
@@ -80,7 +80,7 @@ indexing completed.
 
 ### もっと簡単な起動方法 ###
 
-1. memcachedとredisを上述の方法で起動します。
+1. memcachedとredis-serverを上述の方法で起動します。
 2. ダウンロードしたforego.exeを、enju_leafをインストールしているディレクトリ（ここまでの例ではyour_enjuディレクトリ）に保存します。
 3. 以下の内容のテキストファイルを作成し、"Procfile"という名前でenju_leafをインストールしているディレクトリに保存します。拡張子はつけないでください。
 ```
