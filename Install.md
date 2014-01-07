@@ -174,10 +174,10 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 1.9.3p392 (2013-02-22 revision 39386) [x86_64-darwin12.2.0]
+ruby 2.0.0p353 (2013-11-22 revision 43784) [x86_64-darwin13.0.0]
 ```
 
-Ruby 1.9.3がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
+Ruby 1.9.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
 
 ## Enju Leaf本体のインストール
 
