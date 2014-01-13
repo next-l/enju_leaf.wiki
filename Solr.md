@@ -28,8 +28,10 @@ $ curl "http://localhost:8982/solr/development/update/extract?extractOnly=true&w
 
 正常にテキストが抽出できていれば、以下のメソッドで、Manifestationに添付したファイルから抽出したテキストが、manifestationsテーブルのfulltextカラムに保存されるようになります。
 
-```ruby
+```sh
 $ rails c production
+```
+```ruby
 > manifestation = Manifestation.first
 > manifestation.extract_text
 ```
