@@ -1,5 +1,7 @@
 ## SunspotでSolr Cellを使用してテキストを抽出する
 
+sunspot-2.1.0での例です。
+
 solr/conf/schema.xml を以下に編集します。
 
 ```xml
