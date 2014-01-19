@@ -190,7 +190,7 @@ $ rails _4.0.2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 
 
 ```bash
 $ cd your_enju
-$ bundle --path vendor/bundle
+$ bundle -j4 # 必要に応じて --path vendor/bundle を追加
 ```
 
 ***
