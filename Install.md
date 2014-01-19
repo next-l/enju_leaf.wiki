@@ -171,7 +171,6 @@ Ruby 1.9.3以上がインストールされておらず、またお使いのOS�
 railsをインストールします。
 
 ```bash
-$ gem install bundler
 $ gem install rails --version=3.2.16
 ```
 
@@ -181,16 +180,17 @@ $ gem install rails --version=3.2.16
 ```bash
 # 以下はSQLiteを使用する場合。PostgreSQLを使用する場合は末尾の"sqlite3"を"postgresql"に、
 # MySQLを使用する場合は"mysql"に変更すること
-$ rails _3.2.16_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3
+$ rails _3.2.16_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
-$ rails _4.0.2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3
+$ rails _4.0.2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
-作成したアプリケーションのディレクトリに移動します。
+作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
 
 ```bash
 $ cd your_enju
+$ bundle --path vendor/bundle
 ```
 
 ***
