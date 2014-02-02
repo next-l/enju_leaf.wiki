@@ -47,6 +47,7 @@ $ sudo yum install centos-release-SCL
 $ sudo yum install java-1.7.0-openjdk ImageMagick memcached nodejs \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
+$ scl enable ruby193 postgresql92 nodejs010 bash
 $ sudo chkconfig memcached on
 $ sudo service memcached start
 $ sudo chkconfig redis on
@@ -57,6 +58,7 @@ PostgreSQLを使用する場合:
 
 ```bash
 $ sudo yum install postgresql92 postgresql92-postgresql-devel
+$ scl enable ruby193 postgresql92 nodejs010 bash
 $ sudo service postgresql92-postgresql initdb
 $ sudo chkconfig postgresql92-postgresql on
 $ sudo /etc/init.d/postgresql92-postgresql start
