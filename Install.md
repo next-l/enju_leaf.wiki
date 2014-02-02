@@ -38,36 +38,28 @@ $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
 $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
 ```
 
-### CentOS / Scientific Linux
+### CentOS
 
 ```bash
 $ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
 $ sudo rpm -ivh epel-release-6-8.noarch.rpm
-$ sudo yum install java-1.7.0-openjdk ImageMagick memcached \
+$ sudo yum install centos-release-SCL
+$ sudo yum install java-1.7.0-openjdk ImageMagick memcached nodejs \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
 $ sudo chkconfig memcached on
 $ sudo service memcached start
 $ sudo chkconfig redis on
 $ sudo service redis start
-
-# Node.jsのインストール
-$ wget http://nodejs.org/dist/v0.10.22/node-v0.10.22.tar.gz
-$ tar zxvf node-v0.10.22.tar.gz
-$ cd node-v0.10.22
-$ ./configure && make
-$ sudo make install
 ```
 
 PostgreSQLを使用する場合:
 
 ```bash
-$ wget http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-centos92-9.2-6.noarch.rpm
-$ sudo rpm -ivh pgdg-centos92-9.2-6.noarch.rpm
-$ sudo yum install postgresql92-server postgresql92-devel
-$ sudo service postgresql-9.2 initdb
-$ sudo chkconfig postgresql-9.2 on
-$ sudo service postgresql-9.2 start
+$ sudo yum install postgresql92 postgresql92-postgresql-devel
+$ sudo service postgresql92-postgresql initdb
+$ sudo chkconfig postgresql92-postgresql on
+$ sudo /etc/init.d/postgresql92-postgresql start
 ```
 
 MySQLを使用する場合:
