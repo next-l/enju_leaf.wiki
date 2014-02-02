@@ -10,7 +10,7 @@
 ### サーバ側
 
 * Ruby
- * Ruby 1.9.3, 2.0.0 （2.0系を推奨。1.8系では動作しません）
+ * Ruby 1.9.3, 2.0.0, 2.1.0 （2.0系以上を推奨。1.8系では動作しません）
 * Ruby on Rails > 3.2.16 （4.0系対応版はrails4ブランチで開発中です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
@@ -44,14 +44,16 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 $ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
 $ sudo rpm -ivh epel-release-6-8.noarch.rpm
 $ sudo yum install centos-release-SCL
+$ sudo yum install ruby193 ruby193-ruby-devel 
 $ sudo yum install java-1.7.0-openjdk ImageMagick memcached nodejs \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
  readline-devel libffi-devel make zlib-devel redis libicu-devel
-$ scl enable ruby193 postgresql92 nodejs010 bash
+$ scl enable ruby193 postgresql92 bash
 $ sudo chkconfig memcached on
 $ sudo service memcached start
 $ sudo chkconfig redis on
 $ sudo service redis start
+$ gem install bundler
 ```
 
 PostgreSQLを使用する場合:
@@ -115,7 +117,7 @@ $ sudo yum install sqlite-devel
 ```bash
 $ brew install readline openssl rbenv ruby-build
 $ brew link readline openssl
-$ CONFIGURE_OPTS="--with-readline-dir=/usr/local --with-openssl-dir=/usr/local" rbenv install 2.0.0-p353
+$ rbenv install 2.1.0-p0
 $ brew install memcached imagemagick node redis
 ```
 
