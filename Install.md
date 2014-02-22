@@ -11,7 +11,7 @@
 
 * Ruby
  * Ruby 1.9.3, 2.0.0, 2.1.0 （2.0系以上を推奨。1.8系では動作しません）
-* Ruby on Rails > 3.2.16 （4.0系対応版はrails4ブランチで開発中です）
+* Ruby on Rails > 3.2.17 （4.1系対応版はrails4ブランチで開発中です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
