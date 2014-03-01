@@ -179,7 +179,7 @@ $ gem install rails --version=3.2.16
 $ rails _3.2.17_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
-$ rails _4.1.0.rc1_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
+$ rails _4.1.0.beta2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
