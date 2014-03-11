@@ -83,8 +83,8 @@ $ sudo yum install sqlite-devel
 ### Fedora
 
 ```bash
-$ sudo yum install ruby git memcached ImageMagick java-1.7.0-openjdk \
- curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis nodejs
+$ sudo yum install ruby git patch memcached ImageMagick java-1.7.0-openjdk \
+ curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis nodejs libicu-devel
 ```
 
 PostgreSQLを使用する場合:
@@ -167,7 +167,7 @@ Ruby 1.9.3以上がインストールされておらず、またお使いのOS�
 railsをインストールします。
 
 ```bash
-$ gem install rails --version=3.2.16
+$ gem install rails --version=3.2.17
 ```
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
