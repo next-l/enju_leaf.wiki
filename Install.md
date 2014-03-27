@@ -10,7 +10,7 @@
 ### サーバ側
 
 * Ruby
- * Ruby 1.9.3, 2.0.0, 2.1.0 （2.0系以上を推奨。1.8系では動作しません）
+ * Ruby > 1.9.3 （2.0系以上を推奨。1.8系では動作しません）
 * Ruby on Rails > 3.2.17 （4.1系対応版はrails4ブランチで開発中です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
@@ -179,7 +179,7 @@ $ gem install rails --version=3.2.17
 $ rails _3.2.17_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
-$ rails _4.1.0.beta2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
+$ rails _4.1.0.rc2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
