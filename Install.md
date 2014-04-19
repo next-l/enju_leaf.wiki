@@ -27,7 +27,13 @@
 
 ### Debian / Ubuntu
 
-Ubuntuは12.04以降を推奨します。
+Ubuntuは12.04以降を推奨します。Debian Wheezyを使用する場合、/etc/apt/sources.list に以下の行を追加してください。
+
+```
+deb http://ftp.jp.debian.org/debian wheezy-backports main
+```
+
+必要なソフトウェアをインストールします。
 
 ```bash
 $ sudo apt-get install ruby1.9.1-dev # Ubuntu 13.10以降は"ruby2.0-dev"
@@ -180,7 +186,7 @@ $ gem install rails --version=3.2.17
 $ rails _3.2.17_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 
 # 開発中のrails4ブランチを使用する場合、アプリケーションテンプレートファイルが異なります
-$ rails _4.1.0.rc2_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
+$ rails _4.1.0_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
