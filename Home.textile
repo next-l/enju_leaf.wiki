@@ -17,7 +17,7 @@ h2. インストール (install)
 
 h2. マニュアル (manual)
 
-"マニュアル一覧":http://next-l.github.io/manual/ を参照してください。
+"マニュアル一覧":http://next-l.github.com/manual/ を参照してください。
 
 h2. 今後の開発計画 (roadmap)
 
