@@ -9,6 +9,13 @@ $ rake enju_leaf_engine:install:migrations
 $ rake db:migrate RAILS_ENV=production
 ```
 
+Rakefileに以下の行があれば削除
+
+```ruby
+require 'resque/tasks'
+require 'resque/scheduler/tasks'
+```
+
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
 
 ```bash
