@@ -13,7 +13,7 @@ Rakefileに以下の行があれば削除
 
 ```ruby
 require 'resque/tasks'
-require 'resque/scheduler/tasks'
+require 'resque_scheduler/tasks'
 ```
 
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
