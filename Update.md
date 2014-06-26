@@ -1,5 +1,14 @@
 # アップデート (Update)
 
+## 1.1.10.rc7〜rc9から1.1.0.rc10へのアップデート
+
+```bash
+$ cd your_enju/db/migrate
+$ bundle update
+$ rake enju_leaf_engine:install:migrations 
+$ rake db:migrate RAILS_ENV=production
+```
+
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
 
 ```bash
