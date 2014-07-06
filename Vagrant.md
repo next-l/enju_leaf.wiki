@@ -1,1 +1,33 @@
 # Vagrantの設定
+
+enju_leaf-1.1.0.rc12以降の仮想マシンは、[Vagrant Cloud](https://vagrantcloud.com/kosuke/enju_leaf_1.1.0_ubuntu)経由で入手できます。事前に[VirtualBox](https://www.virtualbox.org/wiki/Downloads)と[Vagrant](http://www.vagrantup.com/downloads.html) 1.6.3以降をインストールしておいてください。
+
+```sh
+$ mkdir enju
+$ cd enju
+$ vagrant init kosuke/enju_leaf_1.1.0_ubuntu
+```
+
+Vagrantfileの20行目を以下のように変更します。
+```
+  config.vm.network "forwarded_port", guest: 8080, host: 8080
+```
+
+同様に、Vagrantfileの47行目〜53行目を以下のように変更します。
+```
+  config.vm.provider "virtualbox" do |vb|
+  #   # Don't boot with headless mode
+  #   vb.gui = true
+  #
+  #   # Use VBoxManage to customize the VM. For example to change memory:
+    vb.customize ["modifyvm", :id, "--memory", "1024"]
+  end
+```
+
+仮想マシンを起動します。
+```sh
+$ vagrant up
+```
+
+WebブラウザでNext-L Enjuを開きます。URLは以下のようになります。
+http://（自分のコンピュータのIPアドレス）:8080
