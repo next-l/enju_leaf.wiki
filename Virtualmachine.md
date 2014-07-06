@@ -8,7 +8,7 @@ Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 12.04 3
 
 ## 使用方法
 
-* VMware仮想マシンのユーザ名はvagrant, パスワードはvagrantです。
+* 仮想マシンのユーザ名はvagrant, パスワードはvagrantです。
 * Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。仮想マシンにログインするときのものと異なるので注意してください。
 
 ## Next-L Enjuの更新
