@@ -9,11 +9,11 @@ $ cd enju_leaf_vm
 $ git checkout master
 ```
 
-仮想マシンを起動します。
+仮想マシンを起動します。初めて実行するときは多少時間がかかります。
+
 ```sh
 $ vagrant up
 ```
-（はじめて vagrant up するときは多少時間がかかります）
 
 WebブラウザでNext-L Enjuを開きます。URLは以下のようになります。
 ```
