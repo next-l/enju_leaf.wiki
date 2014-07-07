@@ -9,11 +9,13 @@ $ vagrant init kosuke/enju_leaf_1.1.0_ubuntu
 ```
 
 Vagrantfileの23行目を以下のように変更します。
+（行頭の # を削除し、 guest: 80 を　guest: 8080 に変更します）
 ```
   config.vm.network "forwarded_port", guest: 8080, host: 8080
 ```
 
-同様に、Vagrantfileの47行目〜53行目を以下のように変更します。
+同様に、Vagrantfileの48行目〜54行目を以下のように変更します。
+（48行目、53行目、54行目の行頭の # を削除します）
 ```
   config.vm.provider "virtualbox" do |vb|
   #   # Don't boot with headless mode
@@ -28,6 +30,7 @@ Vagrantfileの23行目を以下のように変更します。
 ```sh
 $ vagrant up
 ```
+（はじめて vagrant up するときは多少時間がかかります）
 
 WebブラウザでNext-L Enjuを開きます。URLは以下のようになります。
 ```
