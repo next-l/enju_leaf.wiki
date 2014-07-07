@@ -8,7 +8,7 @@ $ cd enju
 $ vagrant init kosuke/enju_leaf_1.1.0_ubuntu
 ```
 
-Vagrantfileの20行目を以下のように変更します。
+Vagrantfileの23行目を以下のように変更します。
 ```
   config.vm.network "forwarded_port", guest: 8080, host: 8080
 ```
