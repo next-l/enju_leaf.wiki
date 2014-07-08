@@ -1,3 +1,4 @@
+お急ぎの方は、[[Virtualmachine]] をごらんください。
 Unix系OSでの一般的なインストールの手順は、 [[Install]] をご覧ください。
 
 ## How to install Next-L Enju on Windows
