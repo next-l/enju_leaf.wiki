@@ -28,10 +28,7 @@ https://github.com/next-l/enju_leaf_vm/releases
 
 # アプリケーションを開く
 
-WebブラウザでNext-L Enjuを開きます。URLは以下のようになります。
-```
-http://localhost:8080
-```
+Webブラウザで http://localhost:8080 を開いてください。
 
 Next-L Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。
 
