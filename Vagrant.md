@@ -17,7 +17,7 @@ $ vagrant up
 
 WebブラウザでNext-L Enjuを開きます。URLは以下のようになります。
 ```
-http://（自分のコンピュータのIPアドレス）:8080
+http://localhost:8080
 ```
 Next-L Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。
 
