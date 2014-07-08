@@ -24,7 +24,7 @@ $ vagrant up
 以下のWebページから、最新バージョンのzipファイルをダウンロードします。
 https://github.com/next-l/enju_leaf_vm/releases
 
-ダウンロードしたファイルを展開し、enju_leaf.batファイルをダブルクリックします。
+ダウンロードしたファイルを展開し、enju_leaf.batファイルをダブルクリックします。初めて実行するときは多少時間がかかります。
 
 # アプリケーションを開く
 
