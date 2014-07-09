@@ -1,6 +1,6 @@
 # 仮想マシン
 
-Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 12.04 32bit/64bit)を配布しています。
+Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 14.04 64bit)を配布しています。
 
 ## 用意するもの
 
