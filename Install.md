@@ -49,7 +49,7 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ```bash
 $ sudo rpm -ivh http://download-i2.fedoraproject.org/pub/epel/beta/7/x86_64/epel-release-7-0.2.noarch.rpm
 $ sudo yum install ruby-devel java-1.7.0-openjdk-headless ImageMagick \
- memcached nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel
+ memcached nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel \
  redis make tar patch
 $ sudo service memcached start
 $ sudo service redis start
