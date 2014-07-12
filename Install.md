@@ -47,37 +47,24 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ### CentOS
 
 ```bash
-$ wget http://ftp.riken.jp/Linux/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
-$ sudo rpm -ivh epel-release-6-8.noarch.rpm
-$ sudo yum install centos-release-SCL
-$ sudo yum install ruby193 ruby193-ruby-devel 
-$ sudo yum install java-1.7.0-openjdk ImageMagick memcached nodejs \
- git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
- readline-devel libffi-devel make zlib-devel redis libicu-devel
-$ scl enable ruby193 postgresql92 bash
-$ sudo chkconfig memcached on
+$ sudo rpm -ivh http://download-i2.fedoraproject.org/pub/epel/beta/7/x86_64/epel-release-7-0.2.noarch.rpm
+$ sudo yum install ruby-devel java-1.7.0-openjdk-headless ImageMagick \
+ memcached nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel
+ redis make tar patch
 $ sudo service memcached start
-$ sudo chkconfig redis on
 $ sudo service redis start
-$ gem install bundler
 ```
 
 PostgreSQLを使用する場合:
 
 ```bash
-$ sudo yum install postgresql92 postgresql92-postgresql-devel
-$ scl enable ruby193 postgresql92 nodejs010 bash
-$ sudo service postgresql92-postgresql initdb
-$ sudo chkconfig postgresql92-postgresql on
-$ sudo /etc/init.d/postgresql92-postgresql start
+$ sudo yum install postgresql-server postgresql-devel
 ```
 
 MySQLを使用する場合:
 
 ```bash
 $ sudo yum install mysql-server mysql-devel
-$ sudo chkconfig mysqld on
-$ sudo service mysqld start
 ```
 
 SQLiteを使用する場合:
