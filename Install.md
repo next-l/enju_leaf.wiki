@@ -59,6 +59,8 @@ PostgreSQLを使用する場合:
 
 ```bash
 $ sudo yum install postgresql-server postgresql-devel
+$ sudo postgresql-setup initdb
+$ sudo systemctl start postgresql
 ```
 
 MySQLを使用する場合:
