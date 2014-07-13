@@ -66,7 +66,8 @@ $ sudo systemctl start postgresql
 MySQLを使用する場合:
 
 ```bash
-$ sudo yum install mysql-server mysql-devel
+$ sudo yum install mysql-server mariadb-devel
+$ sudo systemctl start mariadb
 ```
 
 SQLiteを使用する場合:
