@@ -32,7 +32,13 @@ Webブラウザで http://localhost:8080 を開いてください。
 
 Next-L Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。
 
-アップデートやメンテナンスを行うには、以下のようにして仮想マシンにログインしてください。
+アップデートやメンテナンスを行うには、以下のようにして仮想マシンのコンソールにログインしてください。
 ```sh
 $ vagrant ssh
+```
+
+コンソールにログインした後のEnjuは、以下の手順で停止と起動を行います。
+```sh
+$ sudo enju_leaf stop # 停止
+$ sudo enju_leaf start # 起動
 ```
