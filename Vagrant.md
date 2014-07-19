@@ -37,6 +37,8 @@ Next-L Enjuの管理者のユーザ名はadmin、初期パスワードはadminpa
 $ vagrant ssh
 ```
 
+Windowsの場合は、[TeraTerm](http://ttssh2.sourceforge.jp)や[PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/)で、localhostのTCP2222番に接続してください。
+
 コンソールにログインした後のEnjuは、以下の手順で停止と起動を行います。
 ```sh
 $ sudo enju_leaf stop # 停止
