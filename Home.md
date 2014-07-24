@@ -1,0 +1,37 @@
+# Next-L Enju Leaf
+
+## オープンソース統合図書館システム / open source integrated library system
+
+このページはオープンソース統合図書館システム"Next-L Enju Leaf"のプロジェクトページです。
+[Project Next-L](http://www.next-l.jp/) によって開発を進めています。
+
+This is a project page for Next-L Enju Leaf, an open source integrated library system.
+
+## デモンストレーション (demonstration)
+* [http://enju.next-l.jp/](http://enju.next-l.jp/)
+* [http://enju.herokuapp.com/](http://enju.herokuapp.com/)
+
+## インストール (install)
+
+[[Install]] と [[Update]] を参照してください。
+
+## マニュアル (manual)
+
+[マニュアル一覧](http://next-l.github.com/manual/) を参照してください。
+
+## 今後の開発計画 (roadmap)
+
+[[Roadmap]] を参照してください。
+
+## Continuous Integration
+
+[CIのページ](https://github.com/next-l/next-l/wiki/CI) を参照してください。
+
+
+## 連絡先 (contact)
+
+このソースコードリポジトリは、 [田辺浩介 (@nabeta)](https://github.com/nabeta) が管理しています。
+
+## 関連プロジェクト (related projects)
+* [Next-L Enju Root](https://github.com/nabeta/enju_root/wiki)
+* [Next-L Enju Flower](https://github.com/nabeta/enju_flower/wiki)
