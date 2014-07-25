@@ -5,8 +5,8 @@
 新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
 
 ```bash
-$ gem install bundler rails -v 3.2.16
-$ rails _3.2.16_ new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+$ gem install bundler rails -v 3.2.19
+$ rails _3.2.19_ new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
 Gemfileを編集します。
@@ -17,12 +17,13 @@ $ vi Gemfile
 ```
 
 ```ruby
-gem 'charlock_holmes_bundle_icu' # この行を追加
-# OS X Mavericksの場合は次の行を追加。行頭の"#"は削除すること
-# gem 'charlock_holmes', github: "tooky/charlock_holmes", branch: "bundle-icu"
+# 以下の行を削除
+gem 'charlock_holmes', :platforms => :mri
 
-gem 'memcachier' # この行を追加
-gem 'rails_12factor' # この行を追加
+# 以下の3行を追加
+gem 'charlock_holmes_bundle_icu'
+gem 'memcachier'
+gem 'rails_12factor'
 ```
 
 依存ライブラリをインストールします。
