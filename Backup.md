@@ -50,7 +50,7 @@ your_enju/db/ 以下に、production.sqlite3ファイルをコピーします。
  ```sh
  $ bundle update
  ```
-5. 検索インデックスを再作成します。  
+5. Webサーバと検索サーバを起動し、検索インデックスを再作成します。  
  ```sh
  $ bundle exec rake environment sunspot:reindex RAILS_ENV=production
  ```
