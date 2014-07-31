@@ -11,7 +11,7 @@ $ cp -a /home/vagrant/enju /another/direcotry/
 ```
 2. データベースファイルをバックアップします。
  1. SQLite3の場合
-1でとったバックアップに含まれています。
+1でとったバックアップに含まれています。データベースのファイルは /home/vagrant/enju/db/production.sqlite3 です。
  2. PostgreSQLの場合
 PostgreSQLのデータベースを、pg_dumpを使用してバックアップします。以下の例では,enju_productionデータベースをenju_dump.sqlにバックアップします。
 ```sh
@@ -36,15 +36,5 @@ $ psql enju_production -f enju_dump.sql
 (TODO)
 5. 検索インデックスを再作成します。
 ```sh
-$ rails c production
-```
-```ruby
-> Manifestation.reindex
-> Item.reindex
-> Checkout.reindex
-> User.reindex
-> Agent.reindex
-> SeriesStatement.reindex
-> Library.reindex
-> Shelf.reindex
+$ bundle exec rake environment sunspot:reindex RAILS_ENV=production
 ```
