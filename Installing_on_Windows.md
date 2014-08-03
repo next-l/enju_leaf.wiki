@@ -43,7 +43,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 ```
 # development環境の場合、"RAILS_ENV=production"は不要
 > cd your_enju
-> rake enju_leaf:create_initial_index RAILS_ENV=production
+> rake environment sunspot:reindex RAILS_ENV=production
 ```
 以下の出力があれば登録に成功しています。
 ```
