@@ -142,7 +142,7 @@ $ git push heroku master
 $ heroku run rake db:migrate
 $ heroku run rake enju_leaf:setup
 $ heroku run rake db:seed
-$ heroku run rake enju_leaf:create_initial_index
+$ heroku run rake environment sunspot:reindex
 $ heroku restart
 ```
 
