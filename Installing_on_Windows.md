@@ -45,10 +45,6 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 > cd your_enju
 > rake environment sunspot:reindex RAILS_ENV=production
 ```
-以下の出力があれば登録に成功しています。
-```
-indexing completed.
-```
 6. 検索サーバが起動しているウインドウに戻り、Ctrl + Cを押します。「バッチジョブを終了しますか (Y/N)?」と聞かれるので、"y"と入力してEnterキーを押すと、検索サーバが停止します。
 7. memcachedとredisのウインドウに戻り、それぞれCtrl + Cを押して終了させます。これでインストール作業は完了です。
 
