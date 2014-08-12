@@ -6,5 +6,6 @@ Enju Leaf 1.1.0.rc13からはこの現象はおきません。
 参考：
 ![image](https://cloud.githubusercontent.com/assets/1328499/3893718/6da48ca8-223d-11e4-93c7-18a4bb6f6cd2.png)
 
-参考： #230
+参考： https://github.com/next-l/enju_leaf/issues/230
+
  
