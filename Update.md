@@ -2,8 +2,20 @@
 
 ## 1.1.10.rc7〜rc9から1.1.0.rc13へのアップデート
 
+enju_leafをインストールしてあるディレクトリに移動します。
+
 ```bash
 $ cd your_enju
+```
+
+Rakefileに以下の行があれば削除します。
+
+```ruby
+require 'resque/tasks'
+require 'resque_scheduler/tasks'
+```
+
+```sh
 $ bundle update
 $ rake enju_leaf_engine:install:migrations
 $ rake enju_biblio_engine:install:migrations
@@ -20,13 +32,6 @@ $ rake db:migrate RAILS_ENV=production
 ```bash
 $ rake enju_leaf:upgrade RAILS_ENV=production
 $ rake environment sunspot:reindex RAILS_ENV=production
-```
-
-Rakefileに以下の行があれば削除します。
-
-```ruby
-require 'resque/tasks'
-require 'resque_scheduler/tasks'
 ```
 
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
