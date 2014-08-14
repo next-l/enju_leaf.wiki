@@ -1,15 +1,27 @@
 # アップデート (Update)
 
-## 1.1.10.rc7〜rc9から1.1.0.rc12へのアップデート
+## 1.1.10.rc7〜rc9から1.1.0.rc13へのアップデート
 
 ```bash
-$ cd your_enju/db/migrate
+$ cd your_enju
 $ bundle update
-$ rake enju_leaf_engine:install:migrations 
+$ rake enju_leaf_engine:install:migrations
+$ rake enju_biblio_engine:install:migrations
+$ rake enju_circulation_engine:install:migrations
+$ rake enju_event_engine:install:migrations
+$ rails g enju_message:setup fixture
+$ rails g enju_circulation:setup fixture
 $ rake db:migrate RAILS_ENV=production
 ```
 
-Rakefileに以下の行があれば削除
+以下のコマンドは、Solrを起動させた状態で実行する必要があります。
+
+```bash
+$ rake enju_leaf:upgrade RAILS_ENV=production
+$ rake environment sunspot:reindex RAILS_ENV=production
+```
+
+Rakefileに以下の行があれば削除します。
 
 ```ruby
 require 'resque/tasks'
