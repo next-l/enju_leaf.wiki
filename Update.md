@@ -15,6 +15,8 @@ require 'resque/tasks'
 require 'resque_scheduler/tasks'
 ```
 
+依存ライブラリとデータベースを更新します。
+
 ```sh
 $ bundle update
 $ rake enju_leaf_engine:install:migrations
