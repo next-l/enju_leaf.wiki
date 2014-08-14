@@ -9,8 +9,9 @@ $ rake enju_leaf_engine:install:migrations
 $ rake enju_biblio_engine:install:migrations
 $ rake enju_circulation_engine:install:migrations
 $ rake enju_event_engine:install:migrations
-$ rails g enju_message:setup fixture
+$ rake enju_message_engine:install:migrations
 $ rails g enju_circulation:setup fixture
+$ rails g enju_message:setup fixture
 $ rake db:migrate RAILS_ENV=production
 ```
 
