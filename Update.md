@@ -1,6 +1,6 @@
 # アップデート (Update)
 
-## 1.1.10.rc7〜rc9から1.1.0.rc10へのアップデート
+## 1.1.10.rc7〜rc9から1.1.0.rc12へのアップデート
 
 ```bash
 $ cd your_enju/db/migrate
