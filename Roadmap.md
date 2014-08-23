@@ -6,7 +6,7 @@
 
 * 依存ライブラリの変更
 
-| 用途 | 1.1 | 1.1.1? | 1.2 | 作業状況 |
+| 用途 | 1.1.0 | 1.1.1? | 1.2 | 作業状況 |
 |-----------|------------|------------|------------|------------|
 | Rails | 3.2 | 4.1/4.2? | 4.1/4.2? | 完了 |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) | sunspot | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | Manifestationのみほぼ完了 |
