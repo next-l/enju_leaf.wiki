@@ -112,7 +112,7 @@ $ sudo yum install sqlite-devel
 
 ```bash
 $ brew install readline openssl rbenv ruby-build icu4c
-$ brew link readline openssl #2014-09現在、brew doctorでエラーの原因となる
+$ brew link readline openssl --force #2014-09現在、brew doctorでエラーの原因となる
 $ rbenv install 2.1.2
 $ rbenv global 2.1.2
 $ brew install memcached imagemagick node redis
