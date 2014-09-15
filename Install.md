@@ -112,7 +112,7 @@ $ sudo yum install sqlite-devel
 
 ```bash
 $ brew install readline openssl rbenv ruby-build
-$ brew link readline openssl
+$ brew link readline openssl #2014-09現在、brew doctorでエラーの原因となる
 $ rbenv install 2.1.2
 $ rbenv global 2.1.2
 $ brew install memcached imagemagick node redis
@@ -171,11 +171,15 @@ $ gem install rails --version=3.2.19
 以下の例ではSQLiteを使用しています。
 
 ```bash
-# 以下はSQLiteを使用する場合。PostgreSQLを使用する場合は末尾の"sqlite3"を"postgresql"に、
-# MySQLを使用する場合は"mysql"に変更すること
+# "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
+# SQLiteを使用する場合。
 $ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
+# PostgreSQLを使用する場合。
+$ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+# MySQLを使用する場合。
+$ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
 
-# 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります
+# 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。"sqlite3"の部分を使用するDBに応じて変更してください。
 $ rails _4.1.4_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
