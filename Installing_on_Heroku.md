@@ -61,12 +61,14 @@ $ heroku addons:add heroku-postgresql:hobby-dev
 # $ heroku addons:add heroku-postgresql:hobby-basic
 ```
 
-次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのホスト名を ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com 、作成したsshキーをec2key.pemとします。Security Groupの設定で、TCPの8080番ポートを通過させるのを忘れないでください。
+次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
+Security Groupの設定で、TCPの8080番ポートを通過させるのを忘れないでください。
 ec2key.pemは.sshディレクトリに置きます。
 
 ```bash
-$ scp -r solr ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:~/ -i ~/.ssh/ec2key.pem
-$ ssh ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -i ~/.ssh/ec2key.pem
+$ chmod 400 ~/.ssh/ec2key.pem
+$ scp -r solr xxx.xxx.xxx.xxx:~/ -i ~/.ssh/ec2key.pem #←これ必要ですか？
+$ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
 ```
 
 必要なソフトウェアを用意します。
@@ -74,11 +76,11 @@ $ ssh ec2-user@ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -i ~/.ssh/ec2key.pem
 ```bash
 # ここからAmazon EC2のサーバでの作業
 $ sudo yum install tomcat7
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.5.0/solr-4.5.0.tgz
-$ tar zxvf solr-4.5.0.tgz
-$ sudo cp solr-4.5.0/example/webapps/solr.war /usr/share/tomcat7/webapps/
-$ sudo cp -a solr-4.5.0/example/lib/ext/*  /usr/share/tomcat7/lib/
-$ sudo cp -a solr-4.5.0/example/resources/log4j.properties /usr/share/tomcat/lib/
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.10.0/solr-4.10.0.tgz
+$ tar zxvf solr-4.10.0.tgz
+$ sudo cp solr-4.10.0/example/webapps/solr.war /usr/share/tomcat7/webapps/
+$ sudo cp -a solr-4.10.0/example/lib/ext/*  /usr/share/tomcat7/lib/
+$ sudo cp -a solr-4.10.0/example/resources/log4j.properties /usr/share/tomcat7/lib/
 ```
 
 Solrの設定ファイルを作成します。
