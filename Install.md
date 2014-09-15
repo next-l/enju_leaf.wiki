@@ -111,7 +111,7 @@ $ sudo yum install sqlite-devel
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
-$ brew install readline openssl rbenv ruby-build
+$ brew install readline openssl rbenv ruby-build icu4c
 $ brew link readline openssl #2014-09現在、brew doctorでエラーの原因となる
 $ rbenv install 2.1.2
 $ rbenv global 2.1.2
