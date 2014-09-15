@@ -8,13 +8,6 @@ enju_leafをインストールしてあるディレクトリに移動します�
 $ cd your_enju
 ```
 
-Rakefileに以下の行があれば削除します。
-
-```ruby
-require 'resque/tasks'
-require 'resque_scheduler/tasks'
-```
-
 依存ライブラリとデータベースを更新します。
 
 ```sh
