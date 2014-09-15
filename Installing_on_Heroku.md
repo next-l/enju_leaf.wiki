@@ -109,7 +109,7 @@ $ exit
 # ここまでAmazon EC2のサーバでの作業
 ```
 
-この状態で、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:8080 にWebブラウザでアクセスできるかどうか確認してください。
+この状態で、 xxx.xxx.xxx.xxx:8080 にWebブラウザでアクセスできるかどうか確認してください。
 
 ローカルでの作業に戻ります。
 
@@ -118,7 +118,7 @@ Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更し
 ```yaml
 production:
   solr:
-    hostname: ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com # localhostから変更
+    hostname: xxx.xxx.xxx.xxx # localhostから変更
     port: 8080 # 8983から変更
     log_level: WARNING
     path: /solr/default
