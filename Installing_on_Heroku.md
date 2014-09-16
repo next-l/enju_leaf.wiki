@@ -86,8 +86,8 @@ $ sudo cp -a solr-4.10.0/example/resources/log4j.properties /usr/share/tomcat7/l
 Solrの設定ファイルを作成します。
 
 ```bash
-$ sudo cp -a ~/solr /usr/share/tomcat7/
-$ sudo chown -R tomcat /usr/share/tomcat7/solr/
+$ sudo cp -a ~/solr-4.10.0 /usr/share/tomcat7/
+$ sudo chown -R tomcat /usr/share/tomcat7/solr-4.10.0/
 $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 ```
 
@@ -96,7 +96,7 @@ solr.xmlは以下の内容で作成します。
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Context docBase="/usr/share/tomcat7/webapps/solr.war" debug="0" crossContext="true">
-  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr" override="true"/>
+  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr-4.10.0" override="true"/>
 </Context>
 ```
 
