@@ -18,12 +18,12 @@ $ vi Gemfile
 
 ```ruby
 # 以下の行を削除
-gem 'charlock_holmes', :platforms => :mri
+gem "charlock_holmes", :platforms => :mri
 
 # 以下の3行を追加
-gem 'charlock_holmes_bundle_icu'
-gem 'memcachier'
-gem 'rails_12factor'
+gem "charlock_holmes_bundle_icu"
+gem "memcachier"
+gem "rails_12factor"
 ```
 
 依存ライブラリをインストールします。
