@@ -180,7 +180,7 @@ $ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d postgre
 $ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
 
 # 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。"sqlite3"の部分を使用するDBに応じて変更してください。
-$ rails _4.1.4_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
+$ rails _4.1.6_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
