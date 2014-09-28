@@ -52,7 +52,7 @@ $ psql enju_production -f enju_dump.sql
 4 ライブラリをインストールします。  
 ```sh
 $ gem install bundler
-$ bundle update
+$ bundle
 ```
 5 Webサーバと検索サーバを起動し、検索インデックスを再作成します。  
 ```sh
