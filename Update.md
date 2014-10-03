@@ -1,6 +1,6 @@
 # アップデート (Update)
 
-## 1.1.10.rc7〜rc12から1.1.0.rc13へのアップデート
+## 1.1.10.rc7〜rc14から1.1.0.rc15へのアップデート
 
 enju_leafをインストールしてあるディレクトリに移動します。
 
@@ -8,26 +8,27 @@ enju_leafをインストールしてあるディレクトリに移動します�
 $ cd your_enju
 ```
 
-依存ライブラリとデータベースを更新します。
+依存ライブラリとデータベースを更新します。以下のコマンドは、Solrを起動させた状態で実行する必要があります。
 
 ```sh
 $ bundle update
 $ rake enju_leaf_engine:install:migrations
 $ rake enju_biblio_engine:install:migrations
+$ rake enju_library_engine:install:migrations
 $ rake enju_circulation_engine:install:migrations
 $ rake enju_event_engine:install:migrations
 $ rake enju_message_engine:install:migrations
+$ rails g enju_biblio:setup fixture
+$ rails g enju_library:setup fixture
 $ rails g enju_circulation:setup fixture
 $ rails g enju_message:setup fixture
 $ rake db:migrate RAILS_ENV=production
-```
-
-以下のコマンドは、Solrを起動させた状態で実行する必要があります。
-
-```bash
 $ rake enju_leaf:upgrade RAILS_ENV=production
+$ rake assets:precompile RAILS_ENV=production
 $ rake environment sunspot:reindex RAILS_ENV=production
 ```
+
+以上を実行したら、Webサーバ・検索サーバ・非同期処理用サーバを再起動します。
 
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
 
