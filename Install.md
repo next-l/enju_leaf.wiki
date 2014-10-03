@@ -11,7 +11,7 @@
 
 * Ruby
  * Ruby > 1.9.3 （2.0系以上を推奨。1.8系では動作しません）
-* Ruby on Rails > 3.2.19 （4.1系対応版はmasterブランチで開発中です）
+* Ruby on Rails ~> 3.2.19, ~> 4.1.6 （4.2系は未対応です）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
@@ -113,8 +113,8 @@ $ sudo yum install sqlite-devel
 ```bash
 $ brew install readline openssl rbenv ruby-build icu4c
 $ brew link readline openssl --force #2014-09現在、brew doctorでエラーの原因となる
-$ rbenv install 2.1.2
-$ rbenv global 2.1.2
+$ rbenv install 2.1.3
+$ rbenv global 2.1.3
 $ brew install memcached imagemagick node redis
 ```
 
@@ -154,7 +154,7 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 2.0.0p353 (2013-11-22 revision 43784) [x86_64-darwin13.0.0]
+ruby 2.1.3p242 (2014-09-19 revision 47630) [x86_64-darwin13.0]
 ```
 
 Ruby 1.9.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
@@ -164,7 +164,7 @@ Ruby 1.9.3以上がインストールされておらず、またお使いのOS�
 railsをインストールします。
 
 ```bash
-$ gem install rails --version=3.2.19
+$ gem install rails
 ```
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
@@ -173,14 +173,14 @@ $ gem install rails --version=3.2.19
 ```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
 # SQLiteを使用する場合。
-$ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 # PostgreSQLを使用する場合。
-$ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 # MySQLを使用する場合。
-$ rails _3.2.19_ new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
 
 # 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。"sqlite3"の部分を使用するDBに応じて変更してください。
-$ rails _4.1.6_ new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
+$ rails new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
