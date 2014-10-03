@@ -11,7 +11,7 @@
 
 * Ruby
  * Ruby > 1.9.3 （2.0系以上を推奨。1.8系では動作しません）
-* Ruby on Rails 4.1系（推奨、4.1.6以上）、3.2系（3.2.19以上）
+* Ruby on Rails 4.1系（推奨、4.1.6以上）/ 3.2系（3.2.19以上）
 * Java SE 7
 * PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
@@ -51,8 +51,8 @@ $ sudo rpm -ivh http://download-i2.fedoraproject.org/pub/epel/beta/7/x86_64/epel
 $ sudo yum install ruby-devel java-1.7.0-openjdk-headless ImageMagick \
  memcached nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel \
  redis make tar patch
-$ sudo service memcached start
-$ sudo service redis start
+$ sudo systemctl start memcached.service
+$ sudo systemctl start redis.service
 ```
 
 PostgreSQLを使用する場合:
