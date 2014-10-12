@@ -277,6 +277,28 @@ Successfully stopped Solr ...
 $ whenever --update-crontab
 ```
 
+rails4.1系をお使いの方は、
+
+```bash
+$ rake secret
+```
+
+と入力し、その出力結果を config/secrets.yml に記入してください。
+
+変更前:
+```yaml
+production:
+  secret_key_base: <%= ENV["SECRET_KEY_BASE"] %>
+```
+
+変更後:
+```yaml
+# このキーをコピーしてはいけません
+# 必ずご自分の環境で rake secret の出力結果をコピーしてください
+production:
+  secret_key_base: 9dc795829a18d8e18a72d64ca7e2a6107d557a0e55cbfcd103fa4a835745f9b920d7e39e7035549d937265d13e5688909c8c11074e4d9811d97f24380a5f9696
+```
+
 インストール作業はこれで完了です。
 
 ## アプリケーションの起動
