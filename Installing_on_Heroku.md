@@ -5,7 +5,7 @@
 新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
 
 ```bash
-$ gem install bundler rails -v 3.2.19
+$ gem install bundler rails
 $ rails new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
