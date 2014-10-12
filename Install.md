@@ -294,9 +294,9 @@ $ rake sunspot:solr:start RAILS_ENV=production
 $ rails s -p 3000 -e production
 ```
 
-Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
+Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
 
-Go to [http://localhost:3000](http://localhost:3000) with your web browser. The default account is "admin" with the password "adminpassword".
+Go to [http://localhost:3000](http://localhost:3000) with your web browser. The default account is "enjuadmin" with the password "adminpassword".
 
 WebサーバはCtrl + Cで停止します。検索サーバは以下のようにして停止します。
 
