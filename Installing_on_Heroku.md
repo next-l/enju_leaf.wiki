@@ -73,6 +73,7 @@ Solrの設定ファイルを、EC2上のサーバにコピーします。
 
 ```bash
 $ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/conf/ ec2-user@xxx.xxx.xxx.xxx:~/
+```
 
 EC2上のサーバにログインします。
 
