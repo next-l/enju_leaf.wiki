@@ -17,11 +17,7 @@ $ vi Gemfile
 ```
 
 ```ruby
-# 以下の行を削除
-gem "charlock_holmes", :platforms => :mri
-
-# 以下の3行を追加
-gem "charlock_holmes_bundle_icu"
+# 以下の2行を追加
 gem "memcachier"
 gem "rails_12factor"
 ```
@@ -59,6 +55,13 @@ $ heroku addons:add memcachier:dev
 $ heroku addons:add heroku-postgresql:hobby-dev
 #利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
 # $ heroku addons:add heroku-postgresql:hobby-basic
+```
+
+Herokuでcharlock_holmesを使用するための設定を行います。
+
+```bash
+$ heroku plugins:install https://github.com/heroku/heroku-buildpacks
+$ heroku buildpacks:set frederick/heroku-buildpack-ruby -a enju-sample
 ```
 
 次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
