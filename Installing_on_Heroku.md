@@ -6,7 +6,7 @@
 
 ```bash
 $ gem install bundler rails -v 3.2.19
-$ rails _3.2.19_ new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+$ rails new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
 Gemfileを編集します。
@@ -67,7 +67,16 @@ ec2key.pemは.sshディレクトリに置きます。
 
 ```bash
 $ chmod 400 ~/.ssh/ec2key.pem
-$ scp -r solr xxx.xxx.xxx.xxx:~/ -i ~/.ssh/ec2key.pem #←これ必要ですか？
+```
+
+Solrの設定ファイルを、EC2上のサーバにコピーします。
+
+```bash
+$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/conf ec2-user@xxx.xxx.xxx.xxx:~/
+
+EC2上のサーバにログインします。
+
+```bash
 $ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
 ```
 
@@ -76,18 +85,19 @@ $ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
 ```bash
 # ここからAmazon EC2のサーバでの作業
 $ sudo yum install tomcat7
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.10.0/solr-4.10.0.tgz
-$ tar zxvf solr-4.10.0.tgz
-$ sudo cp solr-4.10.0/example/webapps/solr.war /usr/share/tomcat7/webapps/
-$ sudo cp -a solr-4.10.0/example/lib/ext/*  /usr/share/tomcat7/lib/
-$ sudo cp -a solr-4.10.0/example/resources/log4j.properties /usr/share/tomcat7/lib/
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.10.1/solr-4.10.1.tgz
+$ tar zxvf solr-4.10.1.tgz
+$ sudo cp solr-4.10.1/example/webapps/solr.war /usr/share/tomcat7/webapps/
+$ sudo cp -a solr-4.10.1/example/lib/ext/*  /usr/share/tomcat7/lib/
+$ sudo cp -a solr-4.10.1/example/resources/log4j.properties /usr/share/tomcat7/lib/
 ```
 
-Solrの設定ファイルを作成します。
+Solrの設定ファイルを作成・コピーします。
 
 ```bash
-$ sudo cp -a ~/solr-4.10.0 /usr/share/tomcat7/
-$ sudo chown -R tomcat /usr/share/tomcat7/solr-4.10.0/
+$ sudo cp -a solr-4.10.1/example/solr /usr/share/tomcat7/
+$ sudo chown -R tomcat /usr/share/tomcat7/solr/
+$ sudo cp ~/conf/* /usr/share/tomcat7/solr/collection1/conf/
 $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 ```
 
@@ -96,7 +106,7 @@ solr.xmlは以下の内容で作成します。
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Context docBase="/usr/share/tomcat7/webapps/solr.war" debug="0" crossContext="true">
-  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr-4.10.0" override="true"/>
+  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr-4.10.1" override="true"/>
 </Context>
 ```
 
