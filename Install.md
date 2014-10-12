@@ -306,7 +306,7 @@ production:
 非同期処理用サーバを起動します。
 
 ```bash
-$ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
+$ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production TERM_CHILD=1
 ```
 
 検索サーバとWebサーバを起動します。
@@ -343,7 +343,7 @@ $ rails s -p 3000 -e production
 memcached: memcached # すでにmemcachedが自動起動している場合は不要
 redis: redis-server # すでにredis-serverが自動起動している場合は不要
 solr: bundle exec rake sunspot:solr:run
-resque: bundle exec rake environment resque:work QUEUE=*
+resque: bundle exec rake environment resque:work QUEUE=* TERM_CHILD=1
 web: bundle exec rails s
 ```
 
