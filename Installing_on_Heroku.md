@@ -96,8 +96,8 @@ Solrの設定ファイルを作成・コピーします。
 
 ```bash
 $ sudo cp -a solr-4.10.1/example/solr /usr/share/tomcat7/
+$ sudo cp ~/conf/* /usr/share/tomcat7/solr/collection1/conf/ # enju_leafで使用するsunspotの設定ファイル
 $ sudo chown -R tomcat /usr/share/tomcat7/solr/
-$ sudo cp ~/conf/* /usr/share/tomcat7/solr/collection1/conf/
 $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 ```
 
@@ -131,7 +131,7 @@ production:
     hostname: xxx.xxx.xxx.xxx # localhostから変更
     port: 8080 # 8983から変更
     log_level: WARNING
-    path: /solr/default
+    path: /solr/collection1 # defaultから変更
 ```
 
 リポジトリにファイルを追加し、コミットします。
