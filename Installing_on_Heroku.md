@@ -106,7 +106,7 @@ solr.xmlは以下の内容で作成します。
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Context docBase="/usr/share/tomcat7/webapps/solr.war" debug="0" crossContext="true">
-  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr-4.10.1" override="true"/>
+  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr" override="true"/>
 </Context>
 ```
 
