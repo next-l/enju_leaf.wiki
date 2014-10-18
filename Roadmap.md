@@ -18,7 +18,9 @@
  * enju_bookmark
  * enju_question
 
+<!--
 その他は[IssuesのMilestone](https://github.com/nabeta/enju_leaf/issues?sort=created&direction=desc&state=open&page=1&milestone=2)を参照のこと。
+-->
 
 ## Version 1.1
 
