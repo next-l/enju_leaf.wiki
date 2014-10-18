@@ -6,7 +6,7 @@
 
 * 依存ライブラリの変更
 
-| 用途 | 1.1 | 1.2 |
+| 用途 | 1.1 (1.1ブランチ） | 1.2 (masterブランチ） |
 |-----------|------------|------------|
 | Rails | 3.2/4.1 | 4.1/4.2? |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) |
