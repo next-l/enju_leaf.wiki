@@ -1,4 +1,4 @@
-※詳細な手順書は "http://next-l.github.com/manual/enju_setup.html":http://enju.github.com/manual/enju_setup.html をご覧ください。
+※詳細な手順書は "http://next-l.github.com/manual/enju_setup.html":http://next-l.github.com/manual/enju_setup.html をご覧ください。
 
 業務を行うために必要な初期設定です。
 
