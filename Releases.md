@@ -21,10 +21,10 @@
 
 ## 1.0系
 
-* 2012-07-02: 1.0.6
-* 2012-06-04: 1.0.5
-* 2012-02-03: 1.0.4
-* 2012-01-08: 1.0.3
-* 2011-11-29: 1.0.2
-* 2011-11-21: 1.0.1
-* 2011-11-11: 1.0.0
+* 2012-07-02: [1.0.6](https://github.com/next-l/enju_leaf/releases/tag/v1.0.6)
+* 2012-06-04: [1.0.5](https://github.com/next-l/enju_leaf/releases/tag/v1.0.5)
+* 2012-02-03: [1.0.4](https://github.com/next-l/enju_leaf/releases/tag/v1.0.4)
+* 2012-01-08: [1.0.3](https://github.com/next-l/enju_leaf/releases/tag/v1.0.3)
+* 2011-11-29: [1.0.2](https://github.com/next-l/enju_leaf/releases/tag/v1.0.2)
+* 2011-11-21: [1.0.1](https://github.com/next-l/enju_leaf/releases/tag/v1.0.1)
+* 2011-11-11: [1.0.0](https://github.com/next-l/enju_leaf/releases/tag/v1.0.0)
