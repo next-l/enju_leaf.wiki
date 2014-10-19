@@ -13,7 +13,7 @@
  * Ruby > 1.9.3 （2.0系以上を推奨。1.8系では動作しません）
 * Ruby on Rails 4.1系（推奨、4.1.6以上）/ 3.2系（3.2.19以上）
 * Java SE 7
-* PostgreSQL > 8.4 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
+* PostgreSQL > 9.0 (推奨 / recommended) / MySQL > 5.0 / SQLite > 3.3
 * [memcached](http://memcached.org/)
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
@@ -111,11 +111,11 @@ $ sudo yum install sqlite-devel
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
-$ brew install readline openssl rbenv ruby-build icu4c
-$ brew link readline openssl --force #2014-09現在、brew doctorでエラーの原因となる
+# 以下はOSX 10.10, Xcode 6.0.1での例です
+$ brew install rbenv ruby-build memcached imagemagick node redis
+$ brew install openssl readline
 $ rbenv install 2.1.3
 $ rbenv global 2.1.3
-$ brew install memcached imagemagick node redis
 ```
 
 PostgreSQLを使用する場合:
@@ -154,7 +154,7 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 2.1.3p242 (2014-09-19 revision 47630) [x86_64-darwin13.0]
+ruby 2.1.3p242 (2014-09-19 revision 47630) [x86_64-darwin14.0]
 ```
 
 Ruby 1.9.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
