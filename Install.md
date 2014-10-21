@@ -317,8 +317,10 @@ $ rails s -p 3000 -e production
 ```
 
 Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
+- 【注意】なお、Rails3.2系で新規インストールした場合の初期アカウント名は "admin" です（パスワードは"adminpassword"）。
 
 Go to [http://localhost:3000](http://localhost:3000) with your web browser. The default account is "enjuadmin" with the password "adminpassword".
+- Note that the default account name is "admin" if you are installing enju_leaf with Rails 3.2.x (Password is "adminpassword").
 
 WebサーバはCtrl + Cで停止します。検索サーバは以下のようにして停止します。
 
