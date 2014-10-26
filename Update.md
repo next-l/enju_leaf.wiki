@@ -12,12 +12,7 @@ $ cd your_enju
 
 ```sh
 $ bundle update
-$ rake enju_leaf_engine:install:migrations
-$ rake enju_biblio_engine:install:migrations
-$ rake enju_library_engine:install:migrations
-$ rake enju_circulation_engine:install:migrations
-$ rake enju_event_engine:install:migrations
-$ rake enju_message_engine:install:migrations
+$ rake railties:install:migrations
 $ rails g enju_biblio:setup fixture
 $ rails g enju_library:setup fixture
 $ rails g enju_circulation:setup fixture
