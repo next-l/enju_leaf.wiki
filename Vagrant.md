@@ -30,7 +30,7 @@ https://github.com/next-l/enju_leaf_vm/releases
 
 Webブラウザで http://localhost:8080 を開いてください。
 
-Next-L Enjuの管理者のユーザ名はadmin、初期パスワードはadminpasswordです。
+Next-L Enjuの管理者のユーザ名はadmin もしくは　enjuadmin、初期パスワードはadminpasswordです。
 
 アップデートやメンテナンスを行うには、以下のようにして仮想マシンのコンソールにログインしてください。
 ```sh
