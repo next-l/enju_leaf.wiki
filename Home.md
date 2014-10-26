@@ -10,8 +10,9 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 ## デモンストレーション (demonstration)
 * [http://enju.next-l.jp/](http://enju.next-l.jp/)
     * 標準機能の全て、および、発注管理モジュールの機能が試せます。
+    * http://www.cloudcore.jp/vps/ の CV01 で動作させています。
 * [http://enju.herokuapp.com/](http://enju.herokuapp.com/)
-    * herokuapp.com のほうのデモサーバーは、非同期処理関係の機能（インポート、エクスポート機能など）は有効になっていません。
+    * 非同期処理関係の機能（インポート、エクスポート機能など）は有効になっていません。solrはEC2で動かしています。
 
 ## インストール (install)
 
