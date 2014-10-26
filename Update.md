@@ -1,6 +1,6 @@
 # アップデート (Update)
 
-## 1.1.0.rc7〜rc14から1.1.0.rc15へのアップデート
+## 1.1.0.rc7〜rc15から1.1.0.rc16へのアップデート
 
 enju_leafをインストールしてあるディレクトリに移動します。
 
@@ -25,7 +25,7 @@ $ rails g enju_message:setup fixture
 $ rake db:migrate RAILS_ENV=production
 $ rake enju_leaf:upgrade RAILS_ENV=production
 $ rake assets:precompile RAILS_ENV=production
-$ rake environment sunspot:reindex RAILS_ENV=production
+$ rake environment enju_leaf:reindex RAILS_ENV=production
 ```
 
 以上を実行したら、Webサーバ・検索サーバ・非同期処理用サーバを再起動します。
