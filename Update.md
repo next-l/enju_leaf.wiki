@@ -34,6 +34,14 @@ $ rake environment enju_leaf:reindex RAILS_ENV=production
 
 以上を実行したら、Webサーバ・検索サーバ・非同期処理用サーバを再起動します。
 
+### rails3系からrails4系へのアップデートでの注意
+
+* config/initializers/friendly_id.rb の修正（予約語 adminの削除）
+
+1.1.0.rc14以前をrails3系で新規インストールし、rails4系に変更して1.1.0.rc15以降にアップデートした場合は、config/initializers/friendly_id.rb の変更が必要となります（予約語のadminを削除する必要があります）。
+
+（詳細は工事中）
+
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
 
 ```bash
