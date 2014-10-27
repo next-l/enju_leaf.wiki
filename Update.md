@@ -30,6 +30,8 @@ $ rake assets:precompile RAILS_ENV=production
 $ rake environment enju_leaf:reindex RAILS_ENV=production
 ```
 
+注： "rails g ~ " の場合、"Overwrite /xxx/xxx/xxx.yml? (enter "h" for help) [Ynaqdh]" とでることがありますが、その場合は "a" を入力すると次に進みます。
+
 以上を実行したら、Webサーバ・検索サーバ・非同期処理用サーバを再起動します。
 
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
