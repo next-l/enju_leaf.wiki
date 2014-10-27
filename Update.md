@@ -24,6 +24,7 @@ $ rails g enju_library:setup fixture
 $ rails g enju_circulation:setup fixture
 $ rails g enju_message:setup fixture
 $ rake db:migrate RAILS_ENV=production
+$ rake enju_circulation:migrate_old_checkout RAILS_ENV=production
 $ rake enju_leaf:upgrade RAILS_ENV=production
 $ rake assets:precompile RAILS_ENV=production
 $ rake environment enju_leaf:reindex RAILS_ENV=production
