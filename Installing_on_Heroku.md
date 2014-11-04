@@ -89,11 +89,11 @@ $ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
 ```bash
 # ここからAmazon EC2のサーバでの作業
 $ sudo yum install tomcat7
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.10.1/solr-4.10.1.tgz
-$ tar zxvf solr-4.10.1.tgz
-$ sudo cp solr-4.10.1/example/webapps/solr.war /usr/share/tomcat7/webapps/
-$ sudo cp -a solr-4.10.1/example/lib/ext/*  /usr/share/tomcat7/lib/
-$ sudo cp -a solr-4.10.1/example/resources/log4j.properties /usr/share/tomcat7/lib/
+$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.10.2/solr-4.10.2.tgz
+$ tar zxvf solr-4.10.2.tgz
+$ sudo cp solr-4.10.2/example/webapps/solr.war /usr/share/tomcat7/webapps/
+$ sudo cp -a solr-4.10.2/example/lib/ext/*  /usr/share/tomcat7/lib/
+$ sudo cp -a solr-4.10.2/example/resources/log4j.properties /usr/share/tomcat7/lib/
 ```
 
 Solrの設定ファイルを作成・コピーします。
