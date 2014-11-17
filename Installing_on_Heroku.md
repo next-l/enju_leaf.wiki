@@ -17,6 +17,9 @@ $ vi Gemfile
 ```
 
 ```ruby
+# コメントを削除
+gem 'unicorn'
+
 # 以下の2行を追加
 gem "memcachier"
 gem "rails_12factor"
