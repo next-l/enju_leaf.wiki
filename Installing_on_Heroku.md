@@ -157,6 +157,8 @@ $ git push heroku master
 ```bash
 $ heroku run rake db:migrate
 $ heroku run rake enju_leaf:setup
+$ heroku run rake enju_circulation:setup
+$ heroku run rake enju_subject:setup
 $ heroku run rake db:seed
 $ heroku run rake environment enju_leaf:reindex RAILS_ENV=production
 $ heroku restart
