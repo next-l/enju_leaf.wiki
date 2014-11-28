@@ -103,7 +103,7 @@ Solrの設定ファイルを作成・コピーします。
 
 ```bash
 $ sudo cp -a solr-4.10.2/example/solr /usr/share/tomcat7/
-$ sudo cp ~/enju_heroku/conf/* /usr/share/tomcat7/solr/collection1/conf/ # enju_leafで使用するsunspotの設定ファイル
+$ sudo cp ~/enju_heroku/solr/conf/* /usr/share/tomcat7/solr/collection1/conf/ # enju_leafで使用するsunspotの設定ファイル
 $ sudo chown -R tomcat /usr/share/tomcat7/solr/
 $ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
 ```
