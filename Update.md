@@ -2,7 +2,7 @@
 
 ## 1.1.0.rc16でbundle updateを実行する場合
 
-以下の行をGemfileに追加してください。
+以下の行をGemfileに追加してください。なお、rc17以降ではこの行は削除してください。
 
 ```ruby
 gem 'statesman', '~> 0.8'
