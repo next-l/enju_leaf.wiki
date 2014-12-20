@@ -1,5 +1,13 @@
 # アップデート (Update)
 
+## 1.1.0.rc16でbundle updateを実行する場合
+
+以下の行をGemfileに追加してください。
+
+```ruby
+gem 'statesman', '~> 0.8'
+```
+
 ## 1.1.0.rc7〜rc15から1.1.0.rc16へのアップデート
 
 利用者グループの名称に "First group" が存在する場合、"first_group" に変更します。
