@@ -80,8 +80,7 @@ Overwrite /Users/kosuke/tmp/enju_leaf_11/config/boot.rb? (enter "h" for help) [Y
 以下のコマンドを実行します。
 
 ```sh
-$ rails g friendly_id
-$ rake db:migrate RAILS_ENV=production
+$ rails g friendly_id --skip-migration
 ```
 
 config/initializers/friendly_id.rb を開き、以下の行を変更します。
