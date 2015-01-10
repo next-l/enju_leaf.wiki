@@ -2,11 +2,19 @@
 
 ## 1.1.0.rc17へのアップデート
 
-Gemfileに以下の行が含まれていた場合、削除して bundle update を実行してください。
+Gemfile に以下の行が含まれていた場合、削除して bundle update を実行してください。
 
 ```ruby
 gem 'protected_attributes'
 gem 'statesman', '~> 0.8'
+```
+
+app/models/users.rb に以下のような attr_accessible を含む行が含まれていた場合、削除してください。
+
+```ruby
+attr_accessible :username
+attr_accessible :email, :password, :password_confirmation, :remember_me
+
 ```
 
 ## 1.1.0.rc16でbundle updateを実行する場合
