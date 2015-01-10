@@ -68,7 +68,7 @@ $ rake rails:update
 ```sh
 $ rake rails:update
     conflict  config/boot.rb
-Overwrite /Users/kosuke/tmp/enju_leaf_11/config/boot.rb? (enter "h" for help) [Ynaqdh]
+Overwrite /Users/kosuke/your_enju_leaf/config/boot.rb? (enter "h" for help) [Ynaqdh]
 ```
 
 以下のファイルでは "n" を、それ以外のファイルでは "y" を選択します。
