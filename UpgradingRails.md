@@ -105,7 +105,7 @@ Rails.application.configure do
 config.cache_store = :dalli_store # 変更後
 ```
 
-WebサーバにApacheやnginxを使用しない場合、以下の行も変更します。
+- WebサーバにApacheやnginxを使用しない場合、以下の行も変更します。
 
 ```ruby
 config.serve_static_assets = false # 変更前
