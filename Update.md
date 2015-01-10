@@ -17,6 +17,8 @@ attr_accessible :email, :password, :password_confirmation, :remember_me
 
 ```
 
+もしモデルを再定義している場合、 attr_accessible を含む行を削除してください。
+
 ## 1.1.0.rc16でbundle updateを実行する場合
 
 以下の行をGemfileに追加してください。なお、rc17以降ではこの行は削除してください。
