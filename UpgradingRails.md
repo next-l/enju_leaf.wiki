@@ -1,0 +1,126 @@
+# 3.2系から4.1系へのアップグレード
+
+アプリケーションのバックアップを取ります。バックアップを取らずにアップグレードを行わないでください。
+
+```sh
+$ cd
+$ cp -a your_enju_leaf your_enju_leaf_backup
+```
+
+Gemfile を編集します。
+
+```sh
+$ cd your_enju_leaf
+$ vi Gemfile
+```
+
+- railsのバージョン指定を変更します。
+
+```ruby
+#gem 'rails', '3.2.21' # 変更前
+gem 'rails', '4.1.9' # 変更後
+```
+
+- 以下の行をすべてコメントアウトします。
+
+```ruby
+group :assets do
+  gem 'sass-rails',   '~> 3.2.3'
+  gem 'coffee-rails', '~> 3.2.1'
+
+  # See https://github.com/sstephenson/execjs#readme for more supported runtimes
+  # gem 'therubyracer', :platforms => :ruby
+
+  gem 'uglifier', '>= 1.0.3'
+end
+```
+
+- 以下の行を追加します。
+
+```ruby
+gem 'sass-rails', '~> 4.0.0'
+gem 'uglifier', '>= 1.3.0'
+gem 'coffee-rails', '~> 4.0.0'
+```
+
+- 以下の行を変更します。
+
+```ruby
+# gem 'jbuilder' # 変更前
+gem 'jbuilder', '~> 1.2' # 変更後
+```
+
+bundle update を実行します。
+
+```sh
+$ bundle update
+```
+
+railsの設定ファイルの更新を行います。以下のコマンドを実行します。
+
+```sh
+$ rake rails:update
+```
+
+設定ファイルを上書きするかどうかをたずねてきます。以下のファイルでは "n" を、それ以外のファイルでは "y" を選択します。
+操作を誤った場合、バックアップからファイルを書き戻し、再度同じコマンドを実行してください。
+
+- config/routes.rb
+- config/initializers/inflections.rb
+
+以下のコマンドを実行します。
+
+```sh
+$ rails g friendly_id
+$ rake db:migrate RAILS_ENV=production
+```
+
+config/initializers/friendly_id.rb を開き、以下の行を変更します。
+
+```ruby
+# config.use :finders 変更前
+config.use :finders 変更後
+```
+
+config/application.rb を開き、以下の行をバックアップから追記します。
+
+```ruby
+# config.time_zone = 'Central Time (US & Canada)' # 変更前
+config.time_zone = 'Tokyo'
+```
+
+```ruby
+# config.i18n.default_locale = :de # 変更後
+config.i18n.default_locale = :ja
+```
+
+config/environments/production.rb を開き、以下の行をバックアップから追記します。
+
+```ruby
+Rails.application.configure do
+  config.action_mailer.default_url_options = {host: 'localhost:3000'} # この行を追加
+```
+
+```ruby
+# config.cache_store = :mem_cache_store # 変更前
+config.cache_store = :dalli_store # 変更後
+```
+
+WebサーバにApacheやnginxを使用しない場合、以下の行も変更します。
+
+```ruby
+config.serve_static_assets = false # 変更前
+config.serve_static_assets = true # 変更後
+```
+
+コンソールが開けるかどうかを確認します。
+
+```sh
+$ rails c production
+```
+
+アプリケーションが起動できるかどうかを確認します。
+
+```sh
+$ RAILS_ENV=production foreman start
+```
