@@ -77,8 +77,8 @@ $ rake db:migrate RAILS_ENV=production
 config/initializers/friendly_id.rb を開き、以下の行を変更します。
 
 ```ruby
-# config.use :finders 変更前
-config.use :finders 変更後
+# config.use :finders # 変更前
+config.use :finders # 変更後
 ```
 
 config/application.rb を開き、以下の行をバックアップから追記します。
