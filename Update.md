@@ -1,5 +1,7 @@
 # アップデート (Update)
 
+Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
+
 ## 1.1.0.rc17へのアップデート
 
 Gemfile に以下の行が含まれていた場合、削除して bundle update を実行してください。
