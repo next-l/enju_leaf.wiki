@@ -1,5 +1,14 @@
 # アップデート (Update)
 
+## 1.1.0.rc17へのアップデート
+
+Gemfileに以下の行が含まれていた場合、削除して bundle update を実行してください。
+
+```ruby
+gem 'protected_attributes'
+gem 'statesman', '~> 0.8'
+```
+
 ## 1.1.0.rc16でbundle updateを実行する場合
 
 以下の行をGemfileに追加してください。なお、rc17以降ではこの行は削除してください。
