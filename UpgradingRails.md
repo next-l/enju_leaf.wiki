@@ -3,7 +3,6 @@
 アプリケーションのバックアップを取ります。バックアップを取らずにアップグレードを行わないでください。
 
 ```sh
-$ cd
 $ cp -a your_enju_leaf your_enju_leaf_backup
 ```
 
