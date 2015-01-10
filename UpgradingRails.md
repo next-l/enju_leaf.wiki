@@ -63,7 +63,15 @@ railsの設定ファイルの更新を行います。以下のコマンドを実
 $ rake rails:update
 ```
 
-設定ファイルを上書きするかどうかをたずねてきます。以下のファイルでは "n" を、それ以外のファイルでは "y" を選択します。
+設定ファイルを上書きするかどうかを以下のようにたずねてきます。
+
+```sh
+$ rake rails:update
+    conflict  config/boot.rb
+Overwrite /Users/kosuke/tmp/enju_leaf_11/config/boot.rb? (enter "h" for help) [Ynaqdh]
+```
+
+以下のファイルでは "n" を、それ以外のファイルでは "y" を選択します。
 操作を誤った場合、バックアップからファイルを書き戻し、再度同じコマンドを実行してください。
 
 - config/routes.rb
