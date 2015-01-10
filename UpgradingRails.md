@@ -86,12 +86,12 @@ config/application.rb を開き、以下の行をバックアップから追記�
 
 ```ruby
 # config.time_zone = 'Central Time (US & Canada)' # 変更前
-config.time_zone = 'Tokyo'
+config.time_zone = 'Tokyo' # 変更後
 ```
 
 ```ruby
-# config.i18n.default_locale = :de # 変更後
-config.i18n.default_locale = :ja
+# config.i18n.default_locale = :de # 変更前
+config.i18n.default_locale = :ja # 変更後
 ```
 
 config/environments/production.rb を開き、以下の行をバックアップから追記します。
