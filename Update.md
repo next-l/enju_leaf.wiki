@@ -1,5 +1,7 @@
 # アップデート (Update)
 
+## ファイルの修正
+
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
 ## 1.1.0.rc17へのアップデート
@@ -20,6 +22,15 @@ attr_accessible :email, :password, :password_confirmation, :remember_me
 ```
 
 もしモデルを再定義している場合、 attr_accessible を含む行を削除してください。
+
+## 再インデックス
+
+ReserveモデルのSolrのインデックスを再作成してください。
+
+```sh
+$ rails c production
+>> Reserve.reindex
+```
 
 ## 1.1.0.rc16でbundle updateを実行する場合
 
