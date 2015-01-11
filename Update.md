@@ -1,10 +1,10 @@
 # アップデート (Update)
 
-## ファイルの修正
-
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
 ## 1.1.0.rc17へのアップデート
+
+### ファイルの修正
 
 Gemfile に以下の行が含まれていた場合、削除して bundle update を実行してください。
 
@@ -23,13 +23,13 @@ attr_accessible :email, :password, :password_confirmation, :remember_me
 
 もしモデルを再定義している場合、 attr_accessible を含む行を削除してください。
 
-## 再インデックス
+### 再インデックス
 
 ReserveモデルのSolrのインデックスを再作成してください。
 
 ```sh
 $ rails c production
->> Reserve.reindex
+> Reserve.reindex
 ```
 
 ## 1.1.0.rc16でbundle updateを実行する場合
