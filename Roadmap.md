@@ -11,9 +11,10 @@
 | Rails | 3.2/4.1/4.2 | 4.2/5.0? |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) -> pundit に移行予定 | [pundit](https://github.com/elabs/pundit) |
+| 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ |
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) |
 | パラメータ受け取り | protected_attributes -> strong_parameters に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) |
-| 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) | Rails本体で対応 (Rails::Application.config_for) |
+| 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) | [dotenv-rails](https://github.com/bkeepers/dotenv), もしくはRails本体で対応 (Rails::Application.config_for) |
 
 * 一部のモジュールを別アプリケーションとして切り出し
  * enju_bookmark
