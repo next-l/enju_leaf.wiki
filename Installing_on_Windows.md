@@ -23,7 +23,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 3. Webブラウザで http://gist.github.com/5357321.txt にアクセスし、ファイルを C:\Sites に保存します。
 4. アプリケーションを作成し、インストールスクリプトを実行します。
 ```sh
-> gem install rails -v=3.2.19
+> gem install rails
 > rails new your_enju -m 5357321.txt -d sqlite3
 > cd your_enju
 > rails g enju_leaf:setup
