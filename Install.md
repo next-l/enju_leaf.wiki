@@ -282,7 +282,7 @@ your_enjuディレクトリにあるProcfileを編集します。
 ```text
 memcached: memcached # すでにmemcachedが自動起動している場合はコメントアウト
 redis: redis-server # すでにredis-serverが自動起動している場合はコメントアウト
-solr: bundle exec rake sunspot:solr:run
+solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト
 resque: bundle exec rake environment resque:work QUEUE=* TERM_CHILD=1
 web: bundle exec rails s
 ```
