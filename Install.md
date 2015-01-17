@@ -21,8 +21,7 @@
 
 ### クライアント側
 
-* Internet Explorer 9 以上
-* 2011年以降にリリースされた Mozilla Firefox / Safari / Opera / Google Chrome
+* Internet Explorer 9 以上、または2014年以降にリリースされた Mozilla Firefox / Safari / Opera / Google Chrome
 
 ## セットアップ / Setup
 
