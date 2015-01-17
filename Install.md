@@ -307,6 +307,7 @@ $ foreman start
 ```
 
 以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
+初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
 
 ```
 06:30:17 web.1       | [2015-01-18 06:30:17] INFO  WEBrick 1.3.1
