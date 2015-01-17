@@ -54,6 +54,12 @@ gem 'non-stupid-digest-assets'
 gem 'jbuilder', '~> 1.2' # 変更後
 ```
 
+enju_leaf-1.1.0.rc17以前を使用する場合、以下の行を追加します。この行は、enju_leaf-1.1.0.rc18以降にアップデートする場合は削除してください。
+
+```ruby
+gem 'statesman', '~> 0.8'
+```
+
 bundle update を実行し、依存するライブラリを更新します。
 
 ```sh
