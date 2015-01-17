@@ -130,6 +130,12 @@ config.serve_static_assets = true # 変更後
 $ rails c production
 ```
 
+コンソールを開いたら、以下のコマンドでフラグメントキャッシュを削除します。
+
+```ruby
+> Rails.cache.clear
+```
+
 アプリケーションが起動できるかどうかを確認します。
 
 ```sh
