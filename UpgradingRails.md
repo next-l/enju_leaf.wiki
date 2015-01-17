@@ -69,7 +69,7 @@ $ bundle exec rake rails:update
 設定ファイルを上書きするかどうかを以下のようにたずねてきます。以下の例では、 config/boot.rb を上書きするかどうかをたずねてきています。
 
 ```sh
-$ rake rails:update
+$ bundle exec rake rails:update
     conflict  config/boot.rb
 Overwrite /Users/yourname/your_enju_leaf/config/boot.rb? (enter "h" for help) [Ynaqdh]
 ```
@@ -134,6 +134,13 @@ $ rails c production
 
 ```ruby
 > Rails.cache.clear
+> exit
+```
+
+JavaScriptとCSSのキャッシュを再作成します。
+
+```sh
+$ bundle exec rake assets:precompile
 ```
 
 アプリケーションが起動できるかどうかを確認します。
