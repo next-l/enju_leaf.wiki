@@ -72,7 +72,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 > cd your_enju
 > rails s -e production
 ```
-5. Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "admin", パスワードは "adminpassword" です。
+5. Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
 6. 検索サーバ・非同期処理用サーバ・Webサーバは、それぞれのコマンドプロンプトの画面からCtrl + Cで停止します。
 
 ### もっと簡単な起動方法 ###
