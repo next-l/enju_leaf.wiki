@@ -278,10 +278,10 @@ Successfully stopped Solr ...
 $ whenever --update-crontab
 ```
 
-rails4.1系をお使いの方は、
+rails4.1系以降をお使いの方は、
 
 ```bash
-$ rake secret
+$ bundle exec rake secret
 ```
 
 と入力し、その出力結果を config/secrets.yml に記入してください。
@@ -300,58 +300,30 @@ production:
   secret_key_base: 9dc795829a18d8e18a72d64ca7e2a6107d557a0e55cbfcd103fa4a835745f9b920d7e39e7035549d937265d13e5688909c8c11074e4d9811d97f24380a5f9696
 ```
 
-インストール作業はこれで完了です。
-
-## アプリケーションの起動
-
-非同期処理用サーバを起動します。
-
-```bash
-$ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production TERM_CHILD=1
-```
-
-検索サーバとWebサーバを起動します。
-
-```bash
-$ rake sunspot:solr:start RAILS_ENV=production
-$ rails s -p 3000 -e production
-```
-
-Webブラウザで [http://localhost:3000](http://localhost:3000) を開きます。初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
-- 【注意】なお、Rails3.2系で新規インストールした場合の初期アカウント名は "admin" です（パスワードは"adminpassword"）。
-
-Go to [http://localhost:3000](http://localhost:3000) with your web browser. The default account is "enjuadmin" with the password "adminpassword".
-- Note that the default account name is "admin" if you are installing enju_leaf with Rails 3.2.x (Password is "adminpassword").
-
-WebサーバはCtrl + Cで停止します。検索サーバは以下のようにして停止します。
-
-```bash
-$ rake sunspot:solr:stop RAILS_ENV=production
-```
-
-再度起動する場合は、検索サーバ→Webサーバの順に起動します。
-
-```bash
-$ rake sunspot:solr:start RAILS_ENV=production
-$ rails s -p 3000 -e production
-```
-
-### 便利な起動手順
-
-サーバの起動には、foremanを使用すると便利です。
-
-以下のような内容のファイルを"Procfile"という名前で作成し、your_enjuディレクトリに保存します。
+your_enjuディレクトリにあるProcfileを編集します。
 
 ```text
-memcached: memcached # すでにmemcachedが自動起動している場合は不要
-redis: redis-server # すでにredis-serverが自動起動している場合は不要
+memcached: memcached # すでにmemcachedが自動起動している場合はコメントアウト
+redis: redis-server # すでにredis-serverが自動起動している場合はコメントアウト
 solr: bundle exec rake sunspot:solr:run
 resque: bundle exec rake environment resque:work QUEUE=* TERM_CHILD=1
 web: bundle exec rails s
 ```
 
-以後は以下の手順で、Webサーバや検索サーバが一度に起動できるようになります。停止はCtrl+Cキーで行います。
+環境変数を保存するファイルを作成します。
+
+```sh
+$ echo RAILS_ENV=production >> .env
+$ echo SECRET_KEY_BASE=`bundle exec rake secret` >> .env
+$ echo RAILS_SERVE_STATIC_FILES=true >> .env
+```
+
+インストール作業はこれで完了です。
+
+## アプリケーションの起動
+
+以下のコマンドでアプリケーションを起動します。停止はCtrl+Cキーで行います。
 
 ```bash
-$ RAILS_ENV=production foreman start
+$ foreman start
 ```
