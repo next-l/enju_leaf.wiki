@@ -69,7 +69,7 @@ $ bundle update
 railsの設定ファイルの更新を行います。以下のコマンドを実行します。
 
 ```sh
-$ rake rails:update
+$ bundle exec rake rails:update
 ```
 
 設定ファイルを上書きするかどうかを以下のようにたずねてきます。以下の例では、 config/boot.rb を上書きするかどうかをたずねてきています。
