@@ -300,8 +300,18 @@ $ echo RAILS_SERVE_STATIC_FILES=true >> .env
 
 ## アプリケーションの起動
 
-以下のコマンドでアプリケーションを起動します。停止はCtrl+Cキーで行います。
+以下のコマンドでアプリケーションを起動します。
 
 ```bash
 $ foreman start
 ```
+
+以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
+
+```
+06:30:17 web.1       | [2015-01-18 06:30:17] INFO  WEBrick 1.3.1
+06:30:17 web.1       | [2015-01-18 06:30:17] INFO  ruby 2.2.0 (2014-12-25) [x86_64-darwin14]
+06:30:17 web.1       | [2015-01-18 06:30:17] INFO  WEBrick::HTTPServer#start: pid=88173 port=3000
+```
+
+停止はCtrl+Cキーで行います。
