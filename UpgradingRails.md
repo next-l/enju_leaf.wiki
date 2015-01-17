@@ -54,7 +54,7 @@ gem 'non-stupid-digest-assets'
 gem 'jbuilder', '~> 1.2' # 変更後
 ```
 
-bundle update を実行します。
+bundle update を実行し、依存するライブラリを更新します。
 
 ```sh
 $ bundle update
