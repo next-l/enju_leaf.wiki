@@ -34,6 +34,12 @@ group :assets do
 end
 ```
 
+- 以下の行があれば削除します。
+
+```ruby
+gem 'statesman', '~> 0.8'
+```
+
 - 以下の行を追加します。
 
 ```ruby
