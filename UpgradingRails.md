@@ -42,6 +42,9 @@ gem 'uglifier', '>= 1.3.0'
 gem 'coffee-rails', '~> 4.0.0'
 gem 'sdoc',          group: :doc, require: false
 gem 'spring',        group: :development
+
+gem 'protected_attributes'
+gem 'non-stupid-digest-assets'
 ```
 
 - 以下の行を変更します。
