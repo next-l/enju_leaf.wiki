@@ -9,7 +9,7 @@
 | 用途 | 1.1 （1.1ブランチ） | 1.2 （masterブランチ） | 作業状況 |
 |-----------|------------|------------|------------|
 | Rails | 3.2/4.1/4.2 | 4.2/5.0? | 4.2対応は完了 |
-| ユーザ向けUI | [enju_flower](https://github.com/next-l/enju_flower) | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? |
+| ユーザ向けUI | [enju_flower](https://github.com/next-l/enju_flower) | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? | 未着手 |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 作業中 |
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | [omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast) | 未着手 |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) -> pundit に移行予定 | [pundit](https://github.com/elabs/pundit) | 完了 |
