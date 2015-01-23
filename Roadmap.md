@@ -10,10 +10,10 @@
 |-----------|------------|------------|------------|
 | Rails | 3.2/4.1/4.2 | 4.2/5.0? | 4.2対応は完了 |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 作業中 |
-| 認証管理 | [devise](https://github.com/plataformatec/devise) | [omniauth-identity](https://github.com/intridea/omniauth-identity)? | 未着手 |
+| 認証管理 | [devise](https://github.com/plataformatec/devise) | [omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast) | 未着手 |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) -> pundit に移行予定 | [pundit](https://github.com/elabs/pundit) | 完了 |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | 完了 |
-| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | [refile](https://github.com/elabs/refile)? | 未着手 |
+| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | [refile](https://github.com/elabs/refile)? [参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads) | 未着手 |
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | 作業中 |
 | パラメータ受け取り | [protected_attributes](https://github.com/rails/protected_attributes) -> [strong_parameters](https://github.com/rails/strong_parameters) に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | 完了 |
 | 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) | [dotenv-rails](https://github.com/bkeepers/dotenv), もしくはRails本体で対応 (Rails::Application.config_for) | 作業中 |
