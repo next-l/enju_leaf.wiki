@@ -21,6 +21,7 @@
 * 一部のモジュールを別アプリケーションとして切り出し
  * enju_bookmark
  * enju_question
+* [Heroku Button](https://blog.heroku.com/archives/2014/8/7/heroku-button)による一発起動
 
 <!--
 その他は[IssuesのMilestone](https://github.com/nabeta/enju_leaf/issues?sort=created&direction=desc&state=open&page=1&milestone=2)を参照のこと。
