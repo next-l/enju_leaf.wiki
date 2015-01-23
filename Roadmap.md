@@ -17,6 +17,7 @@
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | 作業中 |
 | パラメータ受け取り | protected_attributes -> strong_parameters に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | 完了 |
 | 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) | [dotenv-rails](https://github.com/bkeepers/dotenv), もしくはRails本体で対応 (Rails::Application.config_for) | 作業中 |
+| ダミーパッケージ | enju_seed | 使用せず | 完了 |
 
 * 一部のモジュールを別アプリケーションとして切り出し
  * enju_bookmark
