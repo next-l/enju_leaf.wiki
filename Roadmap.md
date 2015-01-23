@@ -9,7 +9,7 @@
 | 用途 | 1.1 （1.1ブランチ） | 1.2 （masterブランチ） | 作業状況 |
 |-----------|------------|------------|------------|
 | Rails | 3.2/4.1/4.2 | 4.2/5.0? | 4.2対応は完了 |
-| 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 未着手 |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 作業中 |
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | [omniauth-identity](https://github.com/intridea/omniauth-identity) | 未着手 |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) -> pundit に移行予定 | [pundit](https://github.com/elabs/pundit) | 完了 |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | 完了 |
