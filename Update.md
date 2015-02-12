@@ -11,6 +11,7 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 Gemfile に以下の行が含まれていた場合、削除して bundle update を実行してください。
 
 ```ruby
+# 以下の2行を削除
 gem 'protected_attributes'
 gem 'statesman', '~> 0.8'
 ```
