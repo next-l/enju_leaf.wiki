@@ -25,6 +25,14 @@ attr_accessible :email, :password, :password_confirmation, :remember_me
 
 もしモデルを再定義している場合、 attr_accessible を含む行を削除してください。
 
+### データベースのアップデート
+
+以下のコマンドを実行してください。
+
+```sh
+$ rake railties:install:migrations
+```
+
 ### 再インデックス
 
 ReserveモデルのSolrのインデックスを再作成してください。
