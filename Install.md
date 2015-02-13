@@ -153,7 +153,7 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 2.1.3p242 (2014-09-19 revision 47630) [x86_64-darwin14.0]
+ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-darwin14]
 ```
 
 Ruby 1.9.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
