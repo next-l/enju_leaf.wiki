@@ -163,7 +163,7 @@ Ruby 1.9.3以上がインストールされておらず、またお使いのOS�
 railsをインストールします。
 
 ```bash
-$ gem install rails -v 4.1.9
+$ gem install rails
 ```
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
