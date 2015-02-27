@@ -14,7 +14,8 @@ gem 'protected_attributes'
 gem 'statesman', '~> 0.8'
 ```
 
-Ruby on Rails 3.2/4.1をお使いの方は、Gemfileに以下の行を追加して bundle update を実行してください。
+Ruby on Rails 3.2系/4.1系をお使いの方は、Gemfileに以下の行を追加して bundle update を実行してください。
+4.2系では必要ありません。
 
 ```ruby
 # 以下の行を追加
