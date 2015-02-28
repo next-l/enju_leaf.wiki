@@ -128,6 +128,7 @@ $ brew install rbenv ruby-build memcached imagemagick node redis
 $ brew install openssl readline icu4c
 $ rbenv install 2.2.0
 $ rbenv global 2.2.0
+$ source ~/.profile
 ```
 
 PostgreSQLを使用する場合:
@@ -143,12 +144,6 @@ MySQLを使用する場合:
 $ brew install mysql
 $ unset TMPDIR
 $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
-```
-
-パスの設定の変更を反映させます。
-
-```bash
-$ source ~/.profile
 ```
 
 memcached, redis-server, PosergreSQL（もしくはMySQL）を起動します。
