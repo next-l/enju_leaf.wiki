@@ -272,7 +272,7 @@ $ rake db:create:all
 
 ***
 
-### Enju Leafの初期設定と起動
+### Enju Leafの初期設定
 
 enju_leafのインストールスクリプトを実行します。
 
