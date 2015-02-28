@@ -13,6 +13,8 @@
 ## 目次
 * [必要なもの / Requirement](#%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%82%E3%81%AE--requirement)
 * [セットアップ](#%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97--setup)
+* [セットアップの確認]
+* [Railsのインストール]()
 * [Enju Leaf本体のインストール](#enju-leaf%E6%9C%AC%E4%BD%93%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 * [アプリケーションの起動](#%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%B5%B7%E5%8B%95)
 
@@ -160,6 +162,8 @@ $ mysql.server start # MySQLの場合
 
 ***
 
+## セットアップの確認
+
 Rubyがインストールされているかどうかを確認します。以下のように「ruby」という文字が含まれている実行結果が返ってくれば、正しくインストールされています。
 
 ```bash
@@ -169,13 +173,15 @@ ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-darwin14]
 
 Ruby 1.9.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
 
-## Enju Leaf本体のインストール
+## Railsのインストール
 
 railsをインストールします。
 
 ```bash
 $ gem install rails
 ```
+
+## Enju Leaf本体のインストール
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
 以下の例ではSQLiteを使用しています。
