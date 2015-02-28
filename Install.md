@@ -1,5 +1,10 @@
 # インストール / How to install Next-L Enju Leaf
 
+このドキュメントでは、 Debian、Ubuntu、CentOS、Fedora、MacOSX でのインストールについて説明しています。
+その他の環境でのインストールについては、以下のリンク先のドキュメントを参照ください。
+
+ちなみに、もっとも簡単にインストールすることができるのは、[[VirtualMachine]] です。
+
 * お急ぎの方は、[[VirtualMachine]]をお試しください。
 * Windowsでのインストールは、[[Installing_on_Windows]]を参照してください。
 * Amazon EC2でのインストールは、[[Installing_on_Amazon_EC2]]を参照してください。
