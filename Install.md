@@ -211,6 +211,8 @@ $ bundle install
 
 ***
 
+## データベースの設定
+
 データベースの設定を行います。
 
 ### PostgreSQL
@@ -273,6 +275,8 @@ $ rake db:create:all
 特に設定することはありません。
 
 ***
+
+### Enju Leafの初期設定と起動
 
 enju_leafのインストールスクリプトを実行します。
 
