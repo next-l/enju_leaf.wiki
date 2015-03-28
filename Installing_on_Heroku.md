@@ -63,8 +63,26 @@ $ heroku addons:add heroku-postgresql:hobby-dev
 Herokuでcharlock_holmesを使用するための設定を行います。
 
 ```bash
-$ heroku plugins:install https://github.com/heroku/heroku-buildpacks
-$ heroku buildpack:set frederick/heroku-buildpack-ruby -a enju-sample
+$ heroku config:set BUILDPACK_URL=https://github.com/heroku/heroku-buildpack-multi.git
+```
+
+.buildpack というファイルを作成します。
+
+```bash
+$ vi .buildpack
+```
+
+以下の内容を .buildpack に追記します。
+
+```
+https://github.com/rcaught/heroku-buildpack-cmake
+https://codon-buildpacks.s3.amazonaws.com/buildpacks/frederick/heroku-buildpack-ruby.tgz
+```
+
+gitリポジトリに追加します。
+
+```bash
+$ git add .buildpack
 ```
 
 次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
