@@ -64,7 +64,7 @@ Herokuでcharlock_holmesを使用するための設定を行います。
 
 ```bash
 $ heroku plugins:install https://github.com/heroku/heroku-buildpacks
-$ heroku buildpacks:set frederick/heroku-buildpack-ruby -a enju-sample
+$ heroku buildpack:set frederick/heroku-buildpack-ruby -a enju-sample
 ```
 
 次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
