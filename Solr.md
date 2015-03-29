@@ -21,10 +21,10 @@ $ cp contrib/extraction/lib/* ~/enju/solr/lib/
 
 enju_leafとSolrを再起動します。
 
-動作確認を行います。ここではテキストを抽出するファイルをexample.pdfとします。
+動作確認を行います。ここではproduction環境を例とし、テキストを抽出するファイルをexample.pdfとします。
 
 ```
-$ curl "http://localhost:8982/solr/development/update/extract?extractOnly=true&wt=ruby" -F "myfile=@example.pdf"
+$ curl "http://localhost:8983/solr/default/update/extract?extractOnly=true&wt=ruby" -F "myfile=@example.pdf"
 ```
 
 正常にテキストが抽出できていれば、以下のメソッドで、Manifestationに添付したファイルから抽出したテキストが、manifestationsテーブルのfulltextカラムに保存されるようになります。
