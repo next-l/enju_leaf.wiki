@@ -4,6 +4,16 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 ## updating to 1.1.0.rc17
 
+1.1.0.rc18へのアップデート手順は以下のとおりです。
+
+```sh
+$ bundle update
+$ rake railties:install:migrations
+$ rake enju_leaf:upgrade RAILS_ENV=production
+```
+
+## updating to 1.1.0.rc17
+
 1.1.0.rc17へのアップデート手順は以下のとおりです。
 
 Gemfile に以下の行が含まれていた場合、削除して bundle update を実行してください。
