@@ -2,7 +2,7 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
-## updating to 1.1.0.rc17
+## updating to 1.1.0.rc18
 
 1.1.0.rc18へのアップデート手順は以下のとおりです。
 
