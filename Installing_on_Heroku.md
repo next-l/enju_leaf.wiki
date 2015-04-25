@@ -222,3 +222,7 @@ $ heroku restart
 ```
 
 http://enju-sample.herokuapp.com をWebブラウザで開きます。
+
+
+なお、ファイルの添付やエクスポート、インポートなど、ファイル操作が必要な機能についてはAmazon S3との連携設定が必要になります。
+設定方法については [[Configuring_S3]]をご覧ください。
