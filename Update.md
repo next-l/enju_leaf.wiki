@@ -11,11 +11,6 @@ $ bundle update
 $ rake railties:install:migrations
 $ rake db:migrate RAILS_ENV=production
 $ rake enju_leaf:upgrade RAILS_ENV=production
-$ rails c production
-> library = LibraryGroup.first
-> library.max_number_of_results = 200
-> library.family_name_first = true
-> library.save
 ```
 
 ## updating to 1.1.0.rc17
