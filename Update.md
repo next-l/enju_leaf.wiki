@@ -9,6 +9,7 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 ```sh
 $ bundle update
 $ rake railties:install:migrations
+$ rake db:migrate RAILS_ENV=production
 $ rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
