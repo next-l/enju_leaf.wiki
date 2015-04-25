@@ -193,7 +193,7 @@ $ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bun
 
 # 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
 # "sqlite3"の部分を使用するDBに応じて変更してください。
-$ rails new your_enju -m https://gist.github.com/6319160.txt -d sqlite3 --skip-bundle
+$ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d sqlite3 --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
