@@ -49,7 +49,7 @@ deb http://ftp.jp.debian.org/debian wheezy-backports main
 必要なソフトウェアをインストールします。
 
 ```bash
-$ sudo apt-get install ruby1.9.1-dev # Ubuntu 13.10以降は"ruby2.0-dev"
+$ sudo apt-get install ruby-dev
 $ sudo apt-get install memcached imagemagick libicu-dev \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install libsqlite3-dev #SQLite3を使用する場合
