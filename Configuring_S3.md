@@ -7,6 +7,14 @@ Enju Leaf 1.1.0 rc18 から、このS3環境でのファイル操作に対応す
 
 なお、以下ではAWSへのアカウント作成や課金、認証設定等は完了していることを前提とします。
 
+## AWS接続用のライブラリを追加する
+
+Gemfileに以下の行を追加して、 bundle update を実行します。
+
+```ruby
+gem 'aws-sdk', '~> 1.64'
+```
+
 ## AWS S3のバケットを作成する
 
 [AWSのコンソール](https://console.aws.amazon.com/console/home?region=us-east-1)にアクセスし、S3サービスのページを開きます。
@@ -46,4 +54,3 @@ heroku config:set ENJU_STORAGE=s3 \
 ```
 heroku restart
 ```
-
