@@ -9,7 +9,7 @@ $ cd ~/enju
 $ mkdir solr/lib
 ```
 
-sunspot_solr-2.1.1では、Solr-4.2.0を使用しているため、solr-4.2.0.tgz をダウンロードして展開し、必要なjarをコピーします。
+sunspot_solr-2.2.0では、Solr-4.2.0を使用しているため、solr-4.2.0.tgz をダウンロードして展開し、必要なjarをコピーします。
 
 ```sh
 $ wget https://archive.apache.org/dist/lucene/solr/4.2.0/solr-4.2.0.tgz
