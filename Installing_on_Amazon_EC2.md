@@ -72,7 +72,7 @@ $ bundle update
 ```bash
 $ rake db:create:all
 $ rails g enju_leaf:setup
-$ ENJU_ENV=production rails g enju_leaf:quick_install
+$ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
 
 非同期処理用サーバ、検索サーバ、Webサーバを起動します。
