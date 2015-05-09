@@ -13,6 +13,17 @@ $ rake db:migrate RAILS_ENV=production
 $ rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
+app/controllers/application_controller.rb を以下のように変更します。
+
+変更前:
+```ruby
+config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
+```
+変更後:
+```ruby
+config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split.map{|s| s.to_sym}
+```
+
 ## updating to 1.1.0.rc17
 
 1.1.0.rc17へのアップデート手順は以下のとおりです。
