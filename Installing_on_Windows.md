@@ -29,7 +29,7 @@ Unix系OSでの一般的なインストールの手順は、 [[Install]] をご�
 > rails g enju_leaf:setup
 
 # development環境の場合は、次の行は入力しないこと
-> set ENJU_ENV=production
+> set RAILS_ENV=production
 
 # 以下の行はdevelopment/productionとも共通
 > rails g enju_leaf:quick_install
