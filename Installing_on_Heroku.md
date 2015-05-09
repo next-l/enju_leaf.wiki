@@ -37,7 +37,7 @@ $ bundle update
 $ vi config/database.yml # PostgreSQLの接続情報を修正
 $ rake db:create:all
 $ rails g enju_leaf:setup
-$ ENJU_ENV=production rails g enju_leaf:quick_install
+$ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
 
 Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
