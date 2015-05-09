@@ -278,7 +278,7 @@ enju_leafのインストールスクリプトを実行します。
 
 ```bash
 $ rails g enju_leaf:setup
-$ ENJU_ENV=production rails g enju_leaf:quick_install
+$ RAILS_ENV=production rails g enju_leaf:quick_install
 ```
 
 以下のような出力があれば、インストールスクリプトの実行は成功しています。
