@@ -300,7 +300,7 @@ memcached: memcached # すでにmemcachedが自動起動している場合はコ
 redis: redis-server # すでにredis-serverが自動起動している場合はコメントアウト
 solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト
 resque: bundle exec rake environment resque:work QUEUE=enju_leaf TERM_CHILD=1
-web: bundle exec rails s
+web: bundle exec rails s -b 0.0.0.0
 ```
 
 環境変数を保存するファイルを作成します。
