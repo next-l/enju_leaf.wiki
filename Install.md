@@ -31,6 +31,7 @@
 * [memcached](http://memcached.org/)
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
+* Apache Solr 4.x (5.x系は未検証）
 
 ### クライアント側
 
