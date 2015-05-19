@@ -11,7 +11,7 @@
 | Rails | 3.2/4.1/4.2 | 4.2/5.0? | 4.2対応は完了 |
 | ユーザ向けUI | [enju_flower](https://github.com/next-l/enju_flower) | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? [参考1](http://www.kunimiya.info/blog/2014/05/17/ndl-labsearch-client/) | 未着手 |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 作業中 |
-| 認証管理 | [devise](https://github.com/plataformatec/devise) | [omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast) | 見送り |
+| 認証管理 | [devise](https://github.com/plataformatec/devise) | ~~[omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast)~~ | 見送り |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) -> pundit に移行予定 | [pundit](https://github.com/elabs/pundit) | 完了 |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | 完了 |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | [refile](https://github.com/elabs/refile) [参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads) | 完了 |
