@@ -1,3 +1,5 @@
+Solr 5.x系での動作は未検証です。
+
 ## SunspotでSolr Cellを使用してテキストを抽出する
 
 ### sunspot_solr
