@@ -21,7 +21,7 @@ config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
 ```
 変更後:
 ```ruby
-config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split.map{|a|
+config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
   a.to_sym
 }
 ```
