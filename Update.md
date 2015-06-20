@@ -2,6 +2,14 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
+## updating to 1.1.0.rc19
+
+Rails 4.1をお使いの場合、Gemfileに以下の行を追加してください。
+
+```ruby
+gem "foreigner"
+```
+
 ## updating to 1.1.0.rc18
 
 1.1.0.rc18へのアップデート手順は以下のとおりです。
