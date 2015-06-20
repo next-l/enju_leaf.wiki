@@ -4,10 +4,20 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 ## updating to 1.1.0.rc19
 
-Rails 4.1をお使いの場合、Gemfileに以下の行を追加してください。
+Rails 3.2/4.1をお使いの場合のみ、Gemfileに以下の行を追加してください。
 
 ```ruby
 gem "foreigner"
+```
+
+これは、itemsテーブルのmanifestation_idカラムに外部キー制約を追加するためのものです。manifestationsテーブルのidカラムに存在しない値を、itemsテーブルのmanifestation_idカラムに設定できなくなります。ただし、この機能が有効になるのは、PostgreSQLとMySQLをお使いの場合のみです。
+
+その後、（Rails 4.2をお使いの場合も）以下のコマンドを実行してください。
+
+```sh
+$ bundle update
+$ rake railties:install:migrations
+$ rake db:migrate RAILS_ENV=production
 ```
 
 ## updating to 1.1.0.rc18
