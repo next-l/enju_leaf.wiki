@@ -16,8 +16,8 @@ $ vi Gemfile
 - railsのバージョン指定を変更します。
 
 ```ruby
-#gem 'rails', '3.2.21' # 変更前
-gem 'rails', '4.1.9' # 変更後
+#gem 'rails', '3.2.22' # 変更前
+gem 'rails', '4.1.11' # 変更後
 ```
 
 - 以下の行を削除します。
