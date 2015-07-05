@@ -291,7 +291,7 @@ Successfully stopped Solr ...
 定時に実行される処理(cronタスク)を登録します。この作業は、ローカル環境でテストする場合は必要ありません。
 
 ```bash
-$ whenever --update-crontab
+$ bundle exec whenever --update-crontab
 ```
 
 your_enjuディレクトリにあるProcfileを編集します。
