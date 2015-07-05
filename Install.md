@@ -319,7 +319,7 @@ $ echo RAILS_SERVE_STATIC_FILES=true >> .env
 以下のコマンドでアプリケーションを起動します。
 
 ```bash
-$ foreman start
+$ bundle exec foreman start
 ```
 
 以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
