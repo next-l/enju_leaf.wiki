@@ -36,7 +36,7 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <tr>
 <th>一般利用者 (User)</th>
 <td>○</td>
-<td>× <sup>注1</sup></td>
+<td>○</td>
 <td>×</td>
 <td>×</td>
 </tr>
@@ -44,7 +44,7 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <th>図書館員 (Librarian)</th>
 <td>○</td>
 <td>○</td>
-<td>× <sup>注1</sup></td>
+<td>○</td>
 <td>×</td>
 </tr>
 <tr>
@@ -71,14 +71,14 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <tr>
 <th rowspan="4">編集者<br/>の権限</th>
 <th>一般利用者 (User)</th>
-<td>× <sup>注2</sup></td>
+<td>× <sup>注1</sup></td>
 <td>×</td>
 <td>×</td>
 </tr>
 <tr>
 <th>図書館員 (Librarian)</th>
 <td>○</td>
-<td>× <sup>注2</sup></td>
+<td>× <sup>注1</sup></td>
 <td>×</td>
 </tr>
 <tr>
@@ -89,5 +89,4 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 </tr>
 </table>
 
-* ※注1: ただし、自分自身のアカウントのユーザ情報は閲覧できる。
-* ※注2: ただし、自分自身のアカウントのユーザ情報は編集できる。
+* ※注1: ただし、自分自身のアカウントのユーザ情報は編集できる。
