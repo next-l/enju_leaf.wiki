@@ -8,4 +8,81 @@ Enju Leaf 1.1.0.rc13からはこの現象はおきません。
 
 参考： https://github.com/next-l/enju_leaf/issues/230
 
- 
+### ユーザの権限、参照権限と実際にできることの関係がわかりません
+
+http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが、閲覧ができる対象者、編集できる対象者は、それぞれの利用者の権限と参照権限との関係で決まるため、ここで整理します。
+
+【ユーザ情報の閲覧（参照権限）】
+
+<table>
+<tr>
+<th rowspan="2" colspan="2"></th>
+<th colspan="4">閲覧対象者の参照権限 (required_role)</th>
+</tr>
+<tr>
+<th>一般利用者 (User)</th>
+<th>図書館員 (Librarian)</th>
+<th>管理者 (Administrator)</th>
+</tr>
+<tr>
+<th rowspan="5">編集者の権限</th>
+<th>非ログイン利用者 (Guest)</th>
+<td>×</td>
+<td>×</td>
+<td>×</td>
+</tr>
+<tr>
+<th>一般利用者 (User)</th>
+<td>× <sup>注1</sup></td>
+<td>×</td>
+<td>×</td>
+</tr>
+<tr>
+<th>図書館員 (Librarian)</th>
+<td>○</td>
+<td>× <sup>注1</sup></td>
+<td>×</td>
+</tr>
+<tr>
+<th>管理者 (Administrator)</th>
+<td>○</td>
+<td>○</td>
+<td>○</td>
+</tr>
+</table>
+
+【ユーザ情報の編集】
+
+<table>
+<tr>
+<th rowspan="2" colspan="2"></th>
+<th colspan="4">編集対象者の権限 (role)</th>
+</tr>
+<tr>
+<th>一般利用者 (User)</th>
+<th>図書館員 (Librarian)</th>
+<th>管理者 (Administrator)</th>
+</tr>
+<tr>
+<th rowspan="4">閲覧者の権限</th>
+<th>一般利用者 (User)</th>
+<td>× <sup>注2</sup></td>
+<td>×</td>
+<td>×</td>
+</tr>
+<tr>
+<th>図書館員 (Librarian)</th>
+<td>○</td>
+<td>× <sup>注2</sup></td>
+<td>×</td>
+</tr>
+<tr>
+<th>管理者 (Administrator)</th>
+<td>○</td>
+<td>○</td>
+<td>○</td>
+</tr>
+</table>
+
+* ※注1: ただし、自分自身のアカウントのユーザ情報は閲覧できる。
+* ※注2: ただし、自分自身のアカウントのユーザ情報は編集できる。
