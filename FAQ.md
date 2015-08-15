@@ -20,14 +20,14 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <th colspan="5">閲覧対象者の参照権限 (required_role)</th>
 </tr>
 <tr>
-<th>非ログイン利用者 (Guest)</th>
-<th>一般利用者 (User)</th>
-<th>図書館員 (Librarian)</th>
-<th>管理者 (Administrator)</th>
+<th>非ログイン<br/>利用者<br/>(Guest)</th>
+<th>一般利用者<br/>(User)</th>
+<th>図書館員<br/>(Librarian)</th>
+<th>管理者<br/>(Administrator)</th>
 </tr>
 <tr>
 <th rowspan="5">閲覧者<br/>の権限</th>
-<th>非ログイン利用者 (Guest)</th>
+<th>非ログイン<br/>利用者<br/>(Guest)</th>
 <td>○</td>
 <td>×</td>
 <td>×</td>
