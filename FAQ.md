@@ -90,3 +90,36 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 </table>
 
 * ※注1: ただし、自分自身のアカウントのユーザ情報は編集できる。
+
+【ユーザ情報の削除】
+
+<table>
+<tr>
+<th rowspan="2" colspan="2"></th>
+<th colspan="4">削除対象者の権限 (role)</th>
+</tr>
+<tr>
+<th>一般利用者 (User)</th>
+<th>図書館員 (Librarian)</th>
+<th>管理者 (Administrator)</th>
+</tr>
+<tr>
+<th rowspan="4">削除者<br/>の権限</th>
+<th>一般利用者 (User)</th>
+<td>×</td>
+<td>×</td>
+<td>×</td>
+</tr>
+<tr>
+<th>図書館員 (Librarian)</th>
+<td>×</td>
+<td>×</td>
+<td>×</td>
+</tr>
+<tr>
+<th>管理者 (Administrator)</th>
+<td>○</td>
+<td>○</td>
+<td>○</td>
+</tr>
+</table>
