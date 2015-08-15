@@ -17,9 +17,10 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <table>
 <tr>
 <th rowspan="2" colspan="2"></th>
-<th colspan="4">閲覧対象者の参照権限 (required_role)</th>
+<th colspan="5">閲覧対象者の参照権限 (required_role)</th>
 </tr>
 <tr>
+<th>非ログイン利用者 (Guest)</th>
 <th>一般利用者 (User)</th>
 <th>図書館員 (Librarian)</th>
 <th>管理者 (Administrator)</th>
@@ -27,12 +28,14 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <tr>
 <th rowspan="5">閲覧者の権限</th>
 <th>非ログイン利用者 (Guest)</th>
+<td>○</td>
 <td>×</td>
 <td>×</td>
 <td>×</td>
 </tr>
 <tr>
 <th>一般利用者 (User)</th>
+<td>○</td>
 <td>× <sup>注1</sup></td>
 <td>×</td>
 <td>×</td>
@@ -40,11 +43,13 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <tr>
 <th>図書館員 (Librarian)</th>
 <td>○</td>
+<td>○</td>
 <td>× <sup>注1</sup></td>
 <td>×</td>
 </tr>
 <tr>
 <th>管理者 (Administrator)</th>
+<td>○</td>
 <td>○</td>
 <td>○</td>
 <td>○</td>
