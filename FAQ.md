@@ -25,7 +25,7 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <th>管理者 (Administrator)</th>
 </tr>
 <tr>
-<th rowspan="5">編集者の権限</th>
+<th rowspan="5">閲覧者の権限</th>
 <th>非ログイン利用者 (Guest)</th>
 <td>×</td>
 <td>×</td>
@@ -64,7 +64,7 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <th>管理者 (Administrator)</th>
 </tr>
 <tr>
-<th rowspan="4">閲覧者の権限</th>
+<th rowspan="4">編集者の権限</th>
 <th>一般利用者 (User)</th>
 <td>× <sup>注2</sup></td>
 <td>×</td>
