@@ -78,7 +78,7 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 <tr>
 <th>図書館員 (Librarian)</th>
 <td>○</td>
-<td>× <sup>注1</sup></td>
+<td>○</td>
 <td>×</td>
 </tr>
 <tr>
