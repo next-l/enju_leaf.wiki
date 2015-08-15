@@ -89,8 +89,6 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 </tr>
 </table>
 
-* ※注1: ただし、自分自身のアカウントのユーザ情報は編集できる。
-
 【ユーザ情報の削除】
 
 <table>
@@ -112,14 +110,18 @@ http://localhost:8080/profiles/ 以下で閲覧できる利用者情報ですが
 </tr>
 <tr>
 <th>図書館員 (Librarian)</th>
-<td>○</td>
+<td>○ <sup>注1</sup></td>
 <td>×</td>
 <td>×</td>
 </tr>
 <tr>
 <th>管理者 (Administrator)</th>
-<td>○</td>
-<td>○</td>
-<td>○</td>
+<td>○ <sup>注1</sup></td>
+<td>○ <sup>注2</sup></td>
+<td>○ <sup>注3</sup></td>
 </tr>
 </table>
+
+* ※注1: ただし、貸出中の本がある場合には、削除できない。
+* ※注2: 図書館員権限（Librarian）を持つユーザが最後の一人になっている場合には削除できない。
+* ※注3: 管理者権限（Administrator）を持つユーザが最後の一人になっている場合には削除できない。
