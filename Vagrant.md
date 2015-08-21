@@ -8,9 +8,9 @@ enju_leaf-1.1.0.rc12以降の仮想マシンは、[Vagrant Cloud](https://vagran
 
 仮想マシンの設定ファイルを用意します。
 ```sh
-$ wget https://github.com/next-l/enju_leaf_vm/archive/1.1.0.rc12.zip
-$ unzip enju_leaf_vm-1.1.0.rc12.zip
-$ cd enju_leaf_vm-1.1.0.rc12
+$ wget https://github.com/next-l/enju_leaf_vm/archive/1.1.0.rc20.zip
+$ unzip enju_leaf_vm-1.1.0.rc20.zip
+$ cd enju_leaf_vm-1.1.0.rc20
 ```
 
 仮想マシンを起動します。初めて実行するときは多少時間がかかります。
