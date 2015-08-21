@@ -2,6 +2,16 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
+## updating to 1.1.0.rc20
+
+特に注意点はありません。
+
+```sh
+$ bundle update
+```
+
+とすれば、アップデートできます。
+
 ## updating to 1.1.0.rc19
 
 Rails 3.2/4.1をお使いの場合のみ、Gemfileに以下の行を追加してください。Rails 4.2では追加の必要はありません。
