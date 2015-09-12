@@ -4,10 +4,10 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 ## updating to 1.1.0.rc20
 
-特に注意点はありません。
+Solrを起動した状態で以下のコマンドを実行してください：
 
 ```sh
-$ bundle update
+$ rake environment enju_leaf:reindex RAILS_ENV=production
 ```
 
 とすれば、アップデートできます。
