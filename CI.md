@@ -1,4 +1,4 @@
-module|installed by default|current build status|coverage
+module|default|current build status|coverage
 ------|------|------|-----
 [enju_leaf （本体）](https://github.com/next-l/enju_leaf)|○|[![Build Status](https://secure.travis-ci.org/next-l/enju_leaf.svg?branch=1.1)](http://travis-ci.org/next-l/enju_leaf)|[![Coverage Status](https://coveralls.io/repos/next-l/enju_leaf/badge.svg?branch=1.1)](https://coveralls.io/r/next-l/enju_leaf?branch=1.1)
 [enju_biblio （書誌管理）](https://github.com/next-l/enju_biblio)|○|[![Build Status](https://secure.travis-ci.org/next-l/enju_biblio.svg?branch=1.1)](http://travis-ci.org/next-l/enju_biblio)|[![Coverage Status](https://coveralls.io/repos/next-l/enju_biblio/badge.svg?branch=1.1)](https://coveralls.io/r/next-l/enju_biblio?branch=1.1)
