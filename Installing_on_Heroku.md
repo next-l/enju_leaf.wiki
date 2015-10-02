@@ -221,6 +221,12 @@ $ heroku run rake environment enju_leaf:reindex RAILS_ENV=production
 $ heroku restart
 ```
 
+必要に応じて非同期処理用のプロセスを起動します。課金対象となるのでご注意ください。
+
+```bash
+$ heroku ps:scale resque=1
+```
+
 http://enju-sample.herokuapp.com をWebブラウザで開きます。
 
 
