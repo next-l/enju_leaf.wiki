@@ -54,11 +54,11 @@ $ git remote add heroku git@heroku.com:enju-sample.git
 HerokuのPostgresql, Memcachier, RedisCloudアドオンを追加します。
 
 ```bash
-$ heroku addons:add heroku-postgresql:hobby-dev
+$ heroku addons:create heroku-postgresql:hobby-dev
 #利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
-# $ heroku addons:add heroku-postgresql:hobby-basic
-$ heroku addons:add memcachier:dev
-$ heroku addons:add rediscloud
+# $ heroku addons:create heroku-postgresql:hobby-basic
+$ heroku addons:create memcachier:dev
+$ heroku addons:create heroku-redis:hobby-dev
 ```
 
 Herokuでcharlock_holmesを使用するための設定を行います。
