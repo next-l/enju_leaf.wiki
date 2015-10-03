@@ -218,7 +218,7 @@ $ heroku restart
 $ heroku ps:scale resque=1
 ```
 
-http://enju-sample.herokuapp.com をWebブラウザで開きます。
+https://enju-sample.herokuapp.com をWebブラウザで開きます。
 
 
 なお、ファイルの添付やエクスポート、インポートなど、ファイル操作が必要な機能についてはAmazon S3との連携設定が必要になります。
