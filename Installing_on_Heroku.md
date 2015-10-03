@@ -145,20 +145,7 @@ $ exit
 
 この状態で、 http://xxx.xxx.xxx.xxx:8080/solr/ にWebブラウザでアクセスできるかどうか確認してください。
 
-ローカルでの作業に戻ります。
-
-Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。config/sunspot.yml を編集します。
-
-```yaml
-production:
-  solr:
-    hostname: xxx.xxx.xxx.xxx # localhostから変更
-    port: 8080 # 8983から変更
-    log_level: WARNING
-    path: /solr/collection1 # defaultから変更
-```
-
-config/unicorn.rb を以下の内容で作成します。
+ローカルでの作業に戻ります。config/unicorn.rb を以下の内容で作成します。
 
 ```ruby
 # config/unicorn.rb
@@ -205,6 +192,12 @@ Herokuにデプロイします。
 
 ```bash
 $ git push heroku master
+```
+
+Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
+
+```sh
+$ heroku config:set SOLR_URL=http://xxx.xxx.xxx.xxx:8080/solr/collection1
 ```
 
 データベースを作成し、初期データを登録します。
