@@ -105,7 +105,7 @@ Heroku PostgresqlとHeroku Redisアドオンを追加します。
 
 ```bash
 $ heroku addons:create heroku-postgresql:hobby-dev
-#利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
+# 利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
 # $ heroku addons:create heroku-postgresql:hobby-basic
 $ heroku addons:create heroku-redis:hobby-dev
 ```
