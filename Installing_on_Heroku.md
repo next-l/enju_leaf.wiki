@@ -99,8 +99,6 @@ $ heroku login
 $ heroku create enju-sample
 Creating enju-sample... done, stack is cedar14
 http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
-$ git init
-$ git remote add heroku git@heroku.com:enju-sample.git
 ```
 
 Heroku PostgresqlとHeroku Redisアドオンを追加します。
@@ -162,6 +160,8 @@ web: bundle exec unicorn -p $PORT -c ./config/unicorn.rb
 リポジトリにファイルを追加し、コミットします。
 
 ```bash
+$ git init
+$ git remote add heroku git@heroku.com:enju-sample.git
 $ git add .
 $ git rm -r --cache solr
 $ git commit -a -m 'initial commit'
