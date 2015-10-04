@@ -31,32 +31,6 @@ gem "rails_12factor"
 $ bundle update
 ```
 
-Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
-
-```bash
-$ heroku login
-$ heroku create enju-sample
-Creating enju-sample... done, stack is cedar14
-http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
-$ git init
-$ git remote add heroku git@heroku.com:enju-sample.git
-```
-
-Heroku PostgresqlとHeroku Redisアドオンを追加します。
-
-```bash
-$ heroku addons:create heroku-postgresql:hobby-dev
-#利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
-# $ heroku addons:create heroku-postgresql:hobby-basic
-$ heroku addons:create heroku-redis:hobby-dev
-```
-
-Herokuでcharlock_holmesを使用するための設定を行います。
-
-```bash
-$ heroku config:set BUILDPACK_URL=https://github.com/HireFrederick/heroku-buildpack-ruby.git
-```
-
 次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
 Security Groupの設定で、TCPの8080番ポートを通過させるのを忘れないでください。
 ec2key.pemは.sshディレクトリに置きます。
@@ -118,7 +92,33 @@ $ exit
 
 この状態で、 http://xxx.xxx.xxx.xxx:8080/solr/ にWebブラウザでアクセスできるかどうか確認してください。
 
-ローカルでの作業に戻ります。Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
+ローカルでの作業に戻ります。Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
+
+```bash
+$ heroku login
+$ heroku create enju-sample
+Creating enju-sample... done, stack is cedar14
+http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
+$ git init
+$ git remote add heroku git@heroku.com:enju-sample.git
+```
+
+Heroku PostgresqlとHeroku Redisアドオンを追加します。
+
+```bash
+$ heroku addons:create heroku-postgresql:hobby-dev
+#利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
+# $ heroku addons:create heroku-postgresql:hobby-basic
+$ heroku addons:create heroku-redis:hobby-dev
+```
+
+Herokuでcharlock_holmesを使用するための設定を行います。
+
+```bash
+$ heroku config:set BUILDPACK_URL=https://github.com/HireFrederick/heroku-buildpack-ruby.git
+```
+
+Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
 
 ```sh
 $ heroku config:set SOLR_URL=http://xxx.xxx.xxx.xxx:8080/solr/collection1
