@@ -2,14 +2,9 @@
 
 次に、Solrを動作させる検索サーバを用意します。Herokuの[Websolrアドオン](https://addons.heroku.com/catalog/websolr)を使用する方法もありますが、最小のプランでも月20ドルかかるため、今回は自分で検索サーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスであれば月10ドル程度（Reserved Instanceを使用）で運用できます。
 
-新しいアプリケーションを作成します。HerokuではPostgreSQLを使用します。
+まず、[Install](https://github.com/next-l/enju_leaf/wiki/Install)の手順に従って、enju_leafのインストールを完了させます。
 
-```bash
-$ gem install bundler rails
-$ rails new enju_heroku -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
-```
-
-Gemfileを編集します。
+次に、Gemfileを編集します。
 
 ```bash
 $ cd enju_heroku
@@ -17,11 +12,17 @@ $ vi Gemfile
 ```
 
 ```ruby
+# gem 'sqlite3' を以下のように変更
+gem 'pg'
+
 # コメントを削除
 gem 'unicorn'
 
 # 以下の行を追加
 gem "rails_12factor"
+
+# 以下の行をコメントアウト
+# gem 'sunspot_solr', '~> 2.2'
 ```
 
 依存ライブラリをインストールします。
@@ -30,21 +31,12 @@ gem "rails_12factor"
 $ bundle update
 ```
 
-インストールスクリプトを実行します。このとき、ローカルのコンピュータでPostgreSQLが起動していなければなりません。
-
-```bash
-$ vi config/database.yml # PostgreSQLの接続情報を修正
-$ rake db:create:all
-$ rails g enju_leaf:setup
-$ RAILS_ENV=production rails g enju_leaf:quick_install
-```
-
 Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
 
 ```bash
 $ heroku login
 $ heroku create enju-sample
-Creating enju-sample... done, stack is cedar
+Creating enju-sample... done, stack is cedar14
 http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
 $ git init
 $ git remote add heroku git@heroku.com:enju-sample.git
@@ -62,26 +54,7 @@ $ heroku addons:create heroku-redis:hobby-dev
 Herokuでcharlock_holmesを使用するための設定を行います。
 
 ```bash
-$ heroku config:set BUILDPACK_URL=https://github.com/heroku/heroku-buildpack-multi.git
-```
-
-.buildpack というファイルを作成します。
-
-```bash
-$ vi .buildpack
-```
-
-以下の内容を .buildpack に追記します。
-
-```
-https://github.com/rcaught/heroku-buildpack-cmake
-https://codon-buildpacks.s3.amazonaws.com/buildpacks/frederick/heroku-buildpack-ruby.tgz
-```
-
-gitリポジトリに追加します。
-
-```bash
-$ git add .buildpack
+$ heroku config:set BUILDPACK_URL=https://github.com/HireFrederick/heroku-buildpack-ruby.git
 ```
 
 次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
@@ -145,7 +118,13 @@ $ exit
 
 この状態で、 http://xxx.xxx.xxx.xxx:8080/solr/ にWebブラウザでアクセスできるかどうか確認してください。
 
-ローカルでの作業に戻ります。config/unicorn.rb を以下の内容で作成します。
+ローカルでの作業に戻ります。Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
+
+```sh
+$ heroku config:set SOLR_URL=http://xxx.xxx.xxx.xxx:8080/solr/collection1
+```
+
+config/unicorn.rb を以下の内容で作成します。
 
 ```ruby
 # config/unicorn.rb
@@ -185,19 +164,13 @@ web: bundle exec unicorn -p $PORT -c ./config/unicorn.rb
 ```bash
 $ git add .
 $ git rm -r --cache solr
-$ git commit -a
+$ git commit -a -m 'initial commit'
 ```
 
 Herokuにデプロイします。
 
 ```bash
 $ git push heroku master
-```
-
-Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
-
-```sh
-$ heroku config:set SOLR_URL=http://xxx.xxx.xxx.xxx:8080/solr/collection1
 ```
 
 データベースを作成し、初期データを登録します。
@@ -209,7 +182,6 @@ $ heroku run rake enju_circulation:setup
 $ heroku run rake enju_subject:setup
 $ heroku run rake db:seed
 $ heroku run rake environment enju_leaf:reindex RAILS_ENV=production
-$ heroku restart
 ```
 
 必要に応じて非同期処理用のプロセスを起動します。課金対象となるのでご注意ください。
