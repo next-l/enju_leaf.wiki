@@ -2,6 +2,10 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
+## 開発版のGemfile
+
+https://gist.github.com/nabeta/6319160.txt
+
 ## updating to 1.1.0
 
 ```sh
