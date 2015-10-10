@@ -4,7 +4,12 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 ## updating to 1.1.0
 
-
+```sh
+$ bundle update
+$ bundle exec rake railties:install:migrations
+$ bundle exec rake db:migrate RAILS_ENV=production
+$ bundle exec rake assets:precompile
+```
 
 ## updating to 1.1.0.rc20
 
