@@ -2,6 +2,10 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
+## updating to 1.1.0
+
+
+
 ## updating to 1.1.0.rc20
 
 Solrを起動した状態で以下のコマンドを実行してください：
