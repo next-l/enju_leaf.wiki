@@ -9,14 +9,16 @@
 
 ### バックアップ
 
-1. enju_leafを停止します。仮想マシンでは以下のコマンドを実行します。  
- ```
+1. enju_leafを停止します。仮想マシンでは以下のコマンドを実行します。   
+ ```sh
  $ sudo stop enju_leaf
  ```
+ 
 2. enju_leafをインストールしたディレクトリをバックアップします。ここでは /home/vagrant/enju ディレクトリにインストールしてあるとします。  
  ```sh
  $ cp -a /home/vagrant/enju /another/direcotry/
  ```
+ 
 3. データベースファイルをバックアップします。  
  * SQLite3の場合  
 1でとったバックアップに含まれています。データベースのファイルは /home/vagrant/enju/db/production.sqlite3 です。
@@ -35,6 +37,7 @@ PostgreSQLのデータベースを、pg_dumpを使用してバックアップし
  ```sh
  $ cp -a /another/direcotry/enju /home/nabeta/
  ```
+ 
 2. 以下のファイルを必要に応じて変更します。  
  * config/database.yml # データベースのホスト名やポートが変わった場合。SQLite3の場合は必要なし
  * config/schedule.rb # Enjuのインストール先ディレクトリ名が変わった場合
@@ -57,7 +60,9 @@ PostgreSQLのデータベースを、pg_dumpを使用してバックアップし
  $ gem install bundler
  $ bundle install
  ```
+ 
 5. Webサーバと検索サーバを起動し、検索インデックスを再作成します。  
  ```sh
  $ bundle exec rake environment sunspot:reindex RAILS_ENV=production
  ```
+ 
