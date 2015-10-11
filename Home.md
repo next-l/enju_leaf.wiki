@@ -19,9 +19,13 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
     * 非同期処理関係の機能（インポート、エクスポート機能など）は有効になっていません。
     * solrはEC2で動かしています。
 
-## インストール (install)
+## インストールとアップデート (install)
 
 [[Install]] と [[Update]] を参照してください。
+
+## バックアップとリストア (backup)
+
+[[Backup]] を参照してください。
 
 ## マニュアル (manual)
 
