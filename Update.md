@@ -13,6 +13,7 @@ $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
 $ bundle exec rake assets:precompile
+$ bundle exec rake sunspot:reindex RAILS_ENV=production
 ```
 
 ## updating to 1.1.0.rc20
