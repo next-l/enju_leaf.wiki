@@ -6,6 +6,10 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 （念のため）Enjuを停止してください。
 
+```sh
+$ sudo stop enju_leaf
+```
+
 また、Ruby 1.9.3をお使いの場合のみ、以下の行をGemfileに追加してください。
 
 ```ruby
@@ -22,6 +26,11 @@ $ bundle exec rake assets:precompile
 ```
 
 Enjuを再起動してください。
+
+```sh
+$ sudo start enju_leaf
+```
+
 Solrが起動したら（トップ画面が表示されたら）、以下を実行してください。
 
 ```sh
