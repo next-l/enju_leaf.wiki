@@ -10,27 +10,6 @@ https://gist.github.com/nabeta/6319160.txt
 
 ## updating to 1.1.0
 
-Gemfileに以下の内容を記述してください。
-
-```
-gem 'enju_leaf', '~> 1.1.0'
-gem 'enju_flower', '~> 0.1.0'
-gem 'enju_ndl', '~> 0.1.0'
-gem 'enju_circulation', '~> 0.1.0'
-gem 'enju_subject', '~> 0.1.0'
-gem 'charlock_holmes', platforms: :mri
-
-gem 'exception_notification', '~> 4.1'
-gem 'exception_notification-rake'
-gem 'whenever', require: false
-gem 'foreman'
-gem 'sunspot_solr', '~> 2.2'
-gem 'progress_bar'
-gem 'non-stupid-digest-assets' # for Rails4
-gem 'dotenv-rails'
-gem 'fix_microsoft_links'
-```
-
 以下を実行してください。
 
 ```sh
