@@ -17,10 +17,15 @@ $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
 $ bundle exec rake assets:precompile
+```
+
+さらに、Enjuを起動した状態で以下のコマンドを実行してください：
+
+```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
 ```
 
-Ruby 1.9.3をお使いの場合、以下の行をGemfileに追加して bundle update を実行してください。
+また、Ruby 1.9.3をお使いの場合のみ、以下の行をGemfileに追加して bundle update を実行してください。
 
 ```ruby
 gem "cancancan", "~> 1.12.0"
