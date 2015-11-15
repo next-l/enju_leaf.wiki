@@ -4,9 +4,13 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 ## 開発版のGemfile
 
+Gemfile を以下のファイルと差し替えてください。
+
 https://gist.github.com/nabeta/6319160.txt
 
 ## updating to 1.1.0
+
+以下を実行してください。
 
 ```sh
 $ bundle update
