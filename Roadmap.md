@@ -15,7 +15,7 @@
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | devise | devise ~~[omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast)~~ | 見送り |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) | [pundit](https://github.com/elabs/pundit) | pundit | 完了 |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ActiveJob | 完了 |
-| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | [refile](https://github.com/elabs/refile) [参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads) | refile | 完了 |
+| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | [refile](https://github.com/elabs/refile) [参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads) （余裕があれば） | refile | 完了 |
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | browser + Rails本体 | 作業中 |
 | パラメータ受け取り | [protected_attributes](https://github.com/rails/protected_attributes) -> [strong_parameters](https://github.com/rails/strong_parameters) に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | Rails本体 | 完了 |
 | 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) -> [dotenv-rails](https://github.com/bkeepers/dotenv) に移行 | dotenv-rails | dotenv-rails | 完了 |
