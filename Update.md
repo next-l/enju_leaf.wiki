@@ -4,13 +4,21 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 ## updating to 1.1.0
 
-以下を実行したあと、Enjuを再起動してください。
+（念のため）Enjuを停止してください。
+
+以下を実行してください。
 
 ```sh
 $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
 $ bundle exec rake assets:precompile
+```
+
+Enjuを再起動してください。
+Solrが起動したら（トップ画面が表示されたら）、以下を実行してください。
+
+```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
 ```
 
