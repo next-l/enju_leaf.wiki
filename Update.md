@@ -2,12 +2,6 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
-## 開発版のGemfileに更新する場合（開発者のみ）
-
-開発版に更新する場合は Gemfile を以下のファイルと差し替えてください。
-
-https://gist.github.com/nabeta/6319160.txt
-
 ## updating to 1.1.0
 
 以下を実行したあと、Enjuを再起動してください。
