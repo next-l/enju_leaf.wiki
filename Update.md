@@ -23,6 +23,9 @@ gem "statesman", "~> 1.0.0"
 gem "cancancan", "~> 1.12.0"
 ```
 
+なお、1.1.0からは書影の設定方法が図書館全体の設定で行うように変わりました。
+[初期設定マニュアル 「3-1 図書館全体の設定をする」](http://next-l.github.io/manual/enju_setup_3.html#section3-1)を参考に、設定を再度行ってください。
+
 ## updating to 1.1.0.rc20
 
 Solrを起動した状態で以下のコマンドを実行してください：
