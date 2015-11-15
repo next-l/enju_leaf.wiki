@@ -6,6 +6,12 @@ Railsのアップデートについては、 [[UpgradingRails]] を参照して�
 
 （念のため）Enjuを停止してください。
 
+また、Ruby 1.9.3をお使いの場合のみ、以下の行をGemfileに追加してください。
+
+```ruby
+gem "cancancan", "~> 1.12.0"
+```
+
 以下を実行してください。
 
 ```sh
@@ -20,12 +26,6 @@ Solrが起動したら（トップ画面が表示されたら）、以下を実�
 
 ```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
-```
-
-また、Ruby 1.9.3をお使いの場合のみ、以下の行をGemfileに追加して bundle update を実行してください。
-
-```ruby
-gem "cancancan", "~> 1.12.0"
 ```
 
 なお、1.1.0からは書影の設定方法が図書館全体の設定で行うように変わりました。
