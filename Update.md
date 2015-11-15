@@ -10,18 +10,13 @@ https://gist.github.com/nabeta/6319160.txt
 
 ## updating to 1.1.0
 
-以下を実行してください。
+以下を実行したあと、Enjuを再起動してください。
 
 ```sh
 $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
 $ bundle exec rake assets:precompile
-```
-
-さらに、Enjuを起動した状態で以下のコマンドを実行してください：
-
-```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
 ```
 
