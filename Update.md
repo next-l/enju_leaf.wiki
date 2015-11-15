@@ -16,6 +16,13 @@ $ bundle exec rake assets:precompile
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
 ```
 
+Ruby 1.9.3をお使いの場合、以下の行をGemfileに追加して bundle update を実行してください。
+
+```ruby
+gem "statesman", "~> 1.0.0"
+gem "cancancan", "~> 1.12.0"
+```
+
 ## updating to 1.1.0.rc20
 
 Solrを起動した状態で以下のコマンドを実行してください：
