@@ -9,6 +9,7 @@
   * 表記ゆれ検索に対応
 * 依存ライブラリの変更（下記参照）
 * 動作環境の変更：古いRuby 1.9以下およびRuby on Rails 3以下の環境への対応をやめる
+* 詳細： https://github.com/next-l/enju_leaf/milestones/1.2.0
 
 ## Version 2.0
 
