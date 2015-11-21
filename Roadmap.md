@@ -25,7 +25,7 @@
 | Ruby | 1.9.3以降 | 2.1以降 | 2.2以降 |
 | Rails | 3.2/4.1/4.2 | 4.2/5.0? | 5.0? | 4.2対応は完了 |
 | ユーザ向けUI | [enju_flower](https://github.com/next-l/enju_flower) | enju_biblioに統合？ | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? [参考1](http://www.kunimiya.info/blog/2014/05/17/ndl-labsearch-client/) | 未着手 |
-| 検索 | [sunspot](https://github.com/sunspot/sunspot) | sunspot | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 作業中 |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) 2.2.0 / Solr 4.x | sunspot 2.2.1 / Solr 5.x | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) | 作業中 |
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | devise | devise ~~[omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast)~~ | 見送り |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) | [pundit](https://github.com/elabs/pundit) | pundit | 完了 |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ActiveJob | 完了 |
