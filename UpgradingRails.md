@@ -1,4 +1,4 @@
-# enju_leafでのRails3.2系から4.1系へのアップグレード
+# enju_leafでのRails3.2系から4.2系へのアップグレード
 
 アプリケーションを停止し、バックアップを取ります。バックアップを取らずにアップグレードを行わないでください。
 
@@ -17,7 +17,7 @@ $ vi Gemfile
 
 ```ruby
 #gem 'rails', '3.2.22' # 変更前
-gem 'rails', '4.1.11' # 変更後
+gem 'rails', '4.2.5' # 変更後
 ```
 
 - 以下の行を削除します。
@@ -37,11 +37,15 @@ end
 - 以下の行を追加します。
 
 ```ruby
-gem 'sass-rails', '~> 4.0.0'
+gem 'sass-rails', '~> 5.0'
 gem 'uglifier', '>= 1.3.0'
-gem 'coffee-rails', '~> 4.0.0'
-gem 'sdoc',          group: :doc, require: false
-gem 'spring',        group: :development
+gem 'coffee-rails', '~> 4.1.0'
+gem 'sdoc', '~> 0.4.0', group: :doc
+
+group :development do
+  gem 'web-console', '~> 2.0'
+  gem 'spring'
+end
 
 gem 'protected_attributes'
 gem 'non-stupid-digest-assets'
@@ -51,13 +55,7 @@ gem 'non-stupid-digest-assets'
 
 ```ruby
 # gem 'jbuilder' # 変更前
-gem 'jbuilder', '~> 1.2' # 変更後
-```
-
-- enju_leaf-1.1.0.rc16以前を使用する場合、以下の行を追加します。この行は、enju_leaf-1.1.0.rc17以降にアップデートする場合は削除してください。
-
-```ruby
-gem 'statesman', '~> 0.8'
+gem 'jbuilder', '~> 2.0' # 変更後
 ```
 
 bundle update を実行し、依存するライブラリを更新します。
@@ -126,7 +124,7 @@ config.cache_store = :dalli_store # 変更後
 - WebサーバにApacheやnginxを使用しない場合、以下の行も変更します。なお、プロジェクトで配布している仮想マシンを使用している場合、変更する必要はありません。
 
 ```ruby
-config.serve_static_assets = false # 変更前
+# config.serve_static_assets = false # 変更前
 config.serve_static_assets = true # 変更後
 ```
 
