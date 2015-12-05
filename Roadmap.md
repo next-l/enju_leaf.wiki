@@ -35,6 +35,7 @@
 | パラメータ受け取り | [protected_attributes](https://github.com/rails/protected_attributes) -> [strong_parameters](https://github.com/rails/strong_parameters) に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | Rails本体 |
 | 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) -> [dotenv-rails](https://github.com/bkeepers/dotenv) に移行 | dotenv-rails | dotenv-rails |
 | フォームの動的追加 | [nested_form](https://github.com/ryanb/nested_form) | [cocoon](https://github.com/ryanb/nested_form) | cocoon |
+| 受入時の著者名自動補完 | × | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | [typeahead](http://typeahead.js.org) |
 | ダミーパッケージ | [enju_seed](https://github.com/next-l/enju_seed) ->使用せず（注：1.1.0には作業済み）| 使用せず | 使用せず |
 
 * 一部のモジュールを~~別アプリケーション~~ Mountable Engineとして切り出し
