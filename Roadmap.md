@@ -34,6 +34,7 @@
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | browser + Rails本体 |
 | パラメータ受け取り | [protected_attributes](https://github.com/rails/protected_attributes) -> [strong_parameters](https://github.com/rails/strong_parameters) に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | Rails本体 |
 | 設定ファイル管理 | [settingslogic](https://github.com/settingslogic/settingslogic) -> [dotenv-rails](https://github.com/bkeepers/dotenv) に移行 | dotenv-rails | dotenv-rails |
+| フォームの動的追加 | [nested_form](https://github.com/ryanb/nested_form) | [cocoon](https://github.com/ryanb/nested_form) | cocoon |
 | ダミーパッケージ | [enju_seed](https://github.com/next-l/enju_seed) ->使用せず（注：1.1.0には作業済み）| 使用せず | 使用せず |
 
 * 一部のモジュールを~~別アプリケーション~~ Mountable Engineとして切り出し
