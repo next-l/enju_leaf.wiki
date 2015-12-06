@@ -63,35 +63,9 @@ $ bundle exec rake sunspot:reindex RAILS_ENV=production
 なお、1.1.0からは書影の設定方法が図書館全体の設定で行うように変わりました。
 [初期設定マニュアル 「3-1 図書館全体の設定をする」](http://next-l.github.io/manual/enju_setup_3.html#section3-1)を参考に、設定を再度行ってください。
 
-## updating to 1.1.0.rc18
+## 1.1.0.rc7〜1.1.0.rc17から1.1.1へのアップデートで行う作業
 
-1.1.0.rc18へのアップデート手順は以下のとおりです。
-
-```sh
-$ bundle update
-$ rake railties:install:migrations
-$ rake db:migrate RAILS_ENV=production
-$ rake enju_leaf:upgrade RAILS_ENV=production
-```
-
-app/controllers/application_controller.rb を以下のように変更します。
-
-変更前:
-```ruby
-config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
-```
-変更後:
-```ruby
-config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
-  a.to_sym
-}
-```
-
-## updating to 1.1.0.rc17
-
-1.1.0.rc17へのアップデート手順は以下のとおりです。
-
-Gemfile に以下の行が含まれていた場合、削除して bundle update を実行してください。
+Gemfileに以下の行が含まれていた場合、削除してください。
 
 ```ruby
 # 以下の2行を削除
@@ -99,12 +73,20 @@ gem 'protected_attributes'
 gem 'statesman', '~> 0.8'
 ```
 
-Ruby on Rails 3.2系/4.1系をお使いの方は、Gemfileに以下の行を追加して bundle update を実行してください。
-4.2系では必要ありません。
+app/controllers/application_controller.rb を以下のように変更します。
+
+変更前:
 
 ```ruby
-# 以下の行を追加
-gem 'foreigner'
+  config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
+```
+
+変更後:
+
+```ruby
+  config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
+    a.to_sym
+  }
 ```
 
 app/models/users.rb に以下のような attr_accessible を含む行が含まれていた場合、削除してください。
@@ -112,35 +94,7 @@ app/models/users.rb に以下のような attr_accessible を含む行が含ま�
 ```ruby
 attr_accessible :username
 attr_accessible :email, :password, :password_confirmation, :remember_me
-
 ```
-
-もしモデルを再定義している場合、 attr_accessible を含む行を削除してください。
-
-以下のコマンドを実行してください。
-
-```sh
-$ rake railties:install:migrations
-```
-
-ReserveモデルのSolrのインデックスを再作成してください。
-
-```sh
-$ rails c production
-> Reserve.reindex
-```
-
-その後、サーバを再起動してください。
-
-## 1.1.0.rc16でbundle updateを実行する場合
-
-以下の行をGemfileに追加してください。なお、rc17以降ではこの行は削除してください。
-
-```ruby
-gem 'statesman', '~> 0.8'
-```
-
-## 1.1.0.rc7〜rc15から1.1.0.rc16へのアップデート
 
 利用者グループの名称に "First group" が存在する場合、"first_group" に変更します。
 
