@@ -96,12 +96,6 @@ attr_accessible :username
 attr_accessible :email, :password, :password_confirmation, :remember_me
 ```
 
-enju_leafをインストールしてあるディレクトリに移動します。
-
-```bash
-$ cd your_enju
-```
-
 依存ライブラリとデータベースを更新します。以下のコマンドは、Solrを起動させた状態で実行する必要があります。
 
 ```sh
