@@ -216,15 +216,10 @@ app/controllers/application_controller.rbを編集します。以下の行を追
   end
 ```
 
-config/application.ymlを編集します。
+config/application.ymlを削除します。
 
-```yml
-defaults: &defaults
-  enju:
-    erms_url:
-    # 以下の2行を追加
-    skip_mobile_agents:
-      - ipad
+```sh
+$ mv config/application.yml config/application.yml.orig
 ```
 
 以下のコマンドを実行します。
