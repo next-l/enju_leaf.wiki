@@ -2,6 +2,44 @@
 
 Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 
+## updating to 1.1.1
+
+Gemfileの以下の部分を編集してください。
+
+```sh
+# 変更前
+#gem 'sunspot_solr', '~> 2.2'
+
+# 変更後
+gem 'sunspot_solr', '2.2.0'
+```
+
+また、Ruby 1.9.3をお使いの場合のみ、以下の行をGemfileに追加してください。
+
+```ruby
+# 変更前
+#gem 'exception_notification", '~> 4.1'
+
+# 変更後
+gem 'exception_notification", '4.1.1'
+
+# 以下の行がGemfileになければ追加
+gem 'cancancan', '~> 1.12.0'
+```
+
+以下を実行してください。
+
+```sh
+$ bundle update
+$ bundle exec rake assets:precompile
+```
+
+その後、Enjuを再起動してください。
+
+```sh
+$ sudo restart enju_leaf
+```
+
 ## updating to 1.1.0
 
 （念のため）Enjuを停止してください。
