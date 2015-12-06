@@ -21,7 +21,7 @@ gem 'sunspot_solr', '2.2.0'
 #gem 'exception_notification", '~> 4.1'
 
 # 変更後
-gem 'exception_notification", '4.1.1'
+gem 'exception_notification', '4.1.1'
 
 # 以下の行がGemfileになければ追加
 gem 'cancancan', '~> 1.12.0'
