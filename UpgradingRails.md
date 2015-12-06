@@ -58,22 +58,6 @@ gem 'non-stupid-digest-assets'
 gem 'jbuilder', '~> 2.0' # 変更後
 ```
 
-1.1.0.rc14以前をrails3系で新規インストールし、rails4系に変更して1.1.0.rc15以降にアップデートした場合は、config/initializers/friendly_id.rb の変更が必要となります（予約語のadminを削除する必要があります）。
-
-config/initializers/friendly_id.rb：修正前
-
-```ruby
-    config.reserved_words = %w(new edit index session login logout users admin stylesheets assets javascripts images)
-```
-
-この部分のadminを削除します。
-
-config/initializers/friendly_id.rb：修正後
-
-```ruby
-    config.reserved_words = %w(new edit index session login logout users stylesheets assets javascripts images)
-```
-
 bundle update を実行し、依存するライブラリを更新します。
 
 ```sh
@@ -111,6 +95,22 @@ config/initializers/friendly_id.rb を開き、以下の行を変更します。
 ```ruby
 # config.use :finders # 変更前
 config.use :finders # 変更後
+```
+
+1.1.0.rc14以前をrails3系で新規インストールし、rails4系に変更して1.1.0.rc15以降にアップデートした場合は、以下の変更も必要となります（予約語のadminを削除する必要があります）。
+
+config/initializers/friendly_id.rb：修正前
+
+```ruby
+    config.reserved_words = %w(new edit index session login logout users admin stylesheets assets javascripts images)
+```
+
+この部分のadminを削除します。
+
+config/initializers/friendly_id.rb：修正後
+
+```ruby
+    config.reserved_words = %w(new edit index session login logout users stylesheets assets javascripts images)
 ```
 
 config/application.rb を開き、以下の行をバックアップから追記します。
