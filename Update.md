@@ -31,7 +31,15 @@ gem 'exception_notification', '4.1.1'
 gem 'cancancan', '~> 1.12.0'
 ```
 
-以下を実行してください。
+Rails 3.2/4.1をお使いの場合のみ、Gemfileに以下の行を追加してください。Rails 4.2では追加の必要はありません。
+
+```ruby
+gem "foreigner"
+```
+
+これは、itemsテーブルのmanifestation_idカラムに外部キー制約を追加するためのものです。manifestationsテーブルのidカラムに存在しない値を、itemsテーブルのmanifestation_idカラムに設定できなくなります。ただし、この機能が有効になるのは、PostgreSQLとMySQLをお使いの場合のみです。
+
+次に、以下のコマンドを実行してください。
 
 ```sh
 $ bundle update
@@ -54,34 +62,6 @@ $ bundle exec rake sunspot:reindex RAILS_ENV=production
 
 なお、1.1.0からは書影の設定方法が図書館全体の設定で行うように変わりました。
 [初期設定マニュアル 「3-1 図書館全体の設定をする」](http://next-l.github.io/manual/enju_setup_3.html#section3-1)を参考に、設定を再度行ってください。
-
-## updating to 1.1.0.rc20
-
-Solrを起動した状態で以下のコマンドを実行してください：
-
-```sh
-$ rake environment enju_leaf:reindex RAILS_ENV=production
-```
-
-とすれば、アップデートできます。
-
-## updating to 1.1.0.rc19
-
-Rails 3.2/4.1をお使いの場合のみ、Gemfileに以下の行を追加してください。Rails 4.2では追加の必要はありません。
-
-```ruby
-gem "foreigner"
-```
-
-これは、itemsテーブルのmanifestation_idカラムに外部キー制約を追加するためのものです。manifestationsテーブルのidカラムに存在しない値を、itemsテーブルのmanifestation_idカラムに設定できなくなります。ただし、この機能が有効になるのは、PostgreSQLとMySQLをお使いの場合のみです。
-
-その後、（Rails 4.2をお使いの場合も）以下のコマンドを実行してください。
-
-```sh
-$ bundle update
-$ rake railties:install:migrations
-$ rake db:migrate RAILS_ENV=production
-```
 
 ## updating to 1.1.0.rc18
 
