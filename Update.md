@@ -1,6 +1,7 @@
 # アップデート (Update)
 
-Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
+- Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
+- 1.2系（開発中）へのアップデートについては、[[Update-to-1.2]]を参照してください。
 
 ## updating to 1.1.0 / 1.1.1
 
