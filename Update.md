@@ -132,21 +132,19 @@ attr_accessible :username
 attr_accessible :email, :password, :password_confirmation, :remember_me
 ```
 
-依存ライブラリとデータベースを更新します。以下のコマンドは、Solrを起動させた状態で実行する必要があります。
+依存ライブラリとデータベースを更新します。
 
 ```sh
 $ bundle update
 $ bundle exec rake railties:install:migrations
-$ rails g enju_biblio:setup fixture
-$ rails g enju_library:setup fixture
-$ rails g enju_circulation:setup fixture
-$ rails g enju_message:setup fixture
-$ bundle exec rake db:migrate RAILS_ENV=production
-$ bundle exec rake enju_circulation:migrate_old_checkout RAILS_ENV=production
-$ bundle exec rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
-注： "rails g ~ " の場合、"Overwrite /xxx/xxx/xxx.yml? (enter "h" for help) [Ynaqdh]" とでることがありますが、その場合は "a" を入力すると次に進みます。
+検索サーバの設定ファイルを再作成します。
+
+```sh
+$ cp config/sunspot.yml config/sunspot.yml.orig
+$ rails g sunspot_rails:install
+```
 
 利用者グループ名を修正します。
 
@@ -157,6 +155,20 @@ $ rails c production
 > group.save!
 > exit
 ```
+
+データベースの内容を更新します。以下のコマンドは、Solrを起動させた状態で実行する必要があります。
+
+```sh
+$ rails g enju_biblio:setup fixture
+$ rails g enju_library:setup fixture
+$ rails g enju_circulation:setup fixture
+$ rails g enju_message:setup fixture
+$ bundle exec rake db:migrate RAILS_ENV=production
+$ bundle exec rake enju_circulation:migrate_old_checkout RAILS_ENV=production
+$ bundle exec rake enju_leaf:upgrade RAILS_ENV=production
+```
+
+注： "rails g ~ " の場合、"Overwrite /xxx/xxx/xxx.yml? (enter "h" for help) [Ynaqdh]" とでることがありますが、その場合は "a" を入力すると次に進みます。
 
 ## 1.1.0.rc3から1.1.0.rc7へのアップデート
 
