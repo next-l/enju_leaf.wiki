@@ -93,7 +93,6 @@ gem 'strong_parameters'
 Rails 3.2をお使いの場合、config/application.rbを以下のように変更してください。
 
 ```ruby
-    # Rails 3.2を使用している場合、以下の行を追加
     # 変更前
     #config.active_record.whitelist_attributes = true
     # 変更後
