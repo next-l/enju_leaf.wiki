@@ -60,6 +60,8 @@ $ bundle exec rake sunspot:reindex RAILS_ENV=production
 
 ## 1.1.0.rc7〜1.1.0.rc17から1.1.1へのアップデートのための事前作業
 
+作業前に、必ずバックアップを取得してください。
+
 Gemfileで最新版のRailsを指定してください。
 
 ```ruby
@@ -153,13 +155,13 @@ $ bundle exec rake railties:install:migrations
 検索サーバを停止します。以下は仮想マシンの例です。
 
 ```sh
-$ rake sunspot:solr:stop RAILS_ENV=production
+$ bundle exec rake sunspot:solr:stop RAILS_ENV=production
 ```
 
 検索サーバの設定ファイルを再作成します。
 
 ```sh
-$ cp config/sunspot.yml config/sunspot.yml.orig
+$ mv config/sunspot.yml config/sunspot.yml.orig
 $ rails g sunspot_rails:install
 $ mv solr solr_old
 ```
@@ -177,7 +179,7 @@ $ mv solr solr_old
 検索サーバを再起動します。以下は仮想マシンの例です。
 
 ```sh
-$ rake sunspot:solr:start RAILS_ENV=production
+$ bundle exec rake sunspot:solr:start RAILS_ENV=production
 ```
 
 利用者グループ名を修正します。
