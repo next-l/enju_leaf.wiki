@@ -59,6 +59,13 @@ $ bundle exec rake sunspot:reindex RAILS_ENV=production
 
 ## 1.1.0.rc7〜1.1.0.rc17から1.1.1へのアップデートのための事前作業
 
+Gemfileで最新版のRailsを指定してください。
+
+```ruby
+gem 'rails', '3.2.22' # 3.2系
+gem 'rails', '4.1.15' # 4.1系
+```
+
 Gemfileに以下の行が含まれていた場合、削除してください。
 
 ```ruby
