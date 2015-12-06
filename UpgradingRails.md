@@ -58,6 +58,27 @@ gem 'non-stupid-digest-assets'
 gem 'jbuilder', '~> 2.0' # 変更後
 ```
 
+
+### rails3系からrails4系へのアップデートでの注意
+
+#### 注意点1: config/initializers/friendly_id.rb の修正（予約語 adminの削除）
+
+1.1.0.rc14以前をrails3系で新規インストールし、rails4系に変更して1.1.0.rc15以降にアップデートした場合は、config/initializers/friendly_id.rb の変更が必要となります（予約語のadminを削除する必要があります）。
+
+config/initializers/friendly_id.rb：修正前
+
+```ruby
+    config.reserved_words = %w(new edit index session login logout users admin stylesheets assets javascripts images)
+```
+
+この部分のadminを削除します。
+
+config/initializers/friendly_id.rb：修正後
+
+```ruby
+    config.reserved_words = %w(new edit index session login logout users stylesheets assets javascripts images)
+```
+
 bundle update を実行し、依存するライブラリを更新します。
 
 ```sh
