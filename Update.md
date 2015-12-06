@@ -75,6 +75,23 @@ gem 'protected_attributes'
 gem 'statesman', '~> 0.8'
 ```
 
+Rails 3.2をお使いの場合、以下の行をGemfileに追加してください。
+
+```ruby
+# Rails 3.2を使用している場合、以下の行を追加
+gem 'strong_parameters'
+```
+
+Rails 3.2をお使いの場合、config/appication.rbを以下のように変更してください。
+
+```
+    # Rails 3.2を使用している場合、以下の行を追加
+    # 変更前
+    #config.active_record.whitelist_attributes = true
+    # 変更後
+    config.active_record.whitelist_attributes = false
+```
+
 app/controllers/application_controller.rb を以下のように変更します。
 
 以下の行があればすべて削除します。
