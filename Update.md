@@ -63,7 +63,7 @@ $ bundle exec rake sunspot:reindex RAILS_ENV=production
 なお、1.1.0からは書影の設定方法が図書館全体の設定で行うように変わりました。
 [初期設定マニュアル 「3-1 図書館全体の設定をする」](http://next-l.github.io/manual/enju_setup_3.html#section3-1)を参考に、設定を再度行ってください。
 
-## 1.1.0.rc7〜1.1.0.rc17から1.1.1へのアップデートで行う作業
+## 1.1.0.rc7〜1.1.0.rc17から1.1.1へのアップデートのための事前作業
 
 Gemfileに以下の行が含まれていた場合、削除してください。
 
@@ -96,12 +96,6 @@ attr_accessible :username
 attr_accessible :email, :password, :password_confirmation, :remember_me
 ```
 
-利用者グループの名称に "First group" が存在する場合、"first_group" に変更します。
-
-- 「図書館の管理」→「システムの設定」→「利用者グループ」→「編集」
-- 名前：First group から 名前：first_group に変更
-- 「更新する」ボタンを押す
-
 enju_leafをインストールしてあるディレクトリに移動します。
 
 ```bash
@@ -112,21 +106,27 @@ $ cd your_enju
 
 ```sh
 $ bundle update
-$ rake railties:install:migrations
+$ bundle exec rake railties:install:migrations
 $ rails g enju_biblio:setup fixture
 $ rails g enju_library:setup fixture
 $ rails g enju_circulation:setup fixture
 $ rails g enju_message:setup fixture
-$ rake db:migrate RAILS_ENV=production
-$ rake enju_circulation:migrate_old_checkout RAILS_ENV=production
-$ rake enju_leaf:upgrade RAILS_ENV=production
-$ rake assets:precompile RAILS_ENV=production
-$ rake environment enju_leaf:reindex RAILS_ENV=production
+$ bundle exec rake db:migrate RAILS_ENV=production
+$ bundle exec rake enju_circulation:migrate_old_checkout RAILS_ENV=production
+$ bundle exec rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
 注： "rails g ~ " の場合、"Overwrite /xxx/xxx/xxx.yml? (enter "h" for help) [Ynaqdh]" とでることがありますが、その場合は "a" を入力すると次に進みます。
 
-以上を実行したら、Webサーバ・検索サーバ・非同期処理用サーバを再起動します。
+利用者グループ名を修正します。
+
+```sh
+$ rails c production
+> group = UserGroup.where(name: 'First group').first
+> group.name = 'first_group'
+> group.save!
+> exit
+```
 
 ### rails3系からrails4系へのアップデートでの注意
 
