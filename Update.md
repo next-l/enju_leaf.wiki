@@ -144,6 +144,17 @@ $ bundle exec rake railties:install:migrations
 ```sh
 $ cp config/sunspot.yml config/sunspot.yml.orig
 $ rails g sunspot_rails:install
+$ mv solr solr_orig
+```
+
+検索サーバの設定ファイルを編集します。なお、Tomcatなど外部のアプリケーションサーバでSolrを動作させている場合、ホスト名やポート名も変更してください。
+
+```yml
+    # 変更前
+    #path: /solr/production
+
+    # 変更後
+    path: /solr/default
 ```
 
 利用者グループ名を修正します。
