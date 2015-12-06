@@ -92,6 +92,7 @@ app/controllers/application_controller.rb を以下のように変更します�
 app/models/users.rb に以下のような attr_accessible を含む行が含まれていた場合、削除してください。
 
 ```ruby
+# 以下の行を削除
 attr_accessible :username
 attr_accessible :email, :password, :password_confirmation, :remember_me
 ```
