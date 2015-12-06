@@ -82,7 +82,7 @@ Rails 3.2をお使いの場合、以下の行をGemfileに追加してくださ�
 gem 'strong_parameters'
 ```
 
-Rails 3.2をお使いの場合、config/appication.rbを以下のように変更してください。
+Rails 3.2をお使いの場合、config/application.rbを以下のように変更してください。
 
 ```ruby
     # Rails 3.2を使用している場合、以下の行を追加
@@ -112,16 +112,20 @@ app/controllers/application_controller.rb を以下のように変更します�
 
 ```ruby
   # 以下の行があれば削除
-  config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
+  mobylette_config do |config|
+    config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
+  end
 ```
 
 以下の行がなければ追加します。
 
 ```ruby
   # 以下の行がなければ追加
-  config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
-    a.to_sym
-  }
+  mobylette_config do |config|
+    config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
+      a.to_sym
+    }
+  end
 ```
 
 app/models/users.rb に以下のような attr_accessible を含む行が含まれていた場合、削除してください。
