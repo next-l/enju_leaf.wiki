@@ -66,7 +66,8 @@ Gemfileで最新版のRailsを指定してください。
 
 ```ruby
 gem 'rails', '3.2.22' # 3.2系
-gem 'rails', '4.1.15' # 4.1系
+gem 'rails', '4.1.14' # 4.1系
+gem 'rails', '4.2.5' # 4.2系
 ```
 
 Gemfileに以下の行が含まれていた場合、削除してください。
