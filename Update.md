@@ -75,13 +75,26 @@ gem 'statesman', '~> 0.8'
 
 app/controllers/application_controller.rb を以下のように変更します。
 
-変更前:
+以下の行があればすべて削除します。
+
+```ruby
+  private
+  def mobylette_options
+    @mobylette_options ||= ApplicationController.send(:mobylette_options).merge(
+      {
+        :skip_xhr_requests => false
+      }
+    )
+  end
+```
+
+以下の行があれば削除します。
 
 ```ruby
   config[:skip_user_agents] = Setting.enju.skip_mobile_agents.map{|a| a.to_sym}
 ```
 
-変更後:
+以下の行がなければ追加します。
 
 ```ruby
   config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
