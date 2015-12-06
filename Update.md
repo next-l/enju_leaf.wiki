@@ -33,14 +33,6 @@ gem 'exception_notification', '4.1.1'
 gem 'cancancan', '~> 1.12.0'
 ```
 
-Rails 3.2/4.1をお使いの場合のみ、Gemfileに以下の行を追加してください。Rails 4.2では追加の必要はありません。
-
-```ruby
-gem "foreigner"
-```
-
-これは、itemsテーブルのmanifestation_idカラムに外部キー制約を追加するためのものです。manifestationsテーブルのidカラムに存在しない値を、itemsテーブルのmanifestation_idカラムに設定できなくなります。ただし、この機能が有効になるのは、PostgreSQLとMySQLをお使いの場合のみです。
-
 次に、以下のコマンドを実行してください。
 
 ```sh
@@ -74,6 +66,14 @@ Gemfileに以下の行が含まれていた場合、削除してください。
 gem 'protected_attributes'
 gem 'statesman', '~> 0.8'
 ```
+
+Rails 3.2/4.1をお使いの場合のみ、Gemfileに以下の行を追加してください。Rails 4.2では追加の必要はありません。
+
+```ruby
+gem "foreigner"
+```
+
+これは、itemsテーブルのmanifestation_idカラムに外部キー制約を追加するためのものです。manifestationsテーブルのidカラムに存在しない値を、itemsテーブルのmanifestation_idカラムに設定できなくなります。ただし、この機能が有効になるのは、PostgreSQLとMySQLをお使いの場合のみです。
 
 Rails 3.2をお使いの場合、以下の行をGemfileに追加してください。
 
