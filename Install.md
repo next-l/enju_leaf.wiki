@@ -192,6 +192,10 @@ $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --ski
 # MySQLを使用する場合。
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
 
+# 開発中の1.2ブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
+# "sqlite3"の部分を使用するDBに応じて変更してください。
+$ rails new your_enju -m https://gist.githubusercontent.com/nabeta/6319160/raw -d sqlite3 --skip-bundle
+
 # 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
 # "sqlite3"の部分を使用するDBに応じて変更してください。
 $ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d sqlite3 --skip-bundle
