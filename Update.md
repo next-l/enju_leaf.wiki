@@ -51,7 +51,7 @@ $ sudo stop enju_leaf
 また、Ruby 1.9.3をお使いの場合のみ、以下の行をGemfileに追加してください。
 
 ```ruby
-gem "cancancan", "~> 1.12.0"
+gem 'cancancan', '~> 1.12.0'
 ```
 
 以下を実行してください。
