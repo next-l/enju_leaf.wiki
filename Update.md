@@ -167,7 +167,7 @@ $ rails g sunspot_rails:install
 $ mv solr solr_old
 ```
 
-検索サーバの設定ファイルを編集します。なお、Tomcatなど外部のアプリケーションサーバでSolrを動作させている場合、ホスト名やポート名も変更してください。
+検索サーバの設定ファイル config/sunspot.yml を編集します。なお、Tomcatなど外部のアプリケーションサーバでSolrを動作させている場合、ホスト名やポート名も変更してください。
 
 ```yml
     # 変更前
