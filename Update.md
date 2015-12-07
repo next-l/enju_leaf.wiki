@@ -193,7 +193,7 @@ $ rails c production
 > exit
 ```
 
-データベースの内容を更新します。以下のコマンドは、Solrを起動させた状態で実行する必要があります。
+データベースの内容を更新します。以下のコマンドは、検索サーバ(Solr)を起動させた状態で実行する必要があります。
 
 ```sh
 $ rails g enju_biblio:setup fixture
