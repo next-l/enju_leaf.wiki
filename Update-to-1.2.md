@@ -36,8 +36,9 @@ gem 'resque', require: 'resque/server'
 gem 'resque-scheduler', require: 'resque/scheduler/server'
 gem 'resque_mailer'
 
-# 以下の行を削除
-#gem 'exception_notification-rake'
+# 以下の行を変更
+#gem 'exception_notification-rake' # 変更前
+gem 'exception_notification-rake', require: false # 変更後
 ```
 
 app/models/user.rb:
