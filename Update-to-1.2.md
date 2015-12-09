@@ -96,6 +96,13 @@ config/routes.rb:
   end
 ```
 
+config/initializers/enju_leaf.rb を以下の内容で作成します。
+
+```ruby
+Manifestation.include(EnjuCirculation::EnjuManifestation)
+Item.include(EnjuCirculation::EnjuItem)
+```
+
 Solrの設定ファイルをバックアップします。
 
 ```sh
