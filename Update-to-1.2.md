@@ -57,9 +57,18 @@ app/models/user.rb:
 app/controllers/application_controller.rb:
 ```ruby
   # 以下の行を追加
+  include EnjuLeaf::Controller
+  include EnjuBiblio::Controller
+  include EnjuLibrary::Controller
+  include EnjuCirculation::Controller
   include Pundit
  
   # 以下の行を削除
+  # enju_leaf
+  # enju_biblio
+  # enju_library
+  # enju_circulation
+  # 
   #mobylette_config do |config|
   #  config[:skip_xhr_requests] = false
   #  config[:skip_user_agents] = ENV['ENJU_SKIP_MOBILE_AGENTS'].to_s.split(',').map{|a|
