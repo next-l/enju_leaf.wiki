@@ -99,8 +99,14 @@ config/routes.rb:
 config/initializers/enju_leaf.rb を以下の内容で作成します。
 
 ```ruby
+Accept.include(EnjuCirculation::EnjuAccept)
+Basket.include(EnjuCirculation::EnjuBasket)
+CarrierType.include(EnjuCirculation::EnjuCarrierType)
 Manifestation.include(EnjuCirculation::EnjuManifestation)
 Item.include(EnjuCirculation::EnjuItem)
+UserGroup.include(EnjuCirculation::EnjuUserGroup)
+Withdraw.include(EnjuCirculation::EnjuWithdraw)
+Item.include(EnjuLibrary::EnjuItem)
 ```
 
 Solrの設定ファイルをバックアップします。
