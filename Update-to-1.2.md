@@ -64,6 +64,7 @@ app/controllers/application_controller.rb:
   include EnjuBiblio::Controller
   include EnjuLibrary::Controller
   include EnjuCirculation::Controller
+  include EnjuSubject::Controller
   include Pundit
   after_action :verify_authorized, unless: :devise_controller?
  
@@ -72,6 +73,7 @@ app/controllers/application_controller.rb:
   # enju_biblio
   # enju_library
   # enju_circulation
+  # enju_subject
   # 
   #mobylette_config do |config|
   #  config[:skip_xhr_requests] = false
