@@ -18,6 +18,9 @@ $ sudo apt-get install unzip
 
 Gemfile:
 ```ruby
+# rails 4.2.5以上を指定
+gem 'rails', '4.2.5'
+
 # enju_*を読み込んでいる行（gem 'enju_leaf'などで始まる行）をすべて削除
 # かわりに以下の行を追加
 gem 'enju_leaf', '~> 1.2.0.beta.1', github: 'next-l/enju_leaf', branch: '1.2'
