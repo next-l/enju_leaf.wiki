@@ -65,6 +65,7 @@ app/controllers/application_controller.rb:
   include EnjuLibrary::Controller
   include EnjuCirculation::Controller
   include Pundit
+  after_action :verify_authorized, unless: :devise_controller?
  
   # 以下の行を削除
   # enju_leaf
