@@ -55,6 +55,10 @@ app/models/user.rb:
   #enju_leaf_user_model
   #enju_circulation_user_model
   #enju_message_user_model
+
+  # 以下の行があれば変更
+  # enju_purchase_request_user_model # 変更前
+  include EnjuPurchaseRequest::EnjuUser # 変更後
 ```
 
 app/controllers/application_controller.rb:
@@ -83,6 +87,10 @@ app/controllers/application_controller.rb:
   #    a.to_sym
   #}
   #end
+
+  # 以下の行があれば変更
+  # enju_purchase_request # 変更前
+  include EnjuPurchaseRequest::Controller # 変更後
 ```
 
 config/application.rb:
