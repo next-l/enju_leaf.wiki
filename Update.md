@@ -3,7 +3,7 @@
 - Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 - 1.2系（開発中）へのアップデートについては、[[Update-to-1.2]]を参照してください。
 
-## updating to 1.1.0 / 1.1.1
+## updating to 1.1
 
 1.1.0.rc18以降から1.1系の最新版へのアップデートは、以下の手順で行います。
 
@@ -41,6 +41,12 @@ $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
 $ bundle exec rake assets:precompile
+```
+
+config/initializers/assets.rb に以下の行を追加してください。
+
+```ruby
+Rails.application.config.assets.precompile += %w( *.png )
 ```
 
 Enjuを再起動してください。
