@@ -29,7 +29,7 @@
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | devise | devise ~~[omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast)~~ |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) | [pundit](https://github.com/elabs/pundit) | pundit |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ActiveJob |
-| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | [refile](https://github.com/elabs/refile) [参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads) （余裕があれば） | refile |
+| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | paperclip | [refile](https://github.com/elabs/refile) [参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads) |
 | Bootstrap化 | × | × | ○ |
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | browser + Rails本体 |
 | パラメータ受け取り | [protected_attributes](https://github.com/rails/protected_attributes) -> [strong_parameters](https://github.com/rails/strong_parameters) に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | Rails本体 |
