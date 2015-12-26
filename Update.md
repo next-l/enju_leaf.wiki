@@ -8,7 +8,7 @@
 config/initializers/assets.rb に以下の行を追加してください。
 
 ```ruby
-Rails.application.config.assets.precompile += %w( *.png )
+Rails.application.config.assets.precompile += %w( *.png *.gif )
 ```
 
 ## updating to 1.1
