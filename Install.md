@@ -129,8 +129,8 @@ $ sudo yum install sqlite-devel
 # 以下はOSX 10.10, Xcode 6.0.1での例です
 $ brew install rbenv ruby-build memcached imagemagick node redis
 $ brew install openssl readline icu4c
-$ rbenv install 2.2.0
-$ rbenv global 2.2.0
+$ rbenv install 2.2.4
+$ rbenv global 2.2.4
 $ source ~/.profile
 ```
 
