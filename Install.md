@@ -227,7 +227,10 @@ PostgreSQLのユーザを追加します。以下の例では、ログイン中�
 
 ```bash
 # 必要に応じて -p オプションでパスワードを設定すること
-$ sudo su postgres -c 'createuser yourdbuser' # -p yourpassword 
+$ sudo su postgres -c 'createuser vagrant --interactive' # -p yourpassword
+Shall the new role be a superuser? (y/n) n
+Shall the new role be allowed to create databases? (y/n) y
+Shall the new role be allowed to create more new roles? (y/n) y
 ```
 
 必要に応じて、データベースの接続情報を編集します。
