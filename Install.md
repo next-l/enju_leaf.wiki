@@ -230,7 +230,7 @@ $ bundle install
 
 ### PostgreSQL
 
-PostgreSQLのユーザを追加します。以下の例では、ログイン中のユーザ名をyourdbuserとしています。
+PostgreSQLのユーザを追加します。以下の例では、ログイン中のユーザ名をvagrantとしています。
 
 ```bash
 # 必要に応じて -p オプションでパスワードを設定すること
