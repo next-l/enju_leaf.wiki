@@ -43,18 +43,25 @@
 
 Debianは8.2以降、Ubuntuは14.04以降を推奨します。
 
-Ubuntu 14.04の場合、新しいバージョンのRubyをインストールする設定を行います。
+DebianではRuby 2.1をインストールします。
 
 ```bash
-$ apt-get -y install software-properties-common
-$ add-apt-repository -y ppa:brightbox/ruby-ng
+$ sudo apt-get update
+$ sudo apt-get install ruby ruby-dev
+```
+
+Ubuntu 14.04ではRuby 2.2をインストールする設定を行います。
+
+```bash
+$ sudo apt-get update
+$ sudo apt-get -y install software-properties-common
+$ sudo add-apt-repository -y ppa:brightbox/ruby-ng
+$ sudo apt-get install ruby2.2 ruby2.2-dev
 ```
 
 必要なソフトウェアをインストールします。
 
 ```bash
-$ sudo apt-get update
-$ sudo apt-get install ruby ruby-dev
 $ sudo apt-get install memcached imagemagick libicu-dev \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install libsqlite3-dev #SQLite3を使用する場合
