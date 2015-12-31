@@ -227,7 +227,7 @@ PostgreSQLのユーザを追加します。以下の例では、ログイン中�
 
 ```bash
 # 必要に応じて -p オプションでパスワードを設定すること
-$ sudo su postgres -c createuser yourdbuser # -p yourpassword 
+$ sudo su postgres -c 'createuser yourdbuser' # -p yourpassword 
 ```
 
 必要に応じて、データベースの接続情報を編集します。
