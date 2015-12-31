@@ -246,6 +246,26 @@ Shall the new role be allowed to create more new roles? (y/n) y
 $ vi config/database.yml
 ```
 
+```yaml
+development:
+  <<: *default
+  database: enju12_development
+
+  # The specified database role being used to connect to postgres.
+  # To create additional roles in postgres see `$ createuser --help`.
+  # When left blank, postgres will use the default role. This is
+  # the same name as the operating system user that initialized the database.
+  username: vagrant # データベースの接続に使用するユーザ名に変更
+```
+
+```yaml
+production:
+  <<: *default
+  database: your_enju_production
+  username: vagrant # データベースの接続に使用するユーザ名に変更
+  password: <%= ENV['YOUR_ENJU_DATABASE_PASSWORD'] %>
+```
+
 データベースを作成します。
 
 ```bash
