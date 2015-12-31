@@ -179,6 +179,7 @@ Ruby 1.9.3以上がインストールされておらず、またお使いのOS�
 railsをインストールします。
 
 ```bash
+# 必要に応じてsudoを追加
 $ gem install rails
 ```
 
