@@ -50,6 +50,7 @@ deb http://ftp.jp.debian.org/debian wheezy-backports main
 必要なソフトウェアをインストールします。
 
 ```bash
+$ sudo apt-get update
 $ sudo apt-get install ruby ruby-dev
 $ sudo apt-get install memcached imagemagick libicu-dev \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
