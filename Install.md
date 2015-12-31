@@ -239,7 +239,7 @@ $ vi config/database.yml
 データベースを作成します。
 
 ```bash
-$ rake db:create:all
+$ bundle exec rake db:create:all
 ```
 
 ### MySQL
@@ -273,7 +273,7 @@ $ vi config/database.yml
 データベースを作成します。
 
 ```bash
-$ rake db:create:all
+$ bundle exec rake db:create:all
 ```
 
 ### SQLite
