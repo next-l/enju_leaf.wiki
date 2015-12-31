@@ -41,10 +41,13 @@
 
 ### Debian / Ubuntu
 
-Ubuntuは12.04以降を推奨します。Debian Wheezyを使用する場合、/etc/apt/sources.list に以下の行を追加してください。
+Debianは8.2以降、Ubuntuは14.04以降を推奨します。
 
-```
-deb http://ftp.jp.debian.org/debian wheezy-backports main
+Ubuntu 14.04の場合、新しいバージョンのRubyをインストールする設定を行います。
+
+```bash
+$ apt-get -y install software-properties-common
+$ add-apt-repository -y ppa:brightbox/ruby-ng
 ```
 
 必要なソフトウェアをインストールします。
