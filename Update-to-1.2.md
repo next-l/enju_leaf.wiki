@@ -128,6 +128,7 @@ Profile.include(EnjuCirculation::EnjuProfile)
 UserGroup.include(EnjuCirculation::EnjuUserGroup)
 Withdraw.include(EnjuCirculation::EnjuWithdraw)
 Item.include(EnjuLibrary::EnjuItem)
+Manifestation.include(EnjuSubject::EnjuManifestation)
 ```
 
 Solrの設定ファイルをバックアップします。
