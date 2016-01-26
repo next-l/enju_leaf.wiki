@@ -288,7 +288,6 @@ $ vi /etc/my.cnf # OSや環境によって場所は異なります
 default-character-set=utf8
 
 [mysqld]
-default-character-set=utf8
 character_set_server=utf8
 skip-character-set-client-handshake
 default-storage-engine = innodb
