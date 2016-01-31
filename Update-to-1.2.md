@@ -137,10 +137,12 @@ Solrの設定ファイルをバックアップします。
 $ mv solr solr_old
 ```
 
-依存ライブラリを更新します。
+依存ライブラリとデータベースを更新します。
 
 ```sh
 $ bundle update
+$ bundle exec rake railties:install:migrations
+$ bundle exec rake db:migrate RAILS_ENV=production
 ```
 
 CSSとJavaScriptのキャッシュファイルを更新します。
