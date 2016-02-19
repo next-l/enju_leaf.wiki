@@ -1,6 +1,6 @@
 # 仮想マシン
 
-Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 14.04 64bit)を配布しています。
+Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 14.04 64bit)を配布しています。 qemuイメージに変換して使えます。
 
 ## 用意するもの
 
