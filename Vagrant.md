@@ -19,6 +19,18 @@ $ cd enju_leaf_vm-1.1.0.rc20
 $ vagrant up
 ```
 
+### qemu-kvm virt-managerを使う場合
+
+イメージを変換します。
+```sh
+$ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
+```
+
+virt-managerを起動します。
+```sh
+$ virt-manager
+```
+
 ## Windowsの場合
 
 以下のWebページから、最新バージョンのzipファイルをダウンロードします。
