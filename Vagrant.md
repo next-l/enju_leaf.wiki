@@ -19,7 +19,7 @@ $ cd enju_leaf_vm-1.1.0.rc20
 $ vagrant up
 ```
 
-### qemu-kvm、virt-managerを使う場合
+### vagrantでなくqemu-kvm、virt-managerを使う場合
 
 イメージを変換します。
 ```sh
