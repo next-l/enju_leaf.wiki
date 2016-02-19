@@ -1,8 +1,8 @@
 #イメージの入手
-[[http://www.next-l.jp/?page=VM]]を参照してイメージを入手してください。
+[[http://www.next-l.jp/?page=VM]]を参照して.zipファイルを入手してください。
 
 #イメージの変換
-入手したイメージを展開します。
+入手した.zipファイルを展開します。
 ```sh
 $ unzip enju_leaf_1.1.0.virtualbox.zip
 ```
