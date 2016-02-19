@@ -2,11 +2,15 @@
 [[http://www.next-l.jp/?page=VM]]を参照してイメージを入手してください。
 
 #イメージの変換
+入手したイメージを展開します。
+```sh
+$ unzip enju_leaf_1.1.0.virtualbox.zip
+```
 イメージを変換します。
 ```sh
+$ cd enju_leaf_vm_default_1447225364001_72894
 $ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
 ```
-
 
 #仮想マシンの起動
 virt-managerを起動します。
