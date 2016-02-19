@@ -19,20 +19,7 @@ $ cd enju_leaf_vm-1.1.0.rc20
 $ vagrant up
 ```
 
-### vagrantでなくqemu-kvm、virt-managerを使う場合
 
-イメージを変換します。
-```sh
-$ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
-```
-virt-managerを起動します。
-```sh
-$ virt-manager
-```
-
-virt-managerのメニューから、新規に仮想ゲストを作成してください。
-
-インストールの方法は、「新規のディスクイメージをインポート」を選択し、イメージには先ほど変換したイメージを使用してください。
 
 ## Windowsの場合
 
