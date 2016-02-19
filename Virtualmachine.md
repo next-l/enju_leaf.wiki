@@ -5,6 +5,7 @@ Next-L Enju Leafインストール済みの仮想マシン(Ubuntu Server 14.04 6
 ## 用意するもの
 
 [[Vagrant]]をごらんください。
+[[qemu-kvm]]をごらんください。
 
 ## 使用方法
 
