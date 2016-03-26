@@ -26,7 +26,7 @@
 * Ruby
  * Ruby 1.9.3以上 （2.1系以上を推奨。1.8系では動作しません）
 * Ruby on Rails 3.2系/4.1系/4.2系 （4.1系以上を強く推奨）
-* Java SE 7
+* Java SE 7以上
 * PostgreSQL 9.0以上 (推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
 * [memcached](http://memcached.org/)
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
