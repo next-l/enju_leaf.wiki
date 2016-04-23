@@ -62,7 +62,7 @@ $ sudo apt-get install ruby2.2 ruby2.2-dev
 必要なソフトウェアをインストールします。
 
 ```bash
-$ sudo apt-get install memcached imagemagick libicu-dev unzip \
+$ sudo apt-get install memcached imagemagick libicu-dev zlib1g-dev unzip \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install libsqlite3-dev #SQLite3を使用する場合
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
