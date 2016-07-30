@@ -27,6 +27,12 @@ virt-managerのメニューから、新規に仮想ゲストを作成してく�
 ##CLI
 
 #仮想マシンの起動
+##GUI
+```sh
+# virt-manager
+```
+ゲスト"enju"を選択して「実行」すれば起動します。
+##CLI
 仮想ホスト名が"enju"の場合
 ```sh
 # virsh start enju
