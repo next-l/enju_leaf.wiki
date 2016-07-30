@@ -187,7 +187,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails
+$ gem install rails -v=4.2.7
 ```
 
 ## Enju Leaf本体のインストール
