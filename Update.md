@@ -19,7 +19,6 @@ gem 'dotenv-rails', '~> 2.0.2'
 ```sh
 $ cd /path/to/enju
 $ bundle update
-$ bundle exec rake assets:precompile
 ```
 
 ## 1.1.1から1.1.2へのアップデート手順
