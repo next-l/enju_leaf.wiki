@@ -17,7 +17,7 @@ $ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
 
 #仮想ゲストマシンの作成
 ##GUI
-virt-managerを起動します。
+virt-managerを起動します(root権限が必要な場合があります)。
 ```sh
 # virt-manager
 ```
