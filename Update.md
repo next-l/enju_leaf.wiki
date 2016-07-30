@@ -13,6 +13,18 @@ config/initializers/assets.rb に以下の行を追加してください。
 Rails.application.config.assets.precompile += %w( *.png *.gif )
 ```
 
+次に、以下のコマンドを実行してください。
+
+```sh
+$ bundle exec rake assets:precompile
+```
+
+Enjuを再起動してください。
+
+```sh
+$ sudo start enju_leaf
+```
+
 ## 1.1.0.rc18から1.1.1へのアップデート手順
 
 （念のため）Enjuを停止してください。
