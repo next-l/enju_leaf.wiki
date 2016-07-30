@@ -67,3 +67,9 @@ $ ssh vagrant@<仮想ゲストのIPアドレス>
 
 1. ホストにhttpdがインストールされているか確認、インストールされていない場合はhttpdをインストール
 2. 設定ファイルの変更
+  - ファイル: /etc/httpd/conf/httpd.conf
+  ```
+  ProxyPass / http://192.168.122.138/
+  ProxyPassReverse / http://192.168.122.138/
+  ```
+
