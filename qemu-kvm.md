@@ -1,7 +1,7 @@
 #イメージの入手
 [[http://www.next-l.jp/?page=VM]]を参照して.zipファイルを入手してください。
 ```sh
-wget http://www.next-l.jp/download/vm/enju_leaf_1.1.0.virtualbox.zip
+$ wget http://www.next-l.jp/download/vm/enju_leaf_1.1.0.virtualbox.zip
 ```
 
 #イメージの変換
@@ -29,5 +29,5 @@ virt-managerのメニューから、新規に仮想ゲストを作成してく�
 #仮想マシンの起動
 仮想ホスト名が"enju"の場合
 ```sh
-virsh start enju
+# virsh start enju
 ```
