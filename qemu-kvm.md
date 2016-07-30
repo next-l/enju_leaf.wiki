@@ -75,3 +75,7 @@ $ ssh vagrant@<仮想ゲストのIPアドレス>
   ProxyPassReverse / http://192.168.122.138/
   ```
 
+3. ホストのhttpdをリスタート
+4. enjuを起動
+
+ホストにアクセスすると、enjuのサービスが見える。
