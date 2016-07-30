@@ -3,7 +3,9 @@
 - Railsのアップデートについては、 [[UpgradingRails]] を参照してください。
 - 1.2系（開発中）へのアップデートについては、[[Update-to-1.2]]を参照してください。
 
-## updating to 1.1.2
+以下のうち、該当するバージョン間の手順をすべて実行してください。
+
+## 1.1.1から1.1.2へのアップデート手順
 
 config/initializers/assets.rb に以下の行を追加してください。
 
@@ -11,9 +13,7 @@ config/initializers/assets.rb に以下の行を追加してください。
 Rails.application.config.assets.precompile += %w( *.png *.gif )
 ```
 
-## updating to 1.1
-
-1.1.0.rc18以降から1.1系の最新版へのアップデートは、以下の手順で行います。
+## 1.1.0.rc18から1.1.1へのアップデート手順
 
 （念のため）Enjuを停止してください。
 
