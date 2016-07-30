@@ -5,6 +5,22 @@
 
 以下のうち、該当するバージョン間の手順をすべて実行してください。
 
+## 1.1.2から1.1.4へのアップデート手順
+
+Gemfileに以下の修正を行ってください。
+
+```ruby
+# , '~> 2.0.2'がなければ追加
+gem 'dotenv-rails', '~> 2.0.2'
+
+さらに以下のコマンドを実行した後、Enjuを再起動してください。
+
+```sh
+$ cd /path/to/enju
+$ bundle update
+$ bundle exec rake assets:precompile
+```
+
 ## 1.1.1から1.1.2へのアップデート手順
 
 config/initializers/assets.rb に以下の行を追加してください。
