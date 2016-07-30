@@ -22,7 +22,7 @@ $ bundle exec rake assets:precompile
 Enjuを再起動してください。
 
 ```sh
-$ sudo start enju_leaf
+$ sudo restart enju_leaf
 ```
 
 ## 1.1.0.rc18から1.1.1へのアップデート手順
