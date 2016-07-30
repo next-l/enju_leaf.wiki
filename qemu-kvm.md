@@ -15,7 +15,7 @@ $ cd enju_leaf_vm_default_1447225364001_72894
 $ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
 ```
 
-#仮想マシンの作成
+#仮想ゲストマシンの作成
 ##GUI
 virt-managerを起動します。
 ```sh
@@ -28,6 +28,9 @@ virt-managerのメニューから、
 
   1. 仮想マシン名の決定(仮にenju)
   2. 「既存のディスクイメージをインポート」を選択、変換したイメージを選択
+  3. 以降、メニューに従って必要な情報を入力
+
+3. 必要に応じて仮想ゲストにlogin、設定を行う
 
 仮想マシンが作成されれば、virt-managerは終了して構いません。
 ゲストを選択して「実行」すれば起動します。
