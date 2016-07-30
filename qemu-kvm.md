@@ -1,4 +1,4 @@
-ホストはredhat系を想定
+ホストはredhat系を想定しています。
 
 #イメージの入手
 [[http://www.next-l.jp/?page=VM]]を参照して.zipファイルを入手してください。
