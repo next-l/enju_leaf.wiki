@@ -19,7 +19,7 @@ $ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
 ##GUI
 virt-managerを起動します。
 ```sh
-$ virt-manager
+# virt-manager
 ```
 virt-managerのメニューから、新規に仮想ゲストを作成してください。(仮にホスト名をenjuとする)
 インストールの方法は、「新規のディスクイメージをインポート」を選択し、イメージには先ほど変換したイメージを使用してください。
