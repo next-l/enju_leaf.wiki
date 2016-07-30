@@ -24,7 +24,7 @@
 ### サーバ側
 
 * Ruby
- * Ruby 1.9.3以上 （2.1系以上を推奨。1.8系では動作しません）
+ * Ruby 2.0.0以上 （2.2系以上を推奨。1.8系では動作しません）
 * Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応は作業中）。
 * Java SE 7以上
 * PostgreSQL 9.0以上 (推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
