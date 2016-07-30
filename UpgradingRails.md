@@ -17,7 +17,7 @@ $ vi Gemfile
 
 ```ruby
 #gem 'rails', '3.2.22' # 変更前
-gem 'rails', '4.2.5' # 変更後
+gem 'rails', '4.2.7' # 変更後
 ```
 
 - 以下の行を削除します。
