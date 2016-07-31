@@ -27,7 +27,7 @@
  * Ruby 2.1以上 （2.2以上を強く推奨）
 * Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応はmasterブランチで作業中）。
 * Java SE / OpenJDK 7以上
-* PostgreSQL 9.0以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
+* PostgreSQL 9.1以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
 * Apache Solr 4.x 以上 (6.x系は未検証）
