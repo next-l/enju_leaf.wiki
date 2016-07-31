@@ -40,7 +40,7 @@
   * Mozilla Firefox
   * Safari
   * Opera
-  * Google Chrome)
+  * Google Chrome
 
 ## セットアップ / Setup
 
