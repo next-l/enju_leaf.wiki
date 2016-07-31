@@ -24,11 +24,10 @@
 ### サーバ側
 
 * Ruby
- * Ruby 2.0.0以上 （2.2系以上を推奨。1.8系では動作しません）
-* Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応は作業中）。
+ * Ruby 2.1以上 （2.2以上を強く推奨）
+* Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応はmasterブランチで作業中）。
 * Java SE 7以上
-* PostgreSQL 9.0以上 (推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
-* [memcached](http://memcached.org/)
+* PostgreSQL 9.0以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
 * Apache Solr 4.x 以上 (6.x系は未検証）
@@ -197,20 +196,20 @@ $ gem install rails -v=4.2.7
 
 ```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
-# SQLiteを使用する場合。
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 # PostgreSQLを使用する場合。
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 # MySQLを使用する場合。
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
+# SQLiteを使用する場合。
+$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
 
 # 開発中の1.2ブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
-# "sqlite3"の部分を使用するDBに応じて変更してください。
-$ rails new your_enju -m https://gist.githubusercontent.com/nabeta/6319160/raw -d sqlite3 --skip-bundle
+# "postgresql"の部分を使用するDBに応じて変更してください。
+$ rails new your_enju -m https://gist.githubusercontent.com/nabeta/6319160/raw -d postgresql --skip-bundle
 
 # 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
-# "sqlite3"の部分を使用するDBに応じて変更してください。
-$ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d sqlite3 --skip-bundle
+# "postgresql"の部分を使用するDBに応じて変更してください。
+$ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d postgresql --skip-bundle
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
