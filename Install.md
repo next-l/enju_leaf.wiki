@@ -34,7 +34,13 @@
 
 ### クライアント側
 
-* Internet Explorer 11 以上、または2014年以降にリリースされた Mozilla Firefox / Safari / Opera / Google Chrome
+* 2014年以降にリリースされた以下のWebブラウザ
+  * Internet Explorer 11
+  * Microsoft Edge
+  * Mozilla Firefox
+  * Safari
+  * Opera
+  * Google Chrome)
 
 ## セットアップ / Setup
 
