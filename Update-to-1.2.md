@@ -34,7 +34,6 @@ gem 'enju_ndl', '~> 0.2.0.beta.1'
 gem 'redis-rails'
 gem 'resque', require: 'resque/server'
 gem 'resque-scheduler', require: 'resque/scheduler/server'
-gem 'resque_mailer'
 
 # 以下の行を変更。変更前
 #gem 'sunspot_solr, '2.2.0' 
