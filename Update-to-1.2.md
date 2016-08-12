@@ -27,6 +27,7 @@ gem 'enju_leaf', '~> 1.2.0.beta.2'
 gem 'enju_manifestation_viewer', '~> 0.2.0.beta.2'
 gem 'enju_circulation', '~> 0.2.0.beta.2'
 gem 'enju_event', '~> 0.2.0.beta.2'
+gem 'enju_subject', '~> 0.2.0.beta.1'
 gem 'enju_ndl', '~> 0.2.0.beta.1'
 
 # 以下の行を追加
