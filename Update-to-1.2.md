@@ -69,6 +69,7 @@ app/controllers/application_controller.rb:
   include EnjuEvent::Controller
   include EnjuSubject::Controller
   include Pundit
+  before_action :set_paper_trail_whodunnit
   after_action :verify_authorized, unless: :devise_controller?
  
   # 以下の行を削除
