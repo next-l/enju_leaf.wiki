@@ -33,7 +33,6 @@ gem 'enju_ndl', '~> 0.2.0.beta.1'
 # 以下の行を追加
 gem 'redis-rails'
 gem 'resque', require: 'resque/server'
-gem 'resque-scheduler', require: 'resque/scheduler/server'
 
 # 以下の行を変更。変更前
 #gem 'sunspot_solr, '2.2.0' 
@@ -41,6 +40,13 @@ gem 'resque-scheduler', require: 'resque/scheduler/server'
 
 # 変更後
 gem 'sunspot_solr', '~> 2.2.5'
+```
+
+Rakefile:
+```ruby
+require 'resque/tasks'
+# 以下の行を削除
+# require 'resque/scheduler/tasks'
 ```
 
 app/models/user.rb:
