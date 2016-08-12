@@ -146,6 +146,26 @@ $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
 ```
 
+状態遷移の情報を更新します。
+
+```sh
+$ bundle exec rake statesman:backfill_most_recent[UserExportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[UserImportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[AgentImportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[ImportRequest] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[ResourceExportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[ResourceImportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[EventExportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[EventImportFile] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[Message] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[MessageRequest] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[ManifestationCheckoutStat] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[ManifestationReserveStat] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[UserCheckoutStat] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[UserReserveStat] RAILS_ENV=production
+$ bundle exec rake statesman:backfill_most_recent[Reserve] RAILS_ENV=production
+```
+
 CSSとJavaScriptのキャッシュファイルを更新します。
 
 ```sh
