@@ -23,15 +23,11 @@ gem 'rails', '4.2.5'
 
 # enju_*を読み込んでいる行（gem 'enju_leaf'などで始まる行）をすべて削除
 # かわりに以下の行を追加
-gem 'enju_leaf', '~> 1.2.0.beta.1', github: 'next-l/enju_leaf', branch: '1.2'
-gem 'enju_biblio', '~> 0.2.0.beta.1', github: 'next-l/enju_biblio', branch: '1.2'
-gem 'enju_library', '~> 0.2.0.beta.1', github: 'next-l/enju_library', branch: '1.2' 
-gem 'enju_manifestation_viewer', '~> 0.2.0.beta.1', github: 'next-l/enju_manifestation_viewer', branch: '1.2'
-gem 'enju_ndl', '~> 0.2.0.beta.1', github: 'next-l/enju_ndl', branch: '1.2'
-gem 'enju_circulation', '~> 0.2.0.beta.1', github: 'next-l/enju_circulation', branch: '1.2'
-gem 'enju_subject', '~> 0.2.0.beta.1', github: 'next-l/enju_subject', branch: '1.2' 
-gem 'enju_message', '~> 0.2.0.beta.1', github: 'next-l/enju_message', branch: '1.2' 
-gem 'enju_event', '~> 0.2.0.beta.1', github: 'next-l/enju_event', branch: '1.2'
+gem 'enju_leaf', '~> 1.2.0.beta.2'
+gem 'enju_manifestation_viewer', '~> 0.2.0.beta.2'
+gem 'enju_circulation', '~> 0.2.0.beta.1'
+gem 'enju_event', '~> 0.2.0.beta.1'
+gem 'enju_ndl', '~> 0.2.0.beta.1'
 
 # 以下の行を追加
 gem 'redis-rails'
@@ -44,8 +40,7 @@ gem 'resque_mailer'
 #gem 'exception_notification-rake'
 
 # 変更後
-gem 'sunspot_solr', '~> 2.2.2'
-gem 'exception_notification-rake', require: false
+gem 'sunspot_solr', '~> 2.2.5'
 ```
 
 app/models/user.rb:
@@ -68,9 +63,8 @@ app/models/user.rb:
 app/controllers/application_controller.rb:
 ```ruby
   # 以下の行を追加
-  include EnjuLeaf::Controller
-  include EnjuBiblio::Controller
   include EnjuLibrary::Controller
+  include EnjuBiblio::Controller
   include EnjuCirculation::Controller
   include EnjuEvent::Controller
   include EnjuSubject::Controller
@@ -116,7 +110,7 @@ config/routes.rb:
   end
 ```
 
-config/initializers/enju_leaf.rb を以下の内容で作成します。
+app/models/user.rb の末尾に以下の内容を追加します。
 
 ```ruby
 Accept.include(EnjuCirculation::EnjuAccept)
