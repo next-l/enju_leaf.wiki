@@ -58,23 +58,23 @@ require 'resque/tasks'
   app/models/user.rb:
   ```ruby  
 class User < ActiveRecord::Base
-  devise :database_authenticatable, #:registerable,
-    :recoverable, :rememberable, :trackable, #, :validatable
-    :lockable, :lock_strategy => :none, :unlock_strategy => :none
-  # 以下の行を削除
-  #enju_leaf_user_model
-  #enju_circulation_user_model
-  #enju_message_user_model
+    devise :database_authenticatable, #:registerable,
+      :recoverable, :rememberable, :trackable, #, :validatable
+      :lockable, :lock_strategy => :none, :unlock_strategy => :none
+    # 以下の行を削除
+    #enju_leaf_user_model
+    #enju_circulation_user_model
+    #enju_message_user_model
 
-  # 以下の行を追加
-  include EnjuLeaf::EnjuUser
-  include EnjuCirculation::EnjuUser
-  include EnjuMessage::EnjuUser
+    # 以下の行を追加
+    include EnjuLeaf::EnjuUser
+    include EnjuCirculation::EnjuUser
+    include EnjuMessage::EnjuUser
 
-  # 以下の行があれば変更
-  # enju_purchase_request_user_model # 変更前
-  include EnjuPurchaseRequest::EnjuUser # 変更後
-end
+    # 以下の行があれば変更
+    # enju_purchase_request_user_model # 変更前
+    include EnjuPurchaseRequest::EnjuUser # 変更後
+  end
 
 # 以下の行を追加
 Accept.include(EnjuCirculation::EnjuAccept)
