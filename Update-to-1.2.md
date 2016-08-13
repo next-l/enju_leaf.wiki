@@ -152,7 +152,7 @@ $ mv solr solr_old
 $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
-$ bundle exec rake enju_seed:upgrade RAILS_ENV=production
+$ bundle exec rake enju_library:upgrade RAILS_ENV=production
 $ bundle exec rake enju_biblio:upgrade RAILS_ENV=production
 $ bundle exec rake enju_event:upgrade RAILS_ENV=production
 $ bundle exec rake enju_message:upgrade RAILS_ENV=production
