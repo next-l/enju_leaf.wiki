@@ -67,13 +67,16 @@ class User < ActiveRecord::Base
     #enju_message_user_model
 
     # 以下の行を追加
-    include EnjuLeaf::EnjuUser
+    include EnjuSeed::EnjuUser
     include EnjuCirculation::EnjuUser
     include EnjuMessage::EnjuUser
 
     # 以下の行があれば変更
     # enju_purchase_request_user_model # 変更前
     include EnjuPurchaseRequest::EnjuUser # 変更後
+
+    # 以下の行があれば削除
+    # include EnjuLeaf::EnjuUser
   end
 
 # 以下の行を追加
@@ -91,16 +94,6 @@ Manifestation.include(EnjuSubject::EnjuManifestation)
 
   app/controllers/application_controller.rb:
   ```ruby
-  # 以下の行を追加
-  include EnjuLibrary::Controller
-  include EnjuBiblio::Controller
-  include EnjuCirculation::Controller
-  include EnjuEvent::Controller
-  include EnjuSubject::Controller
-  include Pundit
-  before_action :set_paper_trail_whodunnit
-  after_action :verify_authorized, unless: :devise_controller?
- 
   # 以下の行を削除
   # enju_leaf
   # enju_biblio
@@ -116,9 +109,22 @@ Manifestation.include(EnjuSubject::EnjuManifestation)
   #}
   #end
 
+  # 以下の行を追加
+  include EnjuLibrary::Controller
+  include EnjuBiblio::Controller
+  include EnjuCirculation::Controller
+  include EnjuEvent::Controller
+  include EnjuSubject::Controller
+  include Pundit
+  before_action :set_paper_trail_whodunnit
+  after_action :verify_authorized, unless: :devise_controller?
+ 
   # 以下の行があれば変更
   # enju_purchase_request # 変更前
   include EnjuPurchaseRequest::Controller # 変更後
+
+  # 以下の行があれば削除
+  # include EnjuLeaf::Controller
 ```
 
   config/application.rb:
