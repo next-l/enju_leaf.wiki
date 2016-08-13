@@ -39,6 +39,8 @@ gem 'enju_subject', '~> 0.2.0.beta.1'
 gem 'enju_ndl', '~> 0.2.0.beta.1'
 gem 'redis-rails'
 gem 'resque', require: 'resque/server'
+gem 'globalize'
+gem 'globalize-accessors'
 
 # 以下の行を変更。変更前
 gem 'sunspot_solr', '2.2.0' 
