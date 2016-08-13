@@ -1,20 +1,21 @@
 # 1.2系へのアップデート
 
 1.2系は現在開発中であり、以下の手順は変更されることがあります。
+以下はenju_leaf-1.2.0.beta3時点での手順です。
 
-Enjuを停止します。以下は仮想マシンでの停止方法です。
+1. Enjuを停止します。以下は仮想マシンでの停止方法です。
 
 ```sh
 $ sudo stop enju_leaf
 ```
 
-unzipコマンドがインストールされていない場合、インストールします。仮想マシンにはインストールされていないので、以下のコマンドでインストールします。これはsunspot_solrの動作に必要です。
+2. unzipコマンドがインストールされていない場合、インストールします。仮想マシンにはインストールされていないので、以下のコマンドでインストールします。これはsunspot_solrの動作に必要です。
 
 ```sh
 $ sudo apt-get install unzip
 ```
 
-以下のファイルを編集します。
+3. 以下のファイルを編集します。
 
 Gemfile:
 ```ruby
@@ -56,6 +57,10 @@ require 'resque/tasks'
 
 app/models/user.rb:
 ```ruby  
+class User < ActiveRecord::Base
+  devise :database_authenticatable, #:registerable,
+    :recoverable, :rememberable, :trackable, #, :validatable
+    :lockable, :lock_strategy => :none, :unlock_strategy => :none
   # 以下の行を削除
   #enju_leaf_user_model
   #enju_circulation_user_model
@@ -69,6 +74,19 @@ app/models/user.rb:
   # 以下の行があれば変更
   # enju_purchase_request_user_model # 変更前
   include EnjuPurchaseRequest::EnjuUser # 変更後
+end
+
+# 以下の行を追加
+Accept.include(EnjuCirculation::EnjuAccept)
+Basket.include(EnjuCirculation::EnjuBasket)
+CarrierType.include(EnjuCirculation::EnjuCarrierType)
+Manifestation.include(EnjuCirculation::EnjuManifestation)
+Item.include(EnjuCirculation::EnjuItem)
+Profile.include(EnjuCirculation::EnjuProfile)
+UserGroup.include(EnjuCirculation::EnjuUserGroup)
+Withdraw.include(EnjuCirculation::EnjuWithdraw)
+Item.include(EnjuLibrary::EnjuItem)
+Manifestation.include(EnjuSubject::EnjuManifestation)
 ```
 
 app/controllers/application_controller.rb:
@@ -122,68 +140,33 @@ config/routes.rb:
   end
 ```
 
-app/models/user.rb の末尾に以下の内容を追加します。
-
-```ruby
-Accept.include(EnjuCirculation::EnjuAccept)
-Basket.include(EnjuCirculation::EnjuBasket)
-CarrierType.include(EnjuCirculation::EnjuCarrierType)
-Manifestation.include(EnjuCirculation::EnjuManifestation)
-Item.include(EnjuCirculation::EnjuItem)
-Profile.include(EnjuCirculation::EnjuProfile)
-UserGroup.include(EnjuCirculation::EnjuUserGroup)
-Withdraw.include(EnjuCirculation::EnjuWithdraw)
-Item.include(EnjuLibrary::EnjuItem)
-Manifestation.include(EnjuSubject::EnjuManifestation)
-```
-
-Solrの設定ファイルをバックアップします。
+4. Solrの設定ファイルをバックアップします。
 
 ```sh
 $ mv solr solr_old
 ```
 
-依存ライブラリとデータベースを更新します。
+5. 依存ライブラリとデータベース、キャッシュファイルを更新します。
 
 ```sh
 $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
-```
-
-状態遷移の情報を更新します。
-
-```sh
-$ bundle exec rake statesman:backfill_most_recent[UserExportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[UserImportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[AgentImportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[ImportRequest] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[ResourceExportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[ResourceImportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[EventExportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[EventImportFile] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[Message] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[MessageRequest] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[ManifestationCheckoutStat] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[ManifestationReserveStat] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[UserCheckoutStat] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[UserReserveStat] RAILS_ENV=production
-$ bundle exec rake statesman:backfill_most_recent[Reserve] RAILS_ENV=production
-```
-
-CSSとJavaScriptのキャッシュファイルを更新します。
-
-```sh
+$ bundle exec rake enju_seed:upgrade RAILS_ENV=production
+$ bundle exec rake enju_biblio:upgrade RAILS_ENV=production
+$ bundle exec rake enju_event:upgrade RAILS_ENV=production
+$ bundle exec rake enju_message:upgrade RAILS_ENV=production
+$ bundle exec rake enju_circulation:upgrade RAILS_ENV=production
 $ bundle exec rake assets:precompile
 ```
 
-Enjuを起動します。以下は仮想マシンでの起動方法です。
+6. Enjuを起動します。以下は仮想マシンでの起動方法です。
 
 ```sh
 $ sudo start enju_leaf
 ```
 
-Solrのインデックスを再作成します。
+7. Solrのインデックスを再作成します。
 
 ```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
