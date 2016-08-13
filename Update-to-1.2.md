@@ -57,10 +57,10 @@ require 'resque/tasks'
 
   app/models/user.rb:
   ```ruby  
-class User < ActiveRecord::Base
-    devise :database_authenticatable, #:registerable,
-      :recoverable, :rememberable, :trackable, #, :validatable
-      :lockable, :lock_strategy => :none, :unlock_strategy => :none
+class User < ActiveRecord::Base  
+  devise :database_authenticatable, #:registerable,
+    :recoverable, :rememberable, :trackable, #, :validatable
+    :lockable, :lock_strategy => :none, :unlock_strategy => :none
     # 以下の行を削除
     #enju_leaf_user_model
     #enju_circulation_user_model
