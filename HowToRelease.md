@@ -16,22 +16,22 @@ $ rake release
 
 - enju_leaf
   - enju_seed
-    - enju_library
-      - enju_message
-        - enju_event
-          - enju_circulation
-            - enju_inter_library_loan
-      - enju_biblio
-        - enju_subject
-          - enju_ndl
-          - enju_nii
-          - enju_loc
-        - enju_manifestation_viewer
-        - enju_grid
-        - enju_inventory
-        - enju_oai
-        - enju_bookmark
-          - enju_question
-          - enju_purchase_request
-        - enju_search_log
-      - enju_news
+  - enju_library
+    - enju_message
+      - enju_event
+        - enju_circulation
+          - enju_inter_library_loan
+    - enju_biblio
+      - enju_subject
+        - enju_ndl
+        - enju_nii
+        - enju_loc
+      - enju_manifestation_viewer
+      - enju_grid
+      - enju_inventory
+      - enju_oai
+      - enju_bookmark
+        - enju_question
+        - enju_purchase_request
+      - enju_search_log
+    - enju_news
