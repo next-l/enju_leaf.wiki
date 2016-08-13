@@ -1,7 +1,8 @@
 # 1.2系へのアップデート
 
-1.2系は現在開発中であり、以下の手順は変更されることがあります。
-以下はenju_leaf-1.2.0.beta3時点での手順です。
+1.2系は現在開発中であり、以下の手順は変更されることがあります。以下はenju_leaf-1.2.0.beta3時点での手順です。
+
+enju_leaf-1.0以前からアップデートする場合は、enju_leaf-1.1.4にアップデートしてから実行してください。
 
 1. Enjuを停止します。以下は仮想マシンでの停止方法です。
 
@@ -161,11 +162,7 @@ $ mv solr solr_old
 $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
-$ bundle exec rake enju_library:upgrade RAILS_ENV=production
-$ bundle exec rake enju_biblio:upgrade RAILS_ENV=production
-$ bundle exec rake enju_event:upgrade RAILS_ENV=production
-$ bundle exec rake enju_message:upgrade RAILS_ENV=production
-$ bundle exec rake enju_circulation:upgrade RAILS_ENV=production
+$ bundle exec rake enju_leaf:upgrade RAILS_ENV=production
 $ bundle exec rake assets:precompile
 ```
 
