@@ -129,6 +129,7 @@ Manifestation.include(EnjuSubject::EnjuManifestation)
 
   config/application.rb:
   ```ruby
+    config.active_record.raise_in_transactional_callbacks = true  
     # 以下の1行を追加
     config.active_job.queue_adapter = :resque
 
