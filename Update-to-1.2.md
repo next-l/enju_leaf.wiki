@@ -21,16 +21,21 @@ Gemfile:
 # rails 4.2以上を指定。 rails 5.0は未対応
 gem 'rails', '~> 4.2.7'
 
-# enju_*を読み込んでいる行（gem 'enju_leaf'などで始まる行）をすべて削除
-# かわりに以下の行を追加
+# 以下の行を削除
+# ほかにもenju_*を読み込んでいる行（gem 'enju_leaf'などで始まる行）をすべて削除
+# gem 'enju_leaf', '~> 1.1.4'
+# gem 'enju_flower', '~> 0.1.2'
+# gem 'enju_ndl', '~> 0.1.0'
+# gem 'enju_circulation', '~> 0.1.0'
+# gem 'enju_subject', '~> 0.1.0'
+
+# 以下の行を追加
 gem 'enju_leaf', '~> 1.2.0.beta.2'
 gem 'enju_manifestation_viewer', '~> 0.2.0.beta.2'
 gem 'enju_circulation', '~> 0.2.0.beta.2'
 gem 'enju_event', '~> 0.2.0.beta.2'
 gem 'enju_subject', '~> 0.2.0.beta.1'
 gem 'enju_ndl', '~> 0.2.0.beta.1'
-
-# 以下の行を追加
 gem 'redis-rails'
 gem 'resque', require: 'resque/server'
 
@@ -50,16 +55,16 @@ require 'resque/tasks'
 ```
 
 app/models/user.rb:
-```ruby
-  # 以下の行を追加
-  include EnjuLeaf::EnjuUser
-  include EnjuCirculation::EnjuUser
-  include EnjuMessage::EnjuUser
-  
+```ruby  
   # 以下の行を削除
   #enju_leaf_user_model
   #enju_circulation_user_model
   #enju_message_user_model
+
+  # 以下の行を追加
+  include EnjuLeaf::EnjuUser
+  include EnjuCirculation::EnjuUser
+  include EnjuMessage::EnjuUser
 
   # 以下の行があれば変更
   # enju_purchase_request_user_model # 変更前
