@@ -5,20 +5,20 @@
 
 1. Enjuを停止します。以下は仮想マシンでの停止方法です。
 
-```sh
+  ```sh
 $ sudo stop enju_leaf
 ```
 
 2. unzipコマンドがインストールされていない場合、インストールします。仮想マシンにはインストールされていないので、以下のコマンドでインストールします。これはsunspot_solrの動作に必要です。
 
-```sh
+  ```sh
 $ sudo apt-get install unzip
 ```
 
 3. 以下のファイルを編集します。
 
-Gemfile:
-```ruby
+  Gemfile:
+  ```ruby
 # rails 4.2以上を指定。 rails 5.0は未対応
 gem 'rails', '~> 4.2.7'
 
@@ -48,15 +48,15 @@ gem 'resque', require: 'resque/server'
 gem 'sunspot_solr', '~> 2.2.5'
 ```
 
-Rakefile:
-```ruby
+  Rakefile:
+  ```ruby
 require 'resque/tasks'
 # 以下の行を削除
 # require 'resque/scheduler/tasks'
 ```
 
-app/models/user.rb:
-```ruby  
+  app/models/user.rb:
+  ```ruby  
 class User < ActiveRecord::Base
   devise :database_authenticatable, #:registerable,
     :recoverable, :rememberable, :trackable, #, :validatable
@@ -89,8 +89,8 @@ Item.include(EnjuLibrary::EnjuItem)
 Manifestation.include(EnjuSubject::EnjuManifestation)
 ```
 
-app/controllers/application_controller.rb:
-```ruby
+  app/controllers/application_controller.rb:
+  ```ruby
   # 以下の行を追加
   include EnjuLibrary::Controller
   include EnjuBiblio::Controller
@@ -121,8 +121,8 @@ app/controllers/application_controller.rb:
   include EnjuPurchaseRequest::Controller # 変更後
 ```
 
-config/application.rb:
-```ruby
+  config/application.rb:
+  ```ruby
     # 以下の1行を追加
     config.active_job.queue_adapter = :resque
 
@@ -130,8 +130,8 @@ config/application.rb:
 end
 ```
 
-config/routes.rb:
-```ruby
+  config/routes.rb:
+  ```ruby
   devise_for :users, skip: [:registration]
   
   # 以下の3行を追加
@@ -142,13 +142,13 @@ config/routes.rb:
 
 4. Solrの設定ファイルをバックアップします。
 
-```sh
+  ```sh
 $ mv solr solr_old
 ```
 
 5. 依存ライブラリとデータベース、キャッシュファイルを更新します。
 
-```sh
+  ```sh
 $ bundle update
 $ bundle exec rake railties:install:migrations
 $ bundle exec rake db:migrate RAILS_ENV=production
@@ -162,12 +162,12 @@ $ bundle exec rake assets:precompile
 
 6. Enjuを起動します。以下は仮想マシンでの起動方法です。
 
-```sh
+  ```sh
 $ sudo start enju_leaf
 ```
 
 7. Solrのインデックスを再作成します。
 
-```sh
+  ```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
 ```
