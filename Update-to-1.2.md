@@ -45,10 +45,12 @@ gem 'globalize'
 gem 'globalize-accessors'
 
 # 以下の行を変更。変更前
+gem 'turbolinks'
 gem 'sunspot_solr', '2.2.0' 
 gem 'exception_notification-rake'
 
 # 変更後
+gem 'turbolinks', '~> 2.5'
 gem 'sunspot_solr', '~> 2.2.5'
 ```
 
