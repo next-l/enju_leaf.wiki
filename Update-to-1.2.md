@@ -39,10 +39,10 @@ gem 'enju_event', '~> 0.2.0.beta.2'
 gem 'enju_subject', '~> 0.2.0.beta.3'
 gem 'enju_ndl', '~> 0.2.0.beta.2'
 gem 'statesman', '~> 1.3'
-gem 'redis-rails'
-gem 'resque', require: 'resque/server'
 gem 'globalize', '~> 5.0.1'
 gem 'globalize-accessors'
+gem 'redis-rails'
+gem 'resque', require: 'resque/server'
 
 # 以下の行を変更。変更前
 gem 'turbolinks'
