@@ -175,13 +175,14 @@ $ gem install rails -v=4.2.7
   ```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
 # "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
-$ rails new your_enju -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt -d postgresql --skip-bundle
+$ rails _4.2.7.1_ new your_enju -d postgresql --skip-bundle \
+ -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt 
 ```
 
 - 1.1系:
   ```bash
 # "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+$ rails _4.2.7.1_ new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
 - masterブランチ（開発用）:
