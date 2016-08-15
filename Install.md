@@ -141,11 +141,11 @@ $ sudo yum install sqlite-devel
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
-# 以下はOSX 10.10, Xcode 6.0.1での例です
+# 以下はOSX 10.10, Xcode 6.0.1での例です。Rubyのバージョン(2.3.1)は適宜最新版に変更してください
 $ brew install rbenv ruby-build memcached imagemagick node redis
 $ brew install openssl readline icu4c
-$ rbenv install 2.2.4
-$ rbenv global 2.2.4
+$ rbenv install 2.3.1
+$ rbenv global 2.3.1
 $ source ~/.profile
 ```
 
