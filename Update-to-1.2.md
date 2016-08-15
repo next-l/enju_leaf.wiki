@@ -152,6 +152,10 @@ end
   end
 ```
 
+  config/initializers/enju_leaf.rb:
+
+  もし存在すれば削除します。
+
 4. Solrの設定ファイルをバックアップします。
 
   ```sh
