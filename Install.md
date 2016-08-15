@@ -149,6 +149,11 @@ $ brew install postgresql
 $ initdb /usr/local/var/postgres
 ```
 
+  以下のコマンドでPostgreSQLを起動します。
+  ```bash
+$ postgres -D /usr/local/var/postgres & # PostgreSQLを起動
+```
+
 - MySQLを使用する場合:
   ```bash
 $ brew install mysql
@@ -156,17 +161,14 @@ $ unset TMPDIR
 $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
 ```
 
+  以下のコマンドでMySQLを起動します。
+  ```bash
+$ mysql.server start # MySQLを起動
+```
+
 - SQLite3を使用する場合:
 
   特に設定の必要はありません。
-
-memcached, redis-server, PosergreSQL（もしくはMySQL）を起動します。
-
-```bash
-$ redis-server &
-$ postgres -D /usr/local/var/postgres & # PostgreSQLの場合
-$ mysql.server start # MySQLの場合
-```
 
 ***
 
@@ -335,7 +337,6 @@ $ bundle exec whenever --update-crontab
 your_enjuディレクトリにあるProcfileを編集します。
 
 ```text
-memcached: memcached # すでにmemcachedが自動起動している場合はコメントアウト
 redis: redis-server # すでにredis-serverが自動起動している場合はコメントアウト
 solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト
 resque: bundle exec rake environment resque:work QUEUE=enju_leaf TERM_CHILD=1
