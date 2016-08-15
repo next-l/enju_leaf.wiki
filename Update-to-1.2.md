@@ -20,8 +20,8 @@ $ sudo apt-get install unzip
 
   Gemfile:
   ```ruby
-# rails 4.2以上を指定。 rails 5.0は未対応
-gem 'rails', '~> 4.2.7'
+# rails 4.2.7.1以上を指定。 rails 5.0は未対応
+gem 'rails', '~> 4.2.7.1'
 
 # 以下の行を削除
 # ほかにもenju_*を読み込んでいる行（gem 'enju_leaf'などで始まる行）をすべて削除
