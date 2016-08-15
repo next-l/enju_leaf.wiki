@@ -67,7 +67,7 @@ $ sudo apt-get install ruby2.2 ruby2.2-dev
 必要なソフトウェアをインストールします。
 
 ```bash
-$ sudo apt-get install memcached imagemagick libicu-dev zlib1g-dev unzip \
+$ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install libsqlite3-dev #SQLite3を使用する場合
 $ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
@@ -79,9 +79,8 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ```bash
 $ sudo rpm -ivh http://download-i2.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-2.noarch.rpm
 $ sudo yum install ruby-devel java-1.7.0-openjdk-headless ImageMagick \
- memcached nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel \
+ nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel \
  redis make tar patch
-$ sudo systemctl start memcached.service
 $ sudo systemctl start redis.service
 ```
 
@@ -106,7 +105,7 @@ $ sudo yum install sqlite-devel
 ### Fedora
 
 ```bash
-$ sudo yum install ruby git patch memcached ImageMagick java-1.7.0-openjdk \
+$ sudo yum install ruby git patch ImageMagick java-1.7.0-openjdk \
  curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis nodejs libicu-devel
 ```
 
@@ -136,7 +135,7 @@ $ sudo yum install sqlite-devel
 
 ```bash
 # 以下はOSX 10.10, Xcode 6.0.1での例です。Rubyのバージョン(2.3.1)は適宜最新版に変更してください
-$ brew install rbenv ruby-build memcached imagemagick node redis
+$ brew install rbenv ruby-build imagemagick node redis
 $ brew install openssl readline icu4c
 $ rbenv install 2.3.1
 $ rbenv global 2.3.1
@@ -164,7 +163,6 @@ $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" 
 memcached, redis-server, PosergreSQL（もしくはMySQL）を起動します。
 
 ```bash
-$ memcached &
 $ redis-server &
 $ postgres -D /usr/local/var/postgres & # PostgreSQLの場合
 $ mysql.server start # MySQLの場合
