@@ -85,24 +85,21 @@ $ sudo systemctl start memcached.service
 $ sudo systemctl start redis.service
 ```
 
-PostgreSQLを使用する場合:
-
-```bash
+- PostgreSQLを使用する場合:
+  ```bash
 $ sudo yum install postgresql-server postgresql-devel
 $ sudo postgresql-setup initdb
 $ sudo systemctl start postgresql
 ```
 
-MySQLを使用する場合:
-
-```bash
+- MySQLを使用する場合:
+  ```bash
 $ sudo yum install mysql-server mariadb-devel
 $ sudo systemctl start mariadb
 ```
 
-SQLiteを使用する場合:
-
-```bash
+- SQLiteを使用する場合:
+  ```bash
 $ sudo yum install sqlite-devel
 ```
 
@@ -113,26 +110,23 @@ $ sudo yum install ruby git patch memcached ImageMagick java-1.7.0-openjdk \
  curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis nodejs libicu-devel
 ```
 
-PostgreSQLを使用する場合:
-
-```bash
+- PostgreSQLを使用する場合:
+  ```bash
 $ sudo yum install postgresql-server postgresql-devel
 $ sudo service postgresql initdb
 $ sudo chkconfig postgresql on
 $ sudo service postgresql start
 ```
 
-MySQLを使用する場合:
-
-```bash
+- MySQLを使用する場合:
+  ```bash
 $ sudo yum install mysql-server mysql-devel
 $ sudo chkconfig mysqld on
 $ sudo service mysqld start
 ```
 
-SQLiteを使用する場合:
-
-```bash
+- SQLiteを使用する場合:
+  ```bash
 $ sudo yum install sqlite-devel
 ```
 
@@ -149,20 +143,23 @@ $ rbenv global 2.3.1
 $ source ~/.profile
 ```
 
-PostgreSQLを使用する場合:
+- PostgreSQLを使用する場合:
 
-```bash
+  ```bash
 $ brew install postgresql
 $ initdb /usr/local/var/postgres
 ```
 
-MySQLを使用する場合:
-
-```bash
+- MySQLを使用する場合:
+  ```bash
 $ brew install mysql
 $ unset TMPDIR
 $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
 ```
+
+- SQLite3を使用する場合:
+
+  特に設定の必要はありません。
 
 memcached, redis-server, PosergreSQL（もしくはMySQL）を起動します。
 
@@ -200,21 +197,21 @@ $ gem install rails -v=4.2.7
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
 以下の例ではPostgreSQLを使用しています。
 
-1.2系:
+- 1.2系:
+  ```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
 # "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails new your_enju -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt -d postgresql --skip-bundle
+```
 
-1.1系:
-
-```bash
+- 1.1系:
+  ```bash
 # "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
-masterブランチ（開発用）:
-
-```
+- masterブランチ（開発用）:
+  ```
 $ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d postgresql --skip-bundle
 ```
 
