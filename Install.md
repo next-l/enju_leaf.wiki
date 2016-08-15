@@ -181,10 +181,10 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-darwin14]
+ruby 2.3.1p112 (2016-04-26 revision 54768) [x86_64-darwin15]
 ```
 
-Ruby 1.9.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
+Ruby 2.1以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
 
 ## Railsのインストール
 
@@ -198,23 +198,23 @@ $ gem install rails -v=4.2.7
 ## Enju Leaf本体のインストール
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
-以下の例ではSQLiteを使用しています。
+以下の例ではPostgreSQLを使用しています。
+
+1.2系:
+# "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
+# "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
+$ rails new your_enju -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt -d postgresql --skip-bundle
+
+1.1系:
 
 ```bash
-# "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
-# PostgreSQLを使用する場合。
+# "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
-# MySQLを使用する場合。
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d mysql --skip-bundle
-# SQLiteを使用する場合。
-$ rails new your_enju -m https://gist.github.com/5357321.txt -d sqlite3 --skip-bundle
+```
 
-# 開発中の1.2ブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
-# "postgresql"の部分を使用するDBに応じて変更してください。
-$ rails new your_enju -m https://gist.githubusercontent.com/nabeta/6319160/raw -d postgresql --skip-bundle
+masterブランチ（開発用）:
 
-# 開発中のmasterブランチを使用する場合、アプリケーションテンプレートファイルが異なります。
-# "postgresql"の部分を使用するDBに応じて変更してください。
+```
 $ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d postgresql --skip-bundle
 ```
 
