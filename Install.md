@@ -102,33 +102,6 @@ $ sudo systemctl start mariadb
 $ sudo yum install sqlite-devel
 ```
 
-### Fedora
-
-```bash
-$ sudo yum install ruby git patch ImageMagick java-1.7.0-openjdk \
- curl-devel openssl-devel ruby-devel gcc-c++ libxslt-devel redis nodejs libicu-devel
-```
-
-- PostgreSQLを使用する場合:
-  ```bash
-$ sudo yum install postgresql-server postgresql-devel
-$ sudo service postgresql initdb
-$ sudo chkconfig postgresql on
-$ sudo service postgresql start
-```
-
-- MySQLを使用する場合:
-  ```bash
-$ sudo yum install mysql-server mysql-devel
-$ sudo chkconfig mysqld on
-$ sudo service mysqld start
-```
-
-- SQLiteを使用する場合:
-  ```bash
-$ sudo yum install sqlite-devel
-```
-
 ### MacOSX
 
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
