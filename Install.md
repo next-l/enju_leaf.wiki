@@ -78,11 +78,15 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ### CentOS
 
 ```bash
-$ sudo yum install epel-release
-$ sudo yum install ruby-devel java-1.7.0-openjdk-headless ImageMagick \
- nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel \
- redis make tar patch
-$ sudo systemctl start redis.service
+$ sudo yum install epel-release centos-release-scl
+$ sudo yum install rh-ruby23-ruby-devel 
+$ sudo yum install java-1.7.0-openjdk-headless ImageMagick \
+ nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
+ unzip make tar patch
+```
+
+```bash
+scl enable rh-ruby23 bash
 ```
 
 - PostgreSQLを使用する場合:
@@ -163,7 +167,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails -v=4.2.7
+$ gem install rails -v=4.2.7.1
 ```
 
 ## Enju Leaf本体のインストール
