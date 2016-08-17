@@ -47,7 +47,7 @@
 
 ### Debian / Ubuntu
 
-Debianは8.2以降、Ubuntuは14.04以降、CentOSは6.8以降/7.2以降を推奨します。
+Debianは8.2以降、Ubuntuは14.04以降を推奨します。
 
 DebianではRuby 2.1をインストールします。
 
@@ -76,6 +76,8 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ```
 
 ### CentOS
+
+CentOSは6.8以降、もしくは7.2以降を推奨します。
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
