@@ -78,7 +78,7 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 ### CentOS
 
 ```bash
-$ sudo rpm -ivh http://download-i2.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-2.noarch.rpm
+$ sudo yum install epel-release
 $ sudo yum install ruby-devel java-1.7.0-openjdk-headless ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel \
  redis make tar patch
