@@ -47,7 +47,7 @@
 
 ### Debian / Ubuntu
 
-Debianは8.2以降、Ubuntuは14.04以降を推奨します。
+Debianは8.2以降、Ubuntuは14.04以降、CentOSは6.8以降/7.2以降を推奨します。
 
 DebianではRuby 2.1をインストールします。
 
@@ -79,19 +79,19 @@ $ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
-$ sudo yum install rh-ruby23-ruby-devel 
-$ sudo yum install java-1.7.0-openjdk-headless ImageMagick \
+$ sudo yum install rh-ruby22-ruby-devel
+$ sudo yum install java-1.7.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
 ```
 
-Ruby 2.3を使用する設定を行います。
-/etc/profile.d/enableruby23.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
+Ruby 2.2を使用する設定を行います。
+/etc/profile.d/enableruby22.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
 
 ```bash
 #!/bin/bash
-source /opt/rh/rh-ruby23/enable
-export X_SCLS="`scl enable rh-ruby23 'echo $X_SCLS'`"
+source /opt/rh/rh-ruby22/enable
+export X_SCLS="`scl enable rh-ruby22 'echo $X_SCLS'`"
 ```
 
 - PostgreSQLを使用する場合:
