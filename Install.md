@@ -85,8 +85,13 @@ $ sudo yum install java-1.7.0-openjdk-headless ImageMagick \
  unzip make tar patch
 ```
 
+Ruby 2.3を使用する設定を行います。
+/etc/profile.d/enableruby23.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
+
 ```bash
-scl enable rh-ruby23 bash
+#!/bin/bash
+source /opt/rh/rh-ruby23/enable
+export X_SCLS="`scl enable rh-ruby23 'echo $X_SCLS'`"
 ```
 
 - PostgreSQLを使用する場合:
