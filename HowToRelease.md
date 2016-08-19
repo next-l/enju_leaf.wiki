@@ -12,27 +12,27 @@ $ vi lib/enju_leaf/version.rb
 $ rake build
 $ rake release
 </pre>
-5. 以上の作業をモジュールごとに繰り返します。モジュールの依存関係は以下のとおりで、下位のモジュールからリリースを行います。
+5. 以上の作業をモジュールごとに繰り返します。モジュールの依存関係は以下のとおりで、下位のモジュールからリリースを行います。  
 
-- enju_seed
-  - enju_library
-    - enju_message
-      - enju_event
-        - enju_circulation
-          - enju_inter_library_loan
-    - enju_biblio
-      - enju_subject
-        - enju_ndl
-        - enju_nii
-        - enju_loc
-      - enju_manifestation_viewer
-      - enju_grid
-      - enju_inventory
-      - enju_oai
-      - enju_bookmark
-        - enju_question
-        - enju_purchase_request
-      - enju_search_log
-    - enju_news
+  - enju_seed
+    - enju_library
+      - enju_message
+        - enju_event
+          - enju_circulation
+            - enju_inter_library_loan
+      - enju_biblio
+        - enju_subject
+          - enju_ndl
+          - enju_nii
+          - enju_loc
+        - enju_manifestation_viewer
+        - enju_grid
+        - enju_inventory
+        - enju_oai
+        - enju_bookmark
+          - enju_question
+          - enju_purchase_request
+        - enju_search_log
+      - enju_news
 
 6. 各モジュールのリリースが完了し、テストが通っていることをTravis CIで確認したら、4の手順でenju_leafをリリースします。
