@@ -1,6 +1,6 @@
 # リリース手順
 
-1. GemfileにgithubのURLを指定したモジュールが含まれていないことを確認します。
+1. 各モジュールのGemfileやAppraisalファイルに、githubのURLを指定したモジュールが含まれていないことを確認します。
 2. バージョン番号を上げ、githubにcommitします。    
 <pre>
 $ cd enju_leaf
@@ -14,8 +14,7 @@ $ rake release
 </pre>
 5. 以上の作業をモジュールごとに繰り返します。モジュールの依存関係は以下のとおりで、下位のモジュールからリリースを行います。
 
-- enju_leaf
-  - enju_seed
+- enju_seed
   - enju_library
     - enju_message
       - enju_event
@@ -35,3 +34,5 @@ $ rake release
         - enju_purchase_request
       - enju_search_log
     - enju_news
+
+6. 各モジュールのリリースが完了し、テストが通っていることをTravis CIで確認したら、4の手順でenju_leafをリリースします。
