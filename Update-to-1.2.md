@@ -154,7 +154,7 @@ end
 
   Procfile:
 
-```
+  ```
 # 変更前
 # resque: bundle exec rake environment resque:work QUEUE=enju_leaf TERM_CHILD=1
 # 変更後。mailersを追加
