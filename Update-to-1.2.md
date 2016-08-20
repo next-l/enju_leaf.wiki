@@ -152,6 +152,15 @@ end
   end
 ```
 
+  Procfile:
+
+```
+# 変更前
+# resque: bundle exec rake environment resque:work QUEUE=enju_leaf TERM_CHILD=1
+# 変更後。mailersを追加
+resque: bundle exec rake environment resque:work QUEUE=enju_leaf,mailers TERM_CHILD=1
+```
+
   config/initializers/enju_leaf.rb:
 
   もし存在すれば削除します。
@@ -172,7 +181,13 @@ $ bundle exec rake enju_leaf:upgrade RAILS_ENV=production
 $ bundle exec rake assets:precompile
 ```
 
-6. Enjuを起動します。以下は仮想マシンでの起動方法です。
+6. 起動スクリプトを修正します。以下は仮想マシン(Ubuntu 14.04)での例です。"-u"オプションは、Enjuを実行するユーザのユーザ名に変更してください。
+
+  ```sh
+$ sudo foreman export upstart -a enju_leaf -u vagrant /etc/init/
+```
+
+7. Enjuを起動します。以下は仮想マシンでの起動方法です。
 
   ```sh
 $ sudo start enju_leaf
