@@ -46,6 +46,12 @@ solr/configsets/sunspot/conf/solrconfig.xml に以下の行を追加します。
 </config>
 ```
 
+Enju側で環境変数 ENJU_EXTRACT_TEXT に「true」を設定します。
+
+```
+$ echo ENJU_EXTRACT_TEXT=true >> ~/enju/.env
+```
+
 enju_leafとSolrを再起動します。
 
 動作確認を行います。ここではproduction環境を例とし、テキストを抽出するファイルをexample.pdfとします。
