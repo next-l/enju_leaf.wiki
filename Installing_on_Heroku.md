@@ -56,7 +56,7 @@ $ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
 ```bash
 # ここからAmazon EC2のサーバでの作業
 $ sudo yum install tomcat7
-$ wget http://ftp.riken.jp/net/apache/lucene/solr/4.10.4/solr-4.10.4.tgz
+$ wget https://archive.apache.org/dist/lucene/solr/4.10.4/solr-4.10.4.tgz
 $ tar zxvf solr-4.10.4.tgz
 $ sudo cp solr-4.10.4/example/webapps/solr.war /usr/share/tomcat7/webapps/
 $ sudo cp -a solr-4.10.4/example/lib/ext/*  /usr/share/tomcat7/lib/
