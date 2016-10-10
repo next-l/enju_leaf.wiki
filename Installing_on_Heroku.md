@@ -114,6 +114,7 @@ Herokuでcharlock_holmesを使用するための設定を行います。
 
 ```bash
 $ heroku buildpacks:add --index 1 https://github.com/heroku/heroku-buildpack-apt
+$ heroku buildpacks:add --index 2 heroku/ruby
 ```
 
 Aptfileを以下の内容で作成します。
