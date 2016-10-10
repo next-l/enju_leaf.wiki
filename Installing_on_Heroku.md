@@ -113,7 +113,18 @@ $ heroku addons:create heroku-redis:hobby-dev
 Herokuでcharlock_holmesを使用するための設定を行います。
 
 ```bash
-$ heroku config:set BUILDPACK_URL=https://github.com/HireFrederick/heroku-buildpack-ruby.git
+$ heroku buildpacks:add --index 1 https://github.com/heroku/heroku-buildpack-apt
+```
+
+Aptfileを以下の内容で作成します。
+
+```sh
+$ vi Aptfile
+```
+
+```
+libicu52
+libicu-dev
 ```
 
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
