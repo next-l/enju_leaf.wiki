@@ -24,6 +24,18 @@ $ vi lib/enju_leaf/version.rb
 $ rake build
 $ rake release
 </pre>
+なお、``rake build``実行時に作成されるパッケージファイルにはテスト時の一時ファイルやSolrインデックス等が含まれてしまうことがあるので、それらが含まれていないことを確認しておくこと（tarコマンドで中身を確認すること）。
+また、``rake release``時に、rubygems.orgのアカウントにまだログインしたことがなければ、``gem release``で失敗するので、個別に``gem push``コマンドでgemsに追加すること。
+<pre>
+$ gem push pkg/enju_purchase_request-0.2.0.beta.2.gem
+Enter your RubyGems.org credentials.
+Don't have an account yet? Create one at https://rubygems.org/sign_up
+   Email:   tmasao@acm.org
+Password:   xxxxxxxxxxxxxx
+Signed in.
+Pushing gem to https://rubygems.org...
+Successfully registered gem: enju_purchase_request (0.2.0.beta.2)
+</pre>
 5. 以上の作業をモジュールごとに繰り返します。モジュールの依存関係は以下のとおりで、下位のモジュールからリリースを行います。  
 
   - enju_seed
