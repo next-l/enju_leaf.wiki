@@ -4,6 +4,12 @@
 2. ローカルでの複数バージョンテスト（Appraisal）
 3. [Travis-CI](https://travis-ci.org/)での複数バージョンテスト
 
+なお、Appraisalによるテストは以下のコマンドで行う
+```sh
+   $ appraisal update
+   $ appraisal rake
+```
+
 # リリース手順
 
 1. 各モジュールのGemfileやAppraisalファイルに、githubのURLを指定したモジュールが含まれていないことを確認します。
