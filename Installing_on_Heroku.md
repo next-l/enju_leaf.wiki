@@ -42,7 +42,8 @@ $ chmod 400 ~/.ssh/ec2key.pem
 Solrの設定ファイルを、EC2上のサーバにコピーします。
 
 ```bash
-$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/conf/ ec2-user@xxx.xxx.xxx.xxx:~/
+$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/default/ ec2-user@xxx.xxx.xxx.xxx:~/
+$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/configsets/ ec2-user@xxx.xxx.xxx.xxx:~/
 ```
 
 EC2上のサーバにログインします。
@@ -51,25 +52,22 @@ EC2上のサーバにログインします。
 $ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
 ```
 
-必要なソフトウェアを用意します。
+Solrをインストールします。
 
 ```bash
 # ここからAmazon EC2のサーバでの作業
-$ sudo yum install tomcat7
-$ wget https://archive.apache.org/dist/lucene/solr/4.10.4/solr-4.10.4.tgz
-$ tar zxvf solr-4.10.4.tgz
-$ sudo cp solr-4.10.4/example/webapps/solr.war /usr/share/tomcat7/webapps/
-$ sudo cp -a solr-4.10.4/example/lib/ext/*  /usr/share/tomcat7/lib/
-$ sudo cp -a solr-4.10.4/example/resources/log4j.properties /usr/share/tomcat7/lib/
+$ wget http://archive.apache.org/dist/lucene/solr/5.5.3/solr-5.5.3.tgz
+$ tar zxvf solr-5.5.3.tgz
+$ cd solr-5.3.3
+$ sudo ./bin/install_solr_service.sh ~/solr-5.5.3.tgz
 ```
 
 Solrの設定ファイルを作成・コピーします。
 
 ```bash
-$ sudo cp -a solr-4.10.4/example/solr /usr/share/tomcat7/
-$ sudo cp ~/conf/* /usr/share/tomcat7/solr/collection1/conf/ # enju_leafで使用するsunspotの設定ファイル
-$ sudo chown -R tomcat /usr/share/tomcat7/solr/
-$ sudo vi /etc/tomcat7/Catalina/localhost/solr.xml
+$ sudo cp -a ~/default/ /var/solr/data/ # enju_leafで使用するsunspotの設定ファイル
+$ sudo cp -a ~/configsets/sunspot/conf/ /var/solr/data/default/ # enju_leafで使用するsunspotの設定ファイル
+$ sudo chown -R solr /var/solr/data/default/
 ```
 
 solr.xmlは以下の内容で作成します。
