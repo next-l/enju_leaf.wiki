@@ -13,25 +13,27 @@ $ ssh ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com -l ec2-user -i ~/.ssh/ec2key.p
 必要なパッケージをインストールします。
 
 ```bash
-$ sudo yum install ruby19-devel ImageMagick memcached \
+$ sudo yum install ruby23-devel
+$ sudo yum install ImageMagick memcached \
  git gcc-c++ libxslt-devel curl-devel openssl-devel libyaml-devel \
- readline-devel libffi-devel make zlib-devel redis libicu-devel
+ readline-devel libffi-devel make zlib-devel libicu-devel
+$ sudo yum --enablerepo=epel install redis nodejs
 ```
 
 データベースをインストールします。ここではPostgreSQLを選択しています。
 
 ```bash
-$ sudo yum install postgresql9-devel postgresql9-server
-$ sudo service postgresql initdb
+$ sudo yum install postgresql95-devel postgresql95-server
+$ sudo service postgresql95 initdb
 ```
 
 PostgreSQLとmemcachedを起動し、自動起動を設定します。
 
 ```bash
-$ sudo /etc/init.d/postgresql start
+$ sudo /etc/init.d/postgresql95 start
 $ sudo /etc/init.d/memcached start
 $ sudo /etc/init.d/redis start
-$ sudo chkconfig postgresql on
+$ sudo chkconfig postgresql95 on
 $ sudo chkconfig memcached on
 $ sudo chkconfig redis on
 ```
@@ -42,29 +44,24 @@ PostgreSQLのユーザを作成します。
 $ sudo su postgres -l -c 'createuser -d ec2-user'
 ```
 
-アプリケーションを作成します。ここではPostgreSQLを使用する例を示しています。
+PostgreSQLの接続ユーザを設定します。
 
-```bash
-$ gem1.9 install bundler rails
-$ rails new enju_ec2 -m https://gist.github.com/5357321.txt -d postgresql
+```
+$ sudo vi /var/lib/pgsql95/data/pg_hba.conf
 ```
 
-Gemfileを編集します。
+```
+host    all             ec2-user        127.0.0.1/32            trust # この行を追加
+host    all             all             127.0.0.1/32            ident
+```
+
+アプリケーションを作成し、依存ライブラリをインストールします。ここではPostgreSQLを使用する例を示しています。
 
 ```bash
+$ gem2.3 install rails -v=4.2.7.1
+$ rails new enju_ec2 -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 $ cd enju_ec2
-$ vi Gemfile
-```
-
-```ruby
-  # See https://github.com/sstephenson/execjs#readme for more supported runtimes
-  gem 'therubyracer', :platform => :ruby # 行頭の"#"を削除
-```
-
-Gemfileを保存し、依存ライブラリをインストールします。
-
-```bash
-$ bundle update
+$ bundle install --path vendor/bundle
 ```
 
 初期設定を行います。インストールスクリプトを実行します。
