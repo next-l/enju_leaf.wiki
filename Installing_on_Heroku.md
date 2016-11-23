@@ -119,7 +119,7 @@ libicu-dev
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
 
 ```sh
-$ heroku config:set SOLR_URL=http://54.199.239.198:8983/solr/default
+$ heroku config:set SOLR_URL=http://172.30.0.1:8983/solr/default
 ```
 
 config/unicorn.rb を以下の内容で作成します。
