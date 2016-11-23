@@ -31,8 +31,8 @@ gem "rails_12factor"
 $ bundle update
 ```
 
-次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを xxx.xxx.xxx.xxx、作成したsshキーをec2key.pemとします。
-Security Groupの設定で、TCPの8080番ポートを通過させるのを忘れないでください。
+次に、Amazon EC2上のサーバにログインします。今回はAmazon Linux AMI 64bitを使用し、作成したサーバのパブリックIPを 172.30.0.1、作成したsshキーをec2key.pemとします。
+Security Groupの設定で、TCPの8983番ポートを通過させるのを忘れないでください。
 ec2key.pemは.sshディレクトリに置きます。
 
 ```bash
@@ -42,14 +42,14 @@ $ chmod 400 ~/.ssh/ec2key.pem
 Solrの設定ファイルを、EC2上のサーバにコピーします。
 
 ```bash
-$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/default/ ec2-user@xxx.xxx.xxx.xxx:~/
-$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/configsets/ ec2-user@xxx.xxx.xxx.xxx:~/
+$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/default/ ec2-user@172.30.0.1:~/
+$ scp -i ~/.ssh/ec2key.pem -r enju_heroku/solr/configsets/ ec2-user@172.30.0.1:~/
 ```
 
 EC2上のサーバにログインします。
 
 ```bash
-$ ssh -i ~/.ssh/ec2key.pem ec2-user@xxx.xxx.xxx.xxx
+$ ssh -i ~/.ssh/ec2key.pem ec2-user@172.30.0.1
 ```
 
 Solrをインストールします。
@@ -66,29 +66,19 @@ Solrの設定ファイルを作成・コピーします。
 
 ```bash
 $ sudo cp -a ~/default/ /var/solr/data/ # enju_leafで使用するsunspotの設定ファイル
-$ sudo cp -a ~/configsets/sunspot/conf/ /var/solr/data/default/ # enju_leafで使用するsunspotの設定ファイル
-$ sudo chown -R solr /var/solr/data/default/
+$ sudo cp -a ~/configsets/ /var/solr/data/ # enju_leafで使用するsunspotの設定ファイル
+$ sudo chown -R solr /var/solr/data/
 ```
 
-solr.xmlは以下の内容で作成します。
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<Context docBase="/usr/share/tomcat7/webapps/solr.war" debug="0" crossContext="true">
-  <Environment name="solr/home" type="java.lang.String" value="/usr/share/tomcat7/solr" override="true"/>
-</Context>
-```
-
-SolrをTomcat経由で起動します。
+Solrを再起動します。
 
 ```bash
-$ sudo /etc/init.d/tomcat7 start
-$ sudo chkconfig tomcat7 on
+$ sudo /etc/init.d/solr restart
 $ exit
 # ここまでAmazon EC2のサーバでの作業
 ```
 
-この状態で、 http://xxx.xxx.xxx.xxx:8080/solr/ にWebブラウザでアクセスできるかどうか確認してください。
+この状態で、 http://172.30.0.1:8983/solr/ にWebブラウザでアクセスできるかどうか確認してください。
 
 ローカルでの作業に戻ります。Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
 
@@ -129,7 +119,7 @@ libicu-dev
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
 
 ```sh
-$ heroku config:set SOLR_URL=http://xxx.xxx.xxx.xxx:8080/solr/collection1
+$ heroku config:set SOLR_URL=http://172.30.0.1:8080/solr/collection1
 ```
 
 config/unicorn.rb を以下の内容で作成します。
