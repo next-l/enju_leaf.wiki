@@ -44,7 +44,7 @@ PostgreSQLのユーザを作成します。
 $ sudo su postgres -l -c 'createuser -d ec2-user'
 ```
 
-PostgreSQLの接続ユーザを設定します。
+PostgreSQLのセキュリティ設定を変更します。
 
 ```
 $ sudo vi /var/lib/pgsql95/data/pg_hba.conf
