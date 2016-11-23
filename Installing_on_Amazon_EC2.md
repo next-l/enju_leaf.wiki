@@ -82,9 +82,7 @@ $ RAILS_ENV=production rails g enju_leaf:quick_install
 
 
 ```bash
-$ rake environment resque:work QUEUE=* BACKGROUND=yes RAILS_ENV=production
-$ rake sunspot:solr:start RAILS_ENV=production
-$ rails s -e production
+$ RAILS_ENV=production foreman start
 ```
 
 Amazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。変更が確認できたら、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:3000 をWebブラウザで開きます。
