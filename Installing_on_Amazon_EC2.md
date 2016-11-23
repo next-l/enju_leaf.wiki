@@ -64,6 +64,12 @@ $ cd enju_ec2
 $ bundle install --path vendor/bundle
 ```
 
+データベースの接続設定を編集します。
+
+```
+$ perl -p -i -e 's/username: enju_ec2/username: ec2-user/g' config/database.yml
+```
+
 初期設定を行います。インストールスクリプトを実行します。
 
 ```bash
