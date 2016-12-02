@@ -79,6 +79,14 @@ $ RAILS_ENV=production rails g enju_leaf:quick_install
 $ bundle exec rake assets:precompile
 ```
 
+環境変数を保存するファイルを作成します。
+
+```
+$ echo RAILS_ENV=production >> .env
+$ echo SECRET_KEY_BASE=`bundle exec rake secret` >> .env
+$ echo RAILS_SERVE_STATIC_FILES=true >> .env
+```
+
 非同期処理用サーバ、検索サーバ、Webサーバを起動します。
 
 
