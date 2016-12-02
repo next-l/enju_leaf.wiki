@@ -70,28 +70,6 @@ $ bundle install --path vendor/bundle
 $ perl -p -i -e 's/username: enju_ec2/username: ec2-user/g' config/database.yml
 ```
 
-初期設定を行います。インストールスクリプトを実行します。
+あとは[通常のインストール手順](https://github.com/next-l/enju_leaf/wiki/Install#enju-leaf%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)に従ってください。
 
-```bash
-$ bundle exec rake db:create:all
-$ bundle exec rails g enju_leaf:setup
-$ RAILS_ENV=production rails g enju_leaf:quick_install
-$ bundle exec rake assets:precompile
-```
-
-環境変数を保存するファイルを作成します。
-
-```
-$ echo RAILS_ENV=production >> .env
-$ echo SECRET_KEY_BASE=`bundle exec rake secret` >> .env
-$ echo RAILS_SERVE_STATIC_FILES=true >> .env
-```
-
-非同期処理用サーバ、検索サーバ、Webサーバを起動します。
-
-
-```bash
-$ RAILS_ENV=production foreman start
-```
-
-Amazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。変更が確認できたら、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:3000 をWebブラウザで開きます。
+なお、Webブラウザでのアクセスの際には、事前にAmazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。変更が確認できたら、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:3000 をWebブラウザで開いてください。
