@@ -73,9 +73,10 @@ $ perl -p -i -e 's/username: enju_ec2/username: ec2-user/g' config/database.yml
 初期設定を行います。インストールスクリプトを実行します。
 
 ```bash
-$ rake db:create:all
-$ rails g enju_leaf:setup
+$ bundle exec rake db:create:all
+$ bundle exec rails g enju_leaf:setup
 $ RAILS_ENV=production rails g enju_leaf:quick_install
+$ bundle exec rake assets:precompike
 ```
 
 非同期処理用サーバ、検索サーバ、Webサーバを起動します。
