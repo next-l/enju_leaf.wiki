@@ -76,7 +76,7 @@ $ perl -p -i -e 's/username: enju_ec2/username: ec2-user/g' config/database.yml
 $ bundle exec rake db:create:all
 $ bundle exec rails g enju_leaf:setup
 $ RAILS_ENV=production rails g enju_leaf:quick_install
-$ bundle exec rake assets:precompike
+$ bundle exec rake assets:precompile
 ```
 
 非同期処理用サーバ、検索サーバ、Webサーバを起動します。
