@@ -1,7 +1,5 @@
 # 1.2系へのアップデート
 
-1.2系は現在開発中であり、以下の手順は変更されることがあります。以下はenju_leaf-1.2.0.beta3時点での手順です。
-
 Railsを4.2.7.1以上にアップデートしてください（Rails5はテスト中）。enju_leaf-1.0以前からアップデートする場合は、[enju_leaf-1.1.4にアップデート](Update)してから実行してください。
 
 1. Enjuを停止します。以下は仮想マシンでの停止方法です。
@@ -193,8 +191,17 @@ $ sudo foreman export upstart -a enju_leaf -u vagrant /etc/init/
 $ sudo start enju_leaf
 ```
 
-7. Solrのインデックスを再作成します。
+8. Solrのインデックスを再作成します。
 
   ```sh
 $ bundle exec rake sunspot:reindex RAILS_ENV=production
+```
+
+## 1.2.0.beta.1〜1.2.0.beta.4から1.2.xへのアップデート
+
+以下のコマンドで実行可能です。
+
+```sh
+$ bundle update
+$ sudo restart enju_leaf
 ```
