@@ -45,7 +45,7 @@
 
 ## セットアップ / Setup
 
-### Debian / Ubuntu
+### Debian / Ubuntu / RPi
 
 Debianは8.2以降、Ubuntuは14.04以降を推奨します。
 
