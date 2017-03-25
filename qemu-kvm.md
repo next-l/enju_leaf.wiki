@@ -81,6 +81,16 @@ $ ssh vagrant@<仮想ゲストのIPアドレス>
 
 ホストにアクセスすると、enjuのサービスが見える。
 
-# うまくいかなかったらチェック
-- SELinux
-- libvertd (restart)
+# うまくいかない場合は
+- VMが起動しない
+  - SELinux
+  ```
+  setenforce 0 #offにしてみる
+  ```
+  - libvertd
+  ```
+  service restart libvirtd #リスタート
+  ```
+- インターフェイスがUPしない
+  - インターフェイス名が異なる
+  /etc/network/interfaces を変更
