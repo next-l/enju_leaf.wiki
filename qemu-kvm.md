@@ -46,7 +46,8 @@ virt-managerのメニューから、
 # virt-manager
 ```
 ゲスト"enju"を選択して「実行」すれば起動します。
-##CLI
+
+## CLI
 仮想ゲスト名が"enju"の場合
 ```sh
 # virsh start enju
