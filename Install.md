@@ -97,20 +97,20 @@ export X_SCLS="`scl enable rh-ruby22 'echo $X_SCLS'`"
 ```
 
 - PostgreSQLを使用する場合:
-  ```bash
+```bash
 $ sudo yum install postgresql-server postgresql-devel
 $ sudo postgresql-setup initdb
 $ sudo systemctl start postgresql
 ```
 
 - MySQLを使用する場合:
-  ```bash
+```bash
 $ sudo yum install mysql55-mysql-server mysql-devel
 $ sudo systemctl start mysql55-mysqld
 ```
 
 - SQLiteを使用する場合:
-  ```bash
+```bash
 $ sudo yum install sqlite-devel
 ```
 
@@ -129,25 +129,25 @@ $ source ~/.profile
 
 - PostgreSQLを使用する場合:
 
-  ```bash
+```bash
 $ brew install postgresql
 $ initdb /usr/local/var/postgres
 ```
 
   以下のコマンドでPostgreSQLを起動します。
-  ```bash
+```bash
 $ postgres -D /usr/local/var/postgres & # PostgreSQLを起動
 ```
 
 - MySQLを使用する場合:
-  ```bash
+```bash
 $ brew install mysql
 $ unset TMPDIR
 $ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
 ```
 
   以下のコマンドでMySQLを起動します。
-  ```bash
+```bash
 $ mysql.server start # MySQLを起動
 ```
 
@@ -183,7 +183,7 @@ $ gem install rails -v=4.2.7.1
 以下の例ではPostgreSQLを使用しています。
 
 - 1.2系:
-  ```bash
+```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
 # "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails _4.2.7.1_ new your_enju -d postgresql --skip-bundle \
@@ -191,13 +191,13 @@ $ rails _4.2.7.1_ new your_enju -d postgresql --skip-bundle \
 ```
 
 - 1.1系:
-  ```bash
+```bash
 # "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails _4.2.7.1_ new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
 - masterブランチ（開発用）:
-  ```
+```
 $ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d postgresql --skip-bundle
 ```
 
