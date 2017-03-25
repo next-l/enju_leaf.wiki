@@ -1,12 +1,12 @@
 ホストはredhat系を想定しています。
 
-#イメージの入手
+# イメージの入手
 [[http://www.next-l.jp/?page=VM]]を参照して.zipファイルを入手してください。
 ```sh
 $ wget http://www.next-l.jp/download/vm/enju_leaf_1.1.0.virtualbox.zip
 ```
 
-#イメージの変換
+# イメージの変換
 入手した.zipファイルを展開します。
 ```sh
 $ unzip enju_leaf_1.1.0.virtualbox.zip
@@ -17,8 +17,8 @@ $ cd enju_leaf_vm_default_1447225364001_72894
 $ qemu-img convert -f vmdk box-disk1.vmdk -O raw box-disk1.vmdk.img
 ```
 
-#仮想ゲストの作成
-##GUI
+# 仮想ゲストの作成
+## GUI
 virt-managerを起動します(root権限が必要な場合があります)。
 ```sh
 # virt-manager
@@ -37,10 +37,11 @@ virt-managerのメニューから、
 仮想ゲストが作成されれば、virt-managerは終了して構いません。
 ゲストを選択して「実行」すれば起動します。
 
-##CLI
+## CLI
+未稿
 
-#仮想ゲストの起動
-##GUI
+# 仮想ゲストの起動
+## GUI
 ```sh
 # virt-manager
 ```
@@ -51,7 +52,7 @@ virt-managerのメニューから、
 # virsh start enju
 ```
 
-#サービスの起動確認
+# サービスの起動確認
 ホスト側から確認:
 ```sh
 $ w3m <仮想ゲストのURL>
@@ -62,7 +63,7 @@ $ ssh vagrant@<仮想ゲストのIPアドレス>
 [enju] $ w3m 127.0.0.1
 ```
 
-#仮想ホストサーバーからenjuをサービスする
+# 仮想ホストサーバーからenjuをサービスする
 仮想ホストのapacheのリダイレクト(proxy)機能を利用して、ホストのサービスを仮想ゲストのサービスに置き換えます。
 
 1. ホストにhttpdがインストールされているか確認、インストールされていない場合はhttpdをインストール
@@ -80,5 +81,6 @@ $ ssh vagrant@<仮想ゲストのIPアドレス>
 
 ホストにアクセスすると、enjuのサービスが見える。
 
-#うまくいかなかったらチェック
+# うまくいかなかったらチェック
 - SELinux
+- libvertd (restart)
