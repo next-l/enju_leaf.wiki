@@ -93,4 +93,4 @@ $ ssh vagrant@<仮想ゲストのIPアドレス>
   ```
 - インターフェイスがUPしない
   - インターフェイス名が異なる
-  /etc/network/interfaces を変更
+    /etc/network/interfaces を変更 (dmesg を参考にする)
