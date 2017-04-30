@@ -4,3 +4,17 @@
 - 本ページでは、最新の安定版 1.2 系におけるアップデートの方法を紹介します。
   - ※1.1系でのアップデートについては、[[Update-1.1]]を参照してください。
   - ※1.1系から1.2系へのアップデートについては、[[Update-to-1.2]]を参照してください。
+
+1. .envに以下を追記してください。
+
+```
+REDIS_URL=redis://127.0.0.1/enju_leaf
+```
+
+2. 起動スクリプトを修正します。Ubuntu 16.04(systemd)の場合、以下のコマンドを実行してください。
+
+```sh
+$ sudo foreman export systemd /etc/systemd/system -u vagrant -a enju_leaf
+$ sudo systemctl daemon-reload
+$ sudo systemctl restart enju_leaf.target
+```
