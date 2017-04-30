@@ -337,6 +337,7 @@ web: bundle exec rails s -b 0.0.0.0
 $ echo RAILS_ENV=production >> .env
 $ echo SECRET_KEY_BASE=`bundle exec rake secret` >> .env
 $ echo RAILS_SERVE_STATIC_FILES=true >> .env
+$ echo REDIS_URL=redis://127.0.0.1/enju_leaf >> .env
 ```
 
 インストール作業はこれで完了です。
