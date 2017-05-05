@@ -23,7 +23,7 @@
 | 用途 | 1.1（1.1ブランチ） | 1.2（1.2ブランチ） | 2.0（masterブランチ） |
 |-----------|------------|------------|------------|
 | Ruby | <s>1.9.3</s>2.0以降（2016年4月以降 [※参考 #850](https://github.com/next-l/enju_leaf/issues/850) ） | 2.1以降 | 2.2以降 |
-| Rails | 3.2/4.1/4.2 | 4.2/5.0? | 5.1? |
+| Rails | 3.2/4.1/4.2 | 4.2 | 5.0/5.1? |
 | ユーザ向けUI | [enju_flower](https://github.com/next-l/enju_flower) | enju_biblioに統合 | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? [参考1](http://www.kunimiya.info/blog/2014/05/17/ndl-labsearch-client/) |
 | データベース | SQLite3/MySQL/PostgreSQL | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 9.4 |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) 2.2.0 / Solr 4.x | sunspot >= 2.2.7 / Solr 5.x | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) |
@@ -31,6 +31,7 @@
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) | [pundit](https://github.com/elabs/pundit) | pundit |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ActiveJob |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | paperclip | [refile](https://github.com/elabs/refile) ([参考1](http://www.elabs.se/blog/68-refile-fixing-ruby-file-uploads)), [shrine](https://github.com/janko-m/shrine) |
+| 多言語表示 | [globalize](https://github.com/globalize/globalize)| globalize| [json_translate](https://github.com/cfabianski/json_translate_ |
 | Bootstrap化 | × | × | ○ |
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | browser + Rails本体 |
 | パラメータ受け取り | [protected_attributes](https://github.com/rails/protected_attributes) -> [strong_parameters](https://github.com/rails/strong_parameters) に移行(1.1.0.rc17) | Rails本体で対応 (strong_parameters) | Rails本体 |
