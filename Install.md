@@ -27,7 +27,7 @@
  * Ruby 2.1以上 （2.2以上を強く推奨）
 * Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応はmasterブランチで作業中）。
 * Java SE / OpenJDK 7以上
-* PostgreSQL 9.1以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
+* PostgreSQL 9.4以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
   * Next-L Enjuは、将来的にPostgreSQL以外をサポートしなくなる可能性があります。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
@@ -70,9 +70,7 @@ $ sudo apt-get install ruby2.2 ruby2.2-dev
 ```bash
 $ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
  openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
-$ sudo apt-get install libsqlite3-dev #SQLite3を使用する場合
-$ sudo apt-get install postgresql libpq-dev # PostgreSQLを使用する場合
-$ sudo apt-get install mysql-server libmysqlclient-dev # MySQLを使用する場合
+$ sudo apt-get install postgresql libpq-dev
 ```
 
 ### CentOS
@@ -96,22 +94,10 @@ source /opt/rh/rh-ruby22/enable
 export X_SCLS="`scl enable rh-ruby22 'echo $X_SCLS'`"
 ```
 
-- PostgreSQLを使用する場合:
 ```bash
 $ sudo yum install postgresql-server postgresql-devel
 $ sudo postgresql-setup initdb
 $ sudo systemctl start postgresql
-```
-
-- MySQLを使用する場合:
-```bash
-$ sudo yum install mysql55-mysql-server mysql-devel
-$ sudo systemctl start mysql55-mysqld
-```
-
-- SQLiteを使用する場合:
-```bash
-$ sudo yum install sqlite-devel
 ```
 
 ### MacOSX
@@ -127,8 +113,6 @@ $ rbenv global 2.3.1
 $ source ~/.profile
 ```
 
-- PostgreSQLを使用する場合:
-
 ```bash
 $ brew install postgresql
 $ initdb /usr/local/var/postgres
@@ -138,22 +122,6 @@ $ initdb /usr/local/var/postgres
 ```bash
 $ postgres -D /usr/local/var/postgres & # PostgreSQLを起動
 ```
-
-- MySQLを使用する場合:
-```bash
-$ brew install mysql
-$ unset TMPDIR
-$ mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
-```
-
-  以下のコマンドでMySQLを起動します。
-```bash
-$ mysql.server start # MySQLを起動
-```
-
-- SQLite3を使用する場合:
-
-  特に設定の必要はありません。
 
 ***
 
@@ -185,14 +153,12 @@ $ gem install rails -v=4.2.8
 - 1.2系:
 ```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
-# "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails _4.2.8_ new your_enju -d postgresql --skip-bundle \
  -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt 
 ```
 
 - 1.1系:
 ```bash
-# "postgresql"の部分を使用するDBに応じて"mysql"や"sqlite3"に変更してください。
 $ rails _4.2.8_ new your_enju -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
 ```
 
@@ -212,11 +178,7 @@ $ bundle install
 
 ***
 
-## データベースの設定
-
-データベースの設定を行います。
-
-### PostgreSQL
+## PostgreSQLの設定
 
 PostgreSQLのユーザを追加します。
 以下の例では、ログイン中のユーザ名をvagrantとしています。実行する環境にあわせて適宜変更してください。
@@ -261,43 +223,6 @@ production:
 ```bash
 $ bundle exec rake db:create:all
 ```
-
-### MySQL
-
-MySQLの設定ファイル(/etc/my.cnf、あるいは/etc/mysql/my.cnf等。OSや環境によって異なります)を開き、
-Add the following lines in your MySQL configuration file (/etc/my.cnf) if not present.
-
-```bash
-$ vi /etc/my.cnf # OSや環境によって場所は異なります
-```
-
-以下の行がなければ追加します。
-
-```
-[mysql]
-default-character-set=utf8
-
-[mysqld]
-character_set_server=utf8
-skip-character-set-client-handshake
-default-storage-engine = innodb
-```
-
-必要に応じて、データベースの接続情報を編集します。
-
-```bash
-$ vi config/database.yml
-```
-
-データベースを作成します。
-
-```bash
-$ bundle exec rake db:create:all
-```
-
-### SQLite
-
-特に設定することはありません。
 
 ***
 
