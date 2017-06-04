@@ -12,7 +12,7 @@
 
 ```sh
 $ bundle update
-$ rake enju_leaf:upgrade
+$ rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
 ## 起動スクリプトの修正
