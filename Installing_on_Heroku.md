@@ -56,10 +56,10 @@ Solrをインストールします。
 
 ```bash
 # ここからAmazon EC2のサーバでの作業
-$ wget http://archive.apache.org/dist/lucene/solr/5.5.3/solr-5.5.3.tgz
-$ tar zxvf solr-5.5.3.tgz
-$ cd solr-5.3.3
-$ sudo ./bin/install_solr_service.sh ~/solr-5.5.3.tgz
+$ wget http://archive.apache.org/dist/lucene/solr/5.5.4/solr-5.5.4.tgz
+$ tar zxvf solr-5.5.4.tgz
+$ cd solr-5.5.4
+$ sudo ./bin/install_solr_service.sh ~/solr-5.5.4.tgz
 ```
 
 Solrの設定ファイルを作成・コピーします。
