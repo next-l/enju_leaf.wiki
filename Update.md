@@ -23,7 +23,14 @@ $ rake enju_leaf:upgrade RAILS_ENV=production
 REDIS_URL=redis://127.0.0.1/enju_leaf
 ```
 
-2. 起動スクリプトを修正します。Ubuntu 16.04(systemd)の場合、以下のコマンドを実行してください。
+2. OSにUbuntu 14.04を使用している場合、16.04にアップデートします。
+
+```
+$ sudo apt-get update
+$ sudo do-release-upgrade
+```
+
+3. 起動スクリプトを修正します。Ubuntu 16.04(systemd)の場合、以下のコマンドを実行してください。
 
 ```sh
 $ sudo foreman export systemd /etc/systemd/system -u vagrant -a enju_leaf
