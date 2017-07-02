@@ -27,6 +27,7 @@ REDIS_URL=redis://127.0.0.1/enju_leaf
 
 ```
 $ sudo apt-get update
+$ sudo apt-get upgrade
 $ sudo do-release-upgrade
 ```
 
