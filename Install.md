@@ -223,6 +223,15 @@ $ bundle exec rake db:create:all
 
 ### Enju Leafの初期設定
 
+環境変数を保存するファイルを作成します。
+
+```sh
+$ echo RAILS_ENV=production >> .env
+$ echo SECRET_KEY_BASE=`bundle exec rake secret` >> .env
+$ echo RAILS_SERVE_STATIC_FILES=true >> .env
+$ echo REDIS_URL=redis://127.0.0.1/enju_leaf >> .env
+```
+
 enju_leafのインストールスクリプトを実行します。
 
 ```bash
@@ -249,15 +258,6 @@ redis: redis-server # すでにredis-serverが自動起動している場合は�
 solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト
 resque: bundle exec rake environment resque:work QUEUE=enju_leaf,mailers TERM_CHILD=1
 web: bundle exec rails s -b 0.0.0.0
-```
-
-環境変数を保存するファイルを作成します。
-
-```sh
-$ echo RAILS_ENV=production >> .env
-$ echo SECRET_KEY_BASE=`bundle exec rake secret` >> .env
-$ echo RAILS_SERVE_STATIC_FILES=true >> .env
-$ echo REDIS_URL=redis://127.0.0.1/enju_leaf >> .env
 ```
 
 インストール作業はこれで完了です。
