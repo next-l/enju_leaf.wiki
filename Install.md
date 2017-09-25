@@ -253,8 +253,8 @@ $ bundle exec whenever --update-crontab
 your_enjuディレクトリにあるProcfileを編集します。
 
 ```text
-redis: redis-server # すでにredis-serverが自動起動している場合はコメントアウト
-solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト
+redis: redis-server # すでにredis-serverが自動起動している場合はコメントアウト。Amazon EC2での場合、コメントアウト。
+solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト。EC２での場合、そのまま。
 resque: bundle exec rake environment resque:work QUEUE=enju_leaf,mailers TERM_CHILD=1
 web: bundle exec rails s -b 0.0.0.0
 ```
