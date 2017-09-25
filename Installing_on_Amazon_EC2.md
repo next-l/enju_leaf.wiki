@@ -73,6 +73,13 @@ $ bundle install --path vendor/bundle
 $ perl -p -i -e 's/username: enju_ec2/username: ec2-user/g' config/database.yml
 ```
 
+データベースを作成します。
+
+```bash
+$ bundle exec rake db:create:all
+```
+
+
 あとは[通常のインストール手順](https://github.com/next-l/enju_leaf/wiki/Install#enju-leaf%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)に従ってください。
 
 なお、Webブラウザでのアクセスの際には、事前にAmazon EC2のコンソールを開き、Security Groupの設定でTCP3000番ポートへの通信を許可するように変更してください。変更が確認できたら、 http://ec2-xxx-xxx-xxx-xxx.compute-1.amazonaws.com:3000 をWebブラウザで開いてください。
