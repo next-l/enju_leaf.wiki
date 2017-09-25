@@ -7,8 +7,10 @@
 作成したサーバにログインします。
 
 ```bash
-$ ssh -i "ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ   
-//"ec2key.pem"の部分はキーへのパスです。例えばユーザフォルダの内の.sshフォルダにキーがある場合、ssh -i "~/.ssh/ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ となります。キーへのアクセス許可はコマンドの chmod 400 ec2key.pem などで行います。
+$ ssh -i "ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ
+#"ec2key.pem"の部分はキーへのパスです。
+#例えばユーザフォルダの内の.sshフォルダにキーがある場合、ssh -i "~/.ssh/ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ となります。
+#キーへのアクセス許可はコマンドの chmod 400 ec2key.pem などで行います。
 ```
 
 必要なパッケージをインストールします。
