@@ -2,12 +2,13 @@
 
 動作にはSmallインスタンス以上を強く推奨します。
 
-ここでは、作成したサーバのパブリックIPを WWW.XXX.YYY.ZZZ 、作成したsshキーをec2key.pemとします。また、以下の操作はAmazon Linux AMIを使用した場合のものです。
+ここでは、作成したサーバ（インスタンス）のパブリックIPを WWW.XXX.YYY.ZZZ 、作成したsshキーをec2key.pemとします。また、以下の操作はAmazon Linux AMIを使用した場合のものです。
 
 作成したサーバにログインします。
 
 ```bash
-$ ssh -i "ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ   //"ec2key.pem"の部分はキーへのパスです。例えばユーザフォルダの内の.sshフォルダにキーがある場合、ssh -i "~/.ssh/ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ となります。キーへのアクセス許可はコマンドの chmod 400 ec2key.pem などで行います。
+$ ssh -i "ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ   
+//"ec2key.pem"の部分はキーへのパスです。例えばユーザフォルダの内の.sshフォルダにキーがある場合、ssh -i "~/.ssh/ec2key.pem" ec2-user@WWW.XXX.YYY.ZZZ となります。キーへのアクセス許可はコマンドの chmod 400 ec2key.pem などで行います。
 ```
 
 必要なパッケージをインストールします。
