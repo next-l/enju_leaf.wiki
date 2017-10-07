@@ -28,7 +28,7 @@
 * Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応はmasterブランチで作業中）。
 * Java SE / OpenJDK 7以上
 * PostgreSQL 9.4以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
-  * Next-L Enjuは、将来的にPostgreSQL以外をサポートしなくなる可能性があります。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
+  * Next-L Enjuは、2.0以降PostgreSQLのみをサポートする予定です。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
 * Apache Solr 4.x 以上 (6.x系は未検証）
