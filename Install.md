@@ -46,29 +46,13 @@
 
 ### Debian / Ubuntu / RPi
 
-Debianは8.2以降、Ubuntuは14.04以降を推奨します。
-
-DebianではRuby 2.1をインストールします。
+Debianは9.0以降、Ubuntuは16.04以降を推奨します。
 
 ```bash
 $ sudo apt-get update
 $ sudo apt-get install ruby ruby-dev
-```
-
-Ubuntu 14.04ではRuby 2.2をインストールする設定を行います。
-
-```bash
-$ sudo apt-get update
-$ sudo apt-get -y install software-properties-common
-$ sudo add-apt-repository -y ppa:brightbox/ruby-ng
-$ sudo apt-get install ruby2.2 ruby2.2-dev
-```
-
-必要なソフトウェアをインストールします。
-
-```bash
 $ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
- openjdk-7-jre-headless git libxslt1-dev build-essential nodejs redis-server
+ openjdk-8-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev
 ```
 
@@ -78,19 +62,19 @@ CentOSは6.8以降、もしくは7.2以降を推奨します。
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
-$ sudo yum install rh-ruby22-ruby-devel
+$ sudo yum install rh-ruby23-ruby-devel
 $ sudo yum install java-1.7.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
 ```
 
-Ruby 2.2を使用する設定を行います。
-/etc/profile.d/enableruby22.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
+Ruby 2.3を使用する設定を行います。
+/etc/profile.d/enableruby23.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
 
 ```bash
 #!/bin/bash
 source /opt/rh/rh-ruby22/enable
-export X_SCLS="`scl enable rh-ruby22 'echo $X_SCLS'`"
+export X_SCLS="`scl enable rh-ruby23 'echo $X_SCLS'`"
 ```
 
 ```bash
@@ -141,7 +125,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails -v=4.2.`0
+$ gem install rails -v=4.2.10
 $ gem install foreman
 ```
 
