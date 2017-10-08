@@ -137,7 +137,7 @@ $ gem install foreman
 - 1.2系:
 ```bash
 # "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
-$ rails _4.2.8_ new your_enju -d postgresql --skip-bundle \
+$ rails _4.2.10_ new your_enju -d postgresql --skip-bundle \
  -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt 
 ```
 
