@@ -73,7 +73,7 @@ Ruby 2.3を使用する設定を行います。
 
 ```bash
 #!/bin/bash
-source /opt/rh/rh-ruby22/enable
+source /opt/rh/rh-ruby23/enable
 export X_SCLS="`scl enable rh-ruby23 'echo $X_SCLS'`"
 ```
 
