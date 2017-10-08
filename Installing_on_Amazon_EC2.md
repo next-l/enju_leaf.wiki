@@ -61,8 +61,8 @@ host    all             all             127.0.0.1/32            ident
 アプリケーションを作成し、依存ライブラリをインストールします。ここではPostgreSQLを使用する例を示しています。
 
 ```bash
-$ gem2.3 install rails -v=4.2.8
-$ rails new enju_ec2 -m https://gist.github.com/5357321.txt -d postgresql --skip-bundle
+$ gem2.3 install rails -v=4.2.10
+$ rails new enju_ec2 -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt -d postgresql --skip-bundle
 $ cd enju_ec2
 $ bundle install --path vendor/bundle
 ```
