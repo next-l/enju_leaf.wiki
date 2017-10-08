@@ -141,7 +141,8 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails -v=4.2.8
+$ gem install rails -v=4.2.`0
+$ gem install foreman
 ```
 
 ## Enju Leaf本体のインストール
