@@ -150,7 +150,7 @@ $ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt
 
 ```bash
 $ cd your_enju
-$ bundle -j4 # 必要に応じて --path vendor/bundle を追加
+$ bundle -j4 --path vendor/bundle
 # homebrewのバージョンが0.9以降でnokogiriのインストールがエラーになる場合、http://nokogiri.org/tutorials/installing_nokogiri.html を参照し、手動でlibiconvをインストールしておく必要がある。wgetが使えない場合は、curl -Oに置き換えて行う。
 $ bundle install
 ```
