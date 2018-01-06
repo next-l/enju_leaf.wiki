@@ -5,9 +5,17 @@
   - ※1.1系でのアップデートについては、[[Update-1.1]]を参照してください。
   - ※1.1系から1.2系へのアップデートについては、[[Update-to-1.2]]を参照してください。
 
-## アップデート手順
+## 1.2.1から1.2.2へのアップデート手順
 
-1. [起動スクリプトの修正](https://github.com/next-l/enju_leaf/wiki/Update#起動スクリプトの修正)を行ってください（1.2.0からのアップデートで、まだ修正を行っていない場合のみ）。
+```sh
+$ bundle update
+$ rake railties:install:migrations
+$ rake db:migrate RAILS_ENV=production
+```
+
+## 1.2.0から1.2.1へのアップデート手順
+
+1. [起動スクリプトの修正](https://github.com/next-l/enju_leaf/wiki/Update#起動スクリプトの修正)を行ってください。
 2. 以下のコマンドを実行してください。
 
 ```sh
