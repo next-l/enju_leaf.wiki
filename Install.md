@@ -143,7 +143,7 @@ $ rails _4.2.10_ new your_enju -d postgresql --skip-bundle \
 
 - 1.2ブランチ（開発用）:
 ```
-$ rails new your_enju -m https://gist.github.com/nabeta/6319160.txt -d postgresql --skip-bundle
+$ rails _4.2.10_ new your_enju -m https://gist.github.com/nabeta/6319160.txt -d postgresql --skip-bundle
 ```
 
 - masterブランチ（開発用）:
