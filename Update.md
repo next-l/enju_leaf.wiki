@@ -16,6 +16,30 @@ $ rake enju_leaf:load_asset_files RAILS_ENV=production
 
 rake enju_leaf:load_asset_files タスクで、ヘッダーにロゴが追加されます。
 
+app/models/user.rb を以下のように変更します。
+
+変更前:
+
+```
+devise :database_authenticatable, #:registerable,
+```
+
+変更後:
+
+```
+devise :database_authenticatable, :registerable,
+```
+
+config/routes.rb に以下の行があることを確認します。
+
+```
+as :user do
+    get 'users/edit' => 'devise/registrations#edit', as: 'edit_user_registration'
+    put 'users' => 'devise/registrations#update', as: 'user_registration'
+  end
+  devise_for :users, skip: [:registration]
+```
+
 ## 1.2.0から1.2.1へのアップデート手順
 
 1. [起動スクリプトの修正](https://github.com/next-l/enju_leaf/wiki/Update#起動スクリプトの修正)を行ってください。
