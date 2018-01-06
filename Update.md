@@ -20,20 +20,20 @@ app/models/user.rb を以下のように変更します。
 
 変更前:
 
-```
+```ruby
 devise :database_authenticatable, #:registerable,
 ```
 
 変更後:
 
-```
+```ruby
 devise :database_authenticatable, :registerable,
 ```
 
 config/routes.rb に以下の行があることを確認します。
 
-```
-as :user do
+```ruby
+  as :user do
     get 'users/edit' => 'devise/registrations#edit', as: 'edit_user_registration'
     put 'users' => 'devise/registrations#update', as: 'user_registration'
   end
