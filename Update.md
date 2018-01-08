@@ -7,6 +7,14 @@
 
 ## 1.2.1から1.2.2へのアップデート手順
 
+Gemfileに以下の行があればそれぞれ削除します。
+
+```ruby
+gem 'statesman', '~> 1.3'
+gem 'globalize', '~> 5.0.1'
+gem 'globalize-accessors'
+```
+
 ```sh
 $ bundle update
 $ rake railties:install:migrations
