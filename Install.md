@@ -261,7 +261,7 @@ $ echo RAILS_ENV=production >> .env
 以下のコマンドでアプリケーションを起動します。
 
 ```bash
-$ bundle exec foreman start
+$ foreman start
 ```
 
 以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
