@@ -15,17 +15,6 @@ gem 'globalize', '~> 5.0.1'
 gem 'globalize-accessors'
 ```
 
-以下のコマンドを実行します。
-
-```sh
-$ bundle update
-$ rake railties:install:migrations
-$ rake db:migrate RAILS_ENV=production
-$ rake enju_leaf:load_asset_files RAILS_ENV=production
-```
-
-rake enju_leaf:load_asset_files タスクで、ヘッダーにロゴが追加されます。
-
 app/models/user.rb を以下のように変更します。
 
 変更前:
@@ -49,6 +38,18 @@ config/routes.rb に以下の行があることを確認します。
   end
   devise_for :users, skip: [:registration]
 ```
+
+
+以下のコマンドを実行します。
+
+```sh
+$ bundle update
+$ rake railties:install:migrations
+$ rake db:migrate RAILS_ENV=production
+$ rake enju_leaf:load_asset_files RAILS_ENV=production
+```
+
+rake enju_leaf:load_asset_files タスクで、ヘッダーにロゴが追加されます。
 
 ## 1.2.0から1.2.1へのアップデート手順
 
