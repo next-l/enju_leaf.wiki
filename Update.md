@@ -49,7 +49,7 @@ $ rake db:migrate RAILS_ENV=production
 $ rake enju_leaf:load_asset_files RAILS_ENV=production
 ```
 
-rake enju_leaf:load_asset_files タスクで、ヘッダーにロゴが追加されます。
+rake enju_leaf:load_asset_files タスクで、ヘッダーにロゴが追加され、publicディレクトリにfavicon.icoがコピーされます。
 
 ## 1.2.0から1.2.1へのアップデート手順
 
