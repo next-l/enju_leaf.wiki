@@ -15,6 +15,8 @@ gem 'globalize', '~> 5.0.1'
 gem 'globalize-accessors'
 ```
 
+以下のコマンドを実行します。
+
 ```sh
 $ bundle update
 $ rake railties:install:migrations
