@@ -230,7 +230,7 @@ $ RAILS_ENV=production rails g enju_leaf:quick_install
 以下のような出力があれば、インストールスクリプトの実行は成功しています。
 
 ```
-Successfully stopped Solr ...
+enju_leaf: Default asset file(s) are loaded successfully.
 ```
 
 定時に実行される処理(cronタスク)を登録します。この作業は、ローカル環境でテストする場合は必要ありません。
