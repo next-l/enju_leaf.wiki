@@ -29,7 +29,7 @@ devise :database_authenticatable, #:registerable,
 devise :database_authenticatable, :registerable,
 ```
 
-config/routes.rb に以下の行があることを確認します。
+config/routes.rb に以下の行があることを確認します。存在しなければ追記してください。
 
 ```ruby
   as :user do
