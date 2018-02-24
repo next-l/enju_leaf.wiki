@@ -32,10 +32,12 @@ devise :database_authenticatable, :registerable,
 config/routes.rb に以下の行があることを確認します。存在しなければ追記してください。
 
 ```ruby
+  # 以下 as〜end がなければ追加
   as :user do
     get 'users/edit' => 'devise/registrations#edit', as: 'edit_user_registration'
     put 'users' => 'devise/registrations#update', as: 'user_registration'
   end
+
   devise_for :users, skip: [:registration]
 ```
 
