@@ -127,7 +127,7 @@ railsをインストールします。
 ```bash
 # 必要に応じてsudoを追加
 $ gem install rails -v=4.2.10
-$ gem install foreman
+$ gem install foreman whenever
 ```
 
 ## Enju Leaf本体のインストール
