@@ -133,11 +133,10 @@ $ gem install foreman
 ## Enju Leaf本体のインストール
 
 新しいRailsアプリケーションを作成します。その際、テンプレートのURLとデータベースの種類を指定します。
-以下の例ではPostgreSQLを使用しています。
+以下の例ではPostgreSQLを使用しています。"your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
 
 - リリース版:
 ```bash
-# "your_enju"の部分は変更できます。変更した場合、以降の操作では該当部分を変更したものに読み替えてください。
 $ rails _4.2.10_ new your_enju -d postgresql --skip-bundle \
  -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt 
 ```
