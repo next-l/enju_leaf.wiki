@@ -59,7 +59,7 @@ $ sudo apt-get install postgresql libpq-dev
 
 ### CentOS
 
-CentOSは6.8以降、もしくは7.2以降を推奨します。
+CentOSは6.8以降、もしくは7.2以降を推奨します。以下の例はCentOS7.xです。
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
