@@ -165,10 +165,11 @@ $ bundle install
 ## PostgreSQLの設定
 
 PostgreSQLのユーザを追加します。
-以下の例では、ログイン中のユーザ名をvagrantとしています。実行する環境にあわせて適宜変更してください。
+以下の例では、ログイン中のログインID（vagrant）と合わせたPostgresSQLのユーザ名を作成しています（注）。
+
+（注）ログイン中のログインIDとPostgresSQLのユーザ名を合わせておくとUbuntuではパスワードの設定なしで利用できます。実行する環境にあわせて適宜変更してください。
 
 ```bash
-# ユーザ名"vagrant"はデータベースの接続に使用するユーザ名に変更すること
 # 必要に応じて -p オプションでパスワードを設定すること
 $ sudo su postgres -c 'createuser vagrant --interactive' # -p yourpassword
 Shall the new role be a superuser? (y/n) n
