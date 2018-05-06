@@ -195,7 +195,7 @@ $ vi config/database.yml
 production:
   <<: *default
   database: your_enju_production
-  username: vagrant # 冒頭の # を削除し、your_enjuをデータベースの接続に使用するユーザ名(この例ではvagrant)に変更
+  username: vagrant # your_enjuをデータベースの接続に使用するユーザ名(この例ではvagrant)に変更
   password: <%= ENV['YOUR_ENJU_DATABASE_PASSWORD'] %>
 ```
 
