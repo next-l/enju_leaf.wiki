@@ -186,7 +186,7 @@ $ vi config/database.yml
 ```yaml
 development:
   <<: *default
-  database: enju12_development
+  database: your_enju_development
 
   # The specified database role being used to connect to postgres.
   # To create additional roles in postgres see `$ createuser --help`.
