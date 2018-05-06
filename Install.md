@@ -64,7 +64,7 @@ CentOSは6.8以降、もしくは7.2以降を推奨します。
 ```bash
 $ sudo yum install epel-release centos-release-scl
 $ sudo yum install rh-ruby23-ruby-devel
-$ sudo yum install java-1.7.0-openjdk ImageMagick \
+$ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
 ```
