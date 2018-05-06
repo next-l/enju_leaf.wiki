@@ -192,14 +192,14 @@ development:
   # To create additional roles in postgres see `$ createuser --help`.
   # When left blank, postgres will use the default role. This is
   # the same name as the operating system user that initialized the database.
-  username: vagrant # 冒頭の # を削除し、your_enjuをデータベースの接続に使用するユーザ名に変更
+  username: vagrant # 冒頭の # を削除し、your_enjuをデータベースの接続に使用するユーザ名(この例ではvagrant)に変更
 ```
 
 ```yaml
 production:
   <<: *default
   database: your_enju_production
-  username: vagrant # 冒頭の # を削除し、your_enjuをデータベースの接続に使用するユーザ名に変更
+  username: vagrant # 冒頭の # を削除し、your_enjuをデータベースの接続に使用するユーザ名(この例ではvagrant)に変更
   password: <%= ENV['YOUR_ENJU_DATABASE_PASSWORD'] %>
 ```
 
