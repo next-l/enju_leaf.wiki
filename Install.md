@@ -177,21 +177,16 @@ Shall the new role be allowed to create more new roles? (y/n) y
 ```
 
 必要に応じて、データベースの接続情報を編集します。
+(最低限、usernameを修正します。)
 
 ```bash
 $ vi config/database.yml
 ```
 
 ```yaml
-development:
-  <<: *default
-  database: your_enju_development
-
-  # The specified database role being used to connect to postgres.
-  # To create additional roles in postgres see `$ createuser --help`.
-  # When left blank, postgres will use the default role. This is
-  # the same name as the operating system user that initialized the database.
-  username: vagrant # 冒頭の # を削除し、your_enjuをデータベースの接続に使用するユーザ名(この例ではvagrant)に変更
+・・・
+省略
+・・・
 ```
 
 ```yaml
