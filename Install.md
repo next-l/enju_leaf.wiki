@@ -26,8 +26,9 @@
 * Ruby 2.2以上
 * Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応はmasterブランチで作業中）。
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
-* PostgreSQL 9.4以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
+* PostgreSQL 9.4〜9.6 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
   * Next-L Enjuは、将来のバージョンではPostgreSQLのみをサポートする予定です。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
+  * 1.2系はPostgreSQL 10.xには対応していません。
   * masterブランチを使用する場合はpgcrypto拡張が必要です。
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
