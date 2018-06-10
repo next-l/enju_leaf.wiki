@@ -142,12 +142,12 @@ end
 
   config/routes.rb:
   ```ruby
-  devise_for :users, skip: [:registration]
-  
-  # 以下の3行を追加
+  # devise_forの前に以下の3行を追加
   authenticate :user, lambda {|u| u.role.try(:name) == 'Administrator' } do
     mount Resque::Server.new, at: "/resque", as: :resque
   end
+
+  devise_for :users, skip: [:registration]
 ```
 
   Procfile:
