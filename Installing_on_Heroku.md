@@ -80,7 +80,9 @@ $ exit
 
 この状態で、 http://172.30.0.1:8983/solr/ にWebブラウザでアクセスできるかどうか確認してください。
 
-ローカルでの作業に戻ります。Heroku上にアプリケーションを作成します。ここではenju-sampleという名前で作成します。
+ローカルでの作業に戻ります。以下、先に作成したEnjuアプリケーションのディレクトリ（enju_heroku）で作業してください。
+
+Heroku上にアプリケーションを作成します。一意なアプリケーション名称を選ぶ必要があります。以下では「enju-sample」という名称で示しますので、手元の環境に合わせて読み替えてください。
 
 ```bash
 $ heroku login
@@ -89,13 +91,14 @@ Creating enju-sample... done, stack is cedar14
 http://enju-sample.herokuapp.com/ | git@heroku.com:enju-sample.git
 ```
 
+以下、<code>-a</code>オプションには選択したアプリケーション名称を指定します。
 Heroku PostgresqlとHeroku Redisアドオンを追加します。
 
 ```bash
-$ heroku addons:create heroku-postgresql:hobby-dev
+$ heroku addons:create heroku-postgresql:hobby-dev -a enju-sample
 # 利用者20名、資料1,000件程度でもFreeプランでは足りないため1つ上のオプションをお勧めします。 
-# $ heroku addons:create heroku-postgresql:hobby-basic
-$ heroku addons:create heroku-redis:hobby-dev
+# $ heroku addons:create heroku-postgresql:hobby-basic -a enju-sample
+$ heroku addons:create heroku-redis:hobby-dev -a enju-sample
 ```
 
 Herokuでcharlock_holmesを使用するための設定を行います。
@@ -119,7 +122,7 @@ libicu-dev
 Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更します。
 
 ```sh
-$ heroku config:set SOLR_URL=http://172.30.0.1:8983/solr/default
+$ heroku config:set SOLR_URL=http://172.30.0.1:8983/solr/default -a enju-sample
 ```
 
 config/unicorn.rb を以下の内容で作成します。
