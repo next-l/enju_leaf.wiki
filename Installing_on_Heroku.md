@@ -12,7 +12,7 @@ $ vi Gemfile
 ```
 
 ```ruby
-# gem 'sqlite3' を以下のように変更
+# gem 'pg' がコメントアウトされておらず、有効となっていることを確認
 gem 'pg'
 
 # コメントを削除
@@ -22,7 +22,7 @@ gem 'unicorn'
 gem "rails_12factor"
 
 # 以下の行をコメントアウト
-# gem 'sunspot_solr', '~> 2.2'
+# gem 'sunspot_solr', '~> 2.2.7'
 ```
 
 依存ライブラリをインストールします。
