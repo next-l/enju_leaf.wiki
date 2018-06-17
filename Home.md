@@ -3,7 +3,7 @@
 ## オープンソース統合図書館システム / open source integrated library system
 
 このページはオープンソース統合図書館システム"Next-L Enju Leaf"のプロジェクトページです。
-[Project Next-L](http://www.next-l.jp/) によって開発を進めています。
+[Project Next-L](https://www.next-l.jp/) によって開発を進めています。
 
 This is a project page for Next-L Enju Leaf, an open source integrated library system.
 
