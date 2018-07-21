@@ -11,9 +11,15 @@
 * 動作環境の変更：古いRuby 1.9以下およびRuby on Rails 3以下の環境への対応をやめる
 * 詳細： https://github.com/next-l/enju_leaf/milestones/1.2.0
 
+## Version 1.3
+
+2018年内のリリースを予定。
+
+* Rails 5.1、Solr 6への対応
+
 ## Version 2.0
 
-2017年4月以降のリリースを予定。
+リリースを予定。
 
 * ユーザ向けUIの変更（Bootstrap化）
 * 検索エンジンの変更（ElasticSearch化）
