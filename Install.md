@@ -23,16 +23,15 @@
 
 ### サーバ側
 
-* Ruby 2.2以上
-* Ruby on Rails 4.2（4.1以前からは[[UpgradingRails]]を参照してアップデートしてください。5.0への対応はmasterブランチで作業中）。
+* Ruby 2.3以上
+* Ruby on Rails 5.1（4.2以前からは[[UpgradingRails]]を参照してアップデートしてください。5.2への対応はmasterブランチで作業中）。
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
-* PostgreSQL 9.4〜9.6 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
+* PostgreSQL 9.4以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
   * Next-L Enjuは、将来のバージョンではPostgreSQLのみをサポートする予定です。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
-  * 1.2系はPostgreSQL 10.xには対応していません。
   * masterブランチを使用する場合はpgcrypto拡張が必要です。
 * [ImageMagick](http://www.imagemagick.org/script/index.php)
 * [Redis](http://redis.io/)
-* Apache Solr 4.x 以上 (6.x系は未検証）
+* Apache Solr 5.5 以上 (7.x系は未検証）
 
 ### クライアント側
 
@@ -48,7 +47,7 @@
 
 ### Debian / Ubuntu / RPi
 
-Debianは9.0以降、Ubuntuは16.04以降を推奨します。
+Debianは9.5以降、Ubuntuは16.04以降を推奨します。
 
 ```bash
 $ sudo apt-get update
@@ -60,23 +59,23 @@ $ sudo apt-get install postgresql libpq-dev
 
 ### CentOS
 
-CentOSは6.8以降、もしくは7.2以降を推奨します。以下の例はCentOS7.xです。
+CentOSは6.10以降、もしくは7.5以降を推奨します。以下の例はCentOS7.xです。
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
-$ sudo yum install rh-ruby23-ruby-devel
+$ sudo yum install rh-ruby24-ruby-devel
 $ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
 ```
 
-Ruby 2.3を使用する設定を行います。
-/etc/profile.d/enableruby23.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
+Ruby 2.4を使用する設定を行います。
+/etc/profile.d/enableruby24.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
 
 ```bash
 #!/bin/bash
-source /opt/rh/rh-ruby23/enable
-export X_SCLS="`scl enable rh-ruby23 'echo $X_SCLS'`"
+source /opt/rh/rh-ruby24/enable
+export X_SCLS="`scl enable rh-ruby24 'echo $X_SCLS'`"
 ```
 
 ```bash
@@ -90,11 +89,11 @@ $ sudo systemctl start postgresql
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
-# 以下はOSX 10.10, Xcode 6.0.1での例です。Rubyのバージョン(2.3.1)は適宜最新版に変更してください
+# 以下はOSX 10.10, Xcode 6.0.1での例です。Rubyのバージョン(2.4.4)は適宜最新版に変更してください
 $ brew install rbenv ruby-build imagemagick node redis
 $ brew install openssl readline icu4c
-$ rbenv install 2.3.1
-$ rbenv global 2.3.1
+$ rbenv install 2.4.4
+$ rbenv global 2.4.4
 $ source ~/.profile
 ```
 
@@ -116,10 +115,10 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 2.3.1p112 (2016-04-26 revision 54768) [x86_64-darwin15]
+ruby 2.4.4p296 (2018-03-28 revision 63013) [x86_64-darwin17]
 ```
 
-Ruby 2.1以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
+Ruby 2.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
 
 ## Railsのインストール
 
@@ -127,7 +126,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails -v=4.2.10
+$ gem install rails -v=5.1.6
 $ gem install foreman whenever
 ```
 
@@ -138,8 +137,8 @@ $ gem install foreman whenever
 
 - リリース版:
 ```bash
-$ rails _4.2.10_ new your_enju -d postgresql --skip-bundle \
- -m https://gist.github.com/nabeta/8024918f41242a16719796c962ed2af1.txt 
+$ rails _5.1.6_ new your_enju -d postgresql --skip-bundle \
+ -m https://gist.github.com/nabeta/6c56f0edf5cc1c80d9c655c2660a9c59.txt 
 ```
 
 - 1.3ブランチ（開発用）:
