@@ -6,18 +6,18 @@
 
 以下の4行のコメントを外し、メールアドレスを書き換えます。
 
-<pre>
+```ruby
     #config.middleware.use '::ExceptionNotifier',
     #  :email_prefix => "[EnjuLeaf] ",
     #  :sender_address => %{"notifier" <notifier@example.com>},
     #  :exception_recipients => %w{exceptions@example.com}`
-</pre>
+```
 
 * config/environments/production.rb
 
 以下の10行のコメントを外し、SMTPサーバやユーザ名・パスワード（認証が必要な場合）を指定します。
 
-<pre>
+```ruby
   #config.action_mailer.delivery_method = :smtp
   #config.action_mailer.smtp_settings = {
   #  :address              => "smtp.example.jp",
@@ -28,18 +28,16 @@
   #  :authentication       => 'plain',
   #  :enable_starttls_auto => true
   #}
-</pre>
+```
 
 ## 設定例
 
-<pre>
-    config.middleware.use '::ExceptionNotifier',
-      :email_prefix => "[EnjuLeaf] ",
-      :sender_address => %{"notifier" <youraddress@example.jp>},
-      :exception_recipients => %w{youraddress@example.jp tanabe@mwr.mediacom.keio.ac.jp}
-</pre>
+```ruby
+  config.middleware.use '::ExceptionNotifier',
+    :email_prefix => "[EnjuLeaf] ",
+    :sender_address => %{"notifier" <youraddress@example.jp>},
+    :exception_recipients => %w{youraddress@example.jp tanabe@mwr.mediacom.keio.ac.jp}
 
-<pre>
   config.action_mailer.delivery_method = :smtp
   config.action_mailer.smtp_settings = {
     :address              => "smtp.example.jp",
@@ -50,4 +48,4 @@
     :authentication       => 'plain',
     :enable_starttls_auto => true
   }
-</pre>
+```
