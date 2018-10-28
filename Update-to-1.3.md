@@ -32,7 +32,7 @@ $ bundle install --path vendor/bundle
 $ rails g enju_leaf:setup
 ```
 
-Procfileを以下の内容で修正します。
+Procfileを以下の内容に変更します。
 
 ```sh
 $ vi Procfile
@@ -55,7 +55,7 @@ $ cp ../old_enju/.env .
 自動起動の設定を更新します。
 
 ```sh
-$ sudo foreman export systemd /etc/systemd/system -u enju -a enju_leaf
+$ sudo foreman export systemd /etc/systemd/system -u vagrant -a enju_leaf
 $ sudo systemctl daemon-reload
 ```
 
@@ -71,10 +71,11 @@ Redisのキャッシュをクリアします。
 $ rails runner -e production 'Rails.cache.clear'
 ```
 
-Enjuを起動します。
+Enjuとnginx再起動します。
 
 ```sh
 $ sudo systemctl start enju_leaf.target
+$ sudo systemctl restart nginx
 ```
 
 Solrのインデックスを再作成します。
@@ -82,3 +83,5 @@ Solrのインデックスを再作成します。
 ```
 $ rake sunspot:reindex RAILS_ENV=production
 ```
+
+http://localhost:8080 を開き、アクセスできることを確認します。
