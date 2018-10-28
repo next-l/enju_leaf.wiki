@@ -49,6 +49,7 @@ web: bundle exec rails s -e production -p 3000
 $ cp ../old_enju/config/database.yml config/
 $ rm db/migrate/*
 $ cp ../old_enju/db/migrate/* db/migrate/
+$ cp ../old_enju/.env .
 ```
 
 自動起動の設定を更新します。
