@@ -54,6 +54,24 @@ $ cp ../old_enju/app/models/user.rb app/models/
 $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 ```
 
+app/controllers/application_controller.rb を編集します。
+
+```
+$ vi app/controllers/application_controller.rb
+```
+
+変更前:
+
+```
+  protect_from_forgery with: :exception
+```
+
+変更後:
+
+```
+  protect_from_forgery with: :exception, prepend: true
+```
+
 自動起動の設定を更新します。
 
 ```sh
