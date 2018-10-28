@@ -50,6 +50,8 @@ $ cp ../old_enju/config/database.yml config/
 $ rm db/migrate/*
 $ cp ../old_enju/db/migrate/* db/migrate/
 $ cp ../old_enju/.env .
+$ cp ../old_enju/app/models/user.rb app/models/
+$ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 ```
 
 自動起動の設定を更新します。
