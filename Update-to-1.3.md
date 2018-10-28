@@ -40,7 +40,7 @@ $ vi Procfile
 
 ```
 resque: bundle exec rake environment resque:work QUEUE=mailers,enju_leaf TERM_CHILD=1 RAILS_ENV=production
-web: bundle exec rails s -e production
+web: bundle exec rails s -e production -p 3000
 ```
 
 設定ファイルをコピーします。
@@ -70,24 +70,6 @@ $ vi app/controllers/application_controller.rb
 
 ```
   protect_from_forgery with: :exception, prepend: true
-```
-
-/etc/nginx/sites-enabled/enju_leaf を編集します。
-
-```sh
-$ sudo vi /etc/nginx/sites-enabled/enju_leaf
-```
-
-変更前:
-
-```
-    proxy_pass http://localhost:3000;
-```
-
-変更後:
-
-```
-    proxy_pass http://localhost:5200;
 ```
 
 自動起動の設定を更新します。
