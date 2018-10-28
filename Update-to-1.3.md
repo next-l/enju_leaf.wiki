@@ -27,7 +27,7 @@ $ sudo gem install rails -v=5.1.6
 ```sh
 $ rails _5.1.6_ new enju -d postgresql --skip-bundle \
  -m https://gist.github.com/nabeta/6c56f0edf5cc1c80d9c655c2660a9c59.txt
-$ cd enju13
+$ cd enju
 $ bundle install --path vendor/bundle
 $ rails g enju_leaf:setup
 ```
