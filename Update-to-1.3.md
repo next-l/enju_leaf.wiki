@@ -56,7 +56,7 @@ $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 
 app/controllers/application_controller.rb を編集します。
 
-```
+```sh
 $ vi app/controllers/application_controller.rb
 ```
 
