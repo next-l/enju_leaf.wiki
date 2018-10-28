@@ -61,7 +61,7 @@ $ sudo systemctl daemon-reload
 CSSとJavascriptのキャッシュを再作成します。
 
 ```
-$ rake asets:precompile
+$ rake assets:precompile
 ```
 
 Redisのキャッシュをクリアします。
