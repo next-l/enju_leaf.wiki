@@ -137,7 +137,7 @@ $ gem install foreman whenever
 
 - リリース版:
 ```bash
-$ rails _5.1.6_ new your_enju -d postgresql --skip-bundle \
+$ rails _5.1.6_ new your_enju -d postgresql --skip-bundle --skip-turbolinks \
  -m https://gist.github.com/nabeta/6c56f0edf5cc1c80d9c655c2660a9c59.txt 
 ```
 
