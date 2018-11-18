@@ -143,7 +143,8 @@ $ rails _5.1.6_ new your_enju -d postgresql --skip-bundle --skip-turbolinks \
 
 - 1.3ブランチ（開発用）:
 ```
-$ rails _5.1.6_ new your_enju -m https://gist.github.com/nabeta/04a59bff6620a85e8ebb323bb31f5ec6.txt -d postgresql --skip-bundle
+$ rails _5.1.6_ new your_enju -d postgresql --skip-bundle --skip-turbolinks \
+ -m https://gist.github.com/nabeta/04a59bff6620a85e8ebb323bb31f5ec6.txt 
 ```
 
 - masterブランチ（開発用）:
