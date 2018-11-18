@@ -1,3 +1,7 @@
+# enju_leafでのRails4.2系から5.1系へのアップグレード
+
+[enju_leaf-1.3系へのアップデート](https://github.com/next-l/enju_leaf/wiki/Update-to-1.3)を参照してください。
+
 # enju_leafでのRails3.2系から4.2系へのアップグレード
 
 アプリケーションを停止し、バックアップを取ります。バックアップを取らずにアップグレードを行わないでください。
