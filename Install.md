@@ -261,7 +261,7 @@ $ echo RAILS_ENV=production >> .env
 $ foreman start
 ```
 
-以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
+以下のようなメッセージが表示されたら、Webブラウザで http://localhost:5200 を開いてください。
 初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
 
 ```
