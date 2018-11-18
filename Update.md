@@ -2,7 +2,29 @@
 
 - 1.2系から1.3系へのアップデートについては、[[Update-to-1.3]]を参照してください。
 
-以下のコマンドを実行した後、Enjuを再起動してください。
+## 1.3.0から1.3.1へのアップデート手順
+
+Gemfileを以下のように変更します。
+
+```ruby
+gem 'turbolinks', '~> 5' # この行を削除
+```
+
+app/models/user.rb を以下のように変更します。
+
+変更前:
+
+```ruby
+  devise :database_authenticatable, #:registerable,
+```
+
+変更後:
+
+```ruby
+  devise :database_authenticatable, :registerable,
+```
+
+最後に以下のコマンドを実行し、Enjuを再起動してください。
 
 ```sh
 $ bundle update
