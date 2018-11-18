@@ -10,7 +10,7 @@ enju_leaf-1.1.0.rc12以降の仮想マシンは、[Vagrant Cloud](https://vagran
 ```sh
 $ git clone https://github.com/next-l/enju_leaf_vm.git
 $ cd enju_leaf_vm
-$ git checkout 1.2
+$ git checkout 1.3
 ```
 
 仮想マシンを起動します。初めて実行するときは多少時間がかかります。
