@@ -243,7 +243,7 @@ your_enjuディレクトリにあるProcfileを編集します。
 redis: redis-server # すでにredis-serverが自動起動している場合や、Amazon EC2での場合は、不要。
 solr: bundle exec rake sunspot:solr:run # すでにSolrが自動起動している場合はコメントアウト。EC２での場合、必要。
 resque: bundle exec rake environment resque:work QUEUE=enju_leaf,mailers TERM_CHILD=1
-web: bundle exec rails s -b 0.0.0.0 # -b 0.0.0.0 は直接ブラウザアクセスする場合のみ必要
+web: bundle exec rails s -b 0.0.0.0 -p 3000 # -b 0.0.0.0 は直接ブラウザアクセスする場合のみ必要
 ```
 
 環境変数を保存するファイルに追記します。
@@ -262,7 +262,7 @@ $ echo RAILS_ENV=production >> .env
 $ foreman start
 ```
 
-以下のようなメッセージが表示されたら、Webブラウザで http://localhost:5200 を開いてください。
+以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
 初期アカウントは "enjuadmin", パスワードは "adminpassword" です。
 
 ```
