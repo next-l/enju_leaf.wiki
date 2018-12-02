@@ -15,14 +15,10 @@ $ vi Gemfile
 # gem 'pg' がコメントアウトされておらず、有効となっていることを確認
 gem 'pg'
 
-# コメントを削除
-gem 'unicorn'
-
-# 以下の行を追加
-gem "rails_12factor"
+# 中略
 
 # 以下の行をコメントアウト
-# gem 'sunspot_solr', '~> 2.2.7'
+# gem 'sunspot_solr', '~> 2.3.0'
 ```
 
 依存ライブラリをインストールします。
@@ -56,10 +52,10 @@ Solrをインストールします。
 
 ```bash
 # ここからAmazon EC2のサーバでの作業
-$ wget http://archive.apache.org/dist/lucene/solr/5.5.4/solr-5.5.4.tgz
-$ tar zxvf solr-5.5.4.tgz
-$ cd solr-5.5.4
-$ sudo ./bin/install_solr_service.sh ~/solr-5.5.4.tgz
+$ wget http://archive.apache.org/dist/lucene/solr/6.6.5/solr-6.6.5.tgz
+$ tar zxvf solr-6.6.5.tgz
+$ cd solr-6.6.5
+$ sudo ./bin/install_solr_service.sh ~/solr-6.6.5.tgz
 ```
 
 Solrの設定ファイルを作成・コピーします。
@@ -101,21 +97,14 @@ $ heroku addons:create heroku-postgresql:hobby-dev -a enju-sample
 $ heroku addons:create heroku-redis:hobby-dev -a enju-sample
 ```
 
-Herokuでcharlock_holmesを使用するための設定を行います。
-
-```bash
-$ heroku buildpacks:add --index 1 https://github.com/heroku/heroku-buildpack-apt
-$ heroku buildpacks:add --index 2 heroku/ruby
-```
-
-Aptfileを以下の内容で作成します。
+Herokuでcharlock_holmesを使用するための設定を行います。Aptfileを以下の内容で作成します。
 
 ```sh
 $ vi Aptfile
 ```
 
 ```
-libicu52
+build-essential
 libicu-dev
 ```
 
@@ -125,39 +114,11 @@ Solrの接続先を、最初に作成したAmazon EC2上のサーバに変更し
 $ heroku config:set SOLR_URL=http://172.30.0.1:8983/solr/default -a enju-sample
 ```
 
-config/unicorn.rb を以下の内容で作成します。
-
-```ruby
-# config/unicorn.rb
-worker_processes Integer(ENV["WEB_CONCURRENCY"] || 3)
-timeout 15
-preload_app true
-
-before_fork do |server, worker|
-  Signal.trap 'TERM' do
-    puts 'Unicorn master intercepting TERM and sending myself QUIT instead'
-    Process.kill 'QUIT', Process.pid
-  end
-
-  defined?(ActiveRecord::Base) and
-    ActiveRecord::Base.connection.disconnect!
-end
-
-after_fork do |server, worker|
-  Signal.trap 'TERM' do
-    puts 'Unicorn worker intercepting TERM and doing nothing. Wait for master to send QUIT'
-  end
-
-  defined?(ActiveRecord::Base) and
-    ActiveRecord::Base.establish_connection
-end
-```
-
 Procfileを以下のように編集します。
 
 ```ruby
 # 変更前: web: bundle exec rails s
-web: bundle exec unicorn -p $PORT -c ./config/unicorn.rb
+web: bundle exec puma C ./config/puma.rb
 ```
 
 リポジトリにファイルを追加し、コミットします。
