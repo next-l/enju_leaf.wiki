@@ -1,25 +1,10 @@
 今後のロードマップです。
 
-## Version 1.2
+## Version 1.4
 
-2016年11月リリースを予定。
-
-* 機能追加：
-  * 書影取得元を追加、設定追加
-  * 表記ゆれ検索に対応
-* 依存ライブラリの変更（下記参照）
-* 動作環境の変更：古いRuby 1.9以下およびRuby on Rails 3以下の環境への対応をやめる
-* 詳細： https://github.com/next-l/enju_leaf/milestones/1.2.0
-
-## Version 1.3
-
-2018年内のリリースを予定。
-
-* 動作環境の変更: Ruby 2.3、Rails 5.1、Solr 6.6への対応、ならびにそれ以前へのサポート中止
+* Rails 5.2への対応
 
 ## Version 2.0
-
-リリースを予定。
 
 * ユーザ向けUIの変更（Bootstrap化）
 * 検索エンジンの変更（ElasticSearch化）
@@ -58,10 +43,6 @@ enju_seedはユーザ管理用モジュールとして再利用
 その他は[IssuesのMilestone](https://github.com/nabeta/enju_leaf/issues?sort=created&direction=desc&state=open&page=1&milestone=2)を参照のこと。
 -->
 
-## Version 1.1
-
-https://github.com/next-l/enju_leaf/milestones/1.1.0
-
 ## 2016-07-30 のEnju WS で議論して決めた Enjuが対応するDBMSの方針
 
 ### 現状：
@@ -85,6 +66,10 @@ DBMSを3つもサポートするのは、アップデート用のスクリプト
 コスト減をはかりたいという目的のため。
 
 <!--
+## Version 1.1
+
+https://github.com/next-l/enju_leaf/milestones/1.1.0
+
 ### 本体
 * <s>動作にRuby 1.9.2以上を必要とする</s>（作業済み）
 * 利用者の個人情報管理を別アプリケーションに分離。<s>現在のUserモデルとPatronモデルの関連は削除</s>（作業済み）
@@ -97,4 +82,25 @@ DBMSを3つもサポートするのは、アップデート用のスクリプト
 * <s>デフォルトで使用するデータベースをSQLite3に変更</s> （作業済み）
 * 受入ワークフローの改善
 * <s>多言語表示のための入力書式をYAMLに変更。"ja:日本語の文章"ではなく、"ja: 日本語の文章"とする（キーの前にスペースを含める）必要がある</s> （作業済み）
+
+### 過去のロードマップ
+
+## Version 1.2
+
+2016年11月リリース。
+
+* 機能追加：
+  * 書影取得元を追加、設定追加
+  * 表記ゆれ検索に対応
+* 依存ライブラリの変更（下記参照）
+* 動作環境の変更：古いRuby 1.9以下およびRuby on Rails 3以下の環境への対応をやめる
+* 詳細： https://github.com/next-l/enju_leaf/milestones/1.2.0
+
+## Version 1.3
+
+2018年11月リリース。
+
+* 動作環境の変更: Ruby 2.3、Rails 5.1、Solr 6.6への対応、ならびにそれ以前へのサポート中止
+
 -->
+
