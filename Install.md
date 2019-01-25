@@ -149,7 +149,8 @@ $ rails _5.1.6_ new your_enju -d postgresql --skip-bundle --skip-turbolinks \
 
 - masterブランチ（開発用）:
 ```
-$ rails new your_enju -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt -d postgresql --skip-bundle
+$ rails new enju_leaf_master -d postgresql --skip-bundle --skip-turbolinks \
+ -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt
 ```
 
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
