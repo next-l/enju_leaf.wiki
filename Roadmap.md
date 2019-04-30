@@ -10,7 +10,7 @@
 
 | 用途 | 1.1（1.1ブランチ） | 1.2（1.2ブランチ） | 1.3（1.3ブランチ） | 2.0（masterブランチ） |
 |-----------|------------|------------|------------|------------|
-| Ruby | <s>1.9.3</s>2.0以降（2016年4月以降 [※参考 #850](https://github.com/next-l/enju_leaf/issues/850) ） | 2.1以降 | 2.3以降 | 2.4以降? |
+| Ruby | <s>1.9.3</s>2.0以降（2016年4月以降 [※参考 #850](https://github.com/next-l/enju_leaf/issues/850) ） | 2.1以降 | 2.3以降 | 2.5以降? |
 | Rails | 3.2/4.1/4.2 | 4.2 | 5.1/5.2 | 6.0? |
 | ユーザ向けUI | [enju_flower](https://github.com/next-l/enju_flower) | enju_biblioに統合 | ← | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? [参考1](http://www.kunimiya.info/blog/2014/05/17/ndl-labsearch-client/) |
 | データベース | SQLite3/MySQL/PostgreSQL | ← | ← | PostgreSQL >= 9.6 |
