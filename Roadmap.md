@@ -18,7 +18,7 @@
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | devise | ← | devise ~~[omniauth-identity](https://github.com/intridea/omniauth-identity)? [参考1](http://www.hsbt.org/diary/20150120.html#p01) [参考2](http://railscasts.com/episodes/304-omniauth-identity?language=ja&view=asciicast)~~ |
 | 認可管理 | [cancancan](https://github.com/CanCanCommunity/cancancan) | [pundit](https://github.com/elabs/pundit) | ← | ← |
 | 非同期処理 | [resque](https://github.com/resque/resque)のみ | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ← | ← |
-| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | paperclip | ← | [shrine](https://github.com/janko-m/shrine), [ActiveStorage](http://guides.rubyonrails.org/active_storage_overview.html) |
+| ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | paperclip | ← | [ActiveStorage](http://guides.rubyonrails.org/active_storage_overview.html) |
 | 多言語表示 | [globalize](https://github.com/globalize/globalize)| globalize | ← | [json_translate](https://github.com/cfabianski/json_translate) |
 | Bootstrap化 | × | ← | ← | ○ |
 | モバイル画面振り分け | [mobylette](https://github.com/tscolari/mobylette) | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | ← |
