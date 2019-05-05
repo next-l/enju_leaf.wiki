@@ -137,13 +137,13 @@ $ gem install foreman whenever
 
 - リリース版:
 ```bash
-$ rails new your_enju -d postgresql --skip-bundle --skip-turbolinks \
+$ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
  -m https://gist.github.com/nabeta/6c56f0edf5cc1c80d9c655c2660a9c59.txt 
 ```
 
 - 1.3ブランチ（開発用）:
 ```
-$ rails new your_enju -d postgresql --skip-bundle --skip-turbolinks \
+$ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
  -m https://gist.github.com/nabeta/04a59bff6620a85e8ebb323bb31f5ec6.txt 
 ```
 
