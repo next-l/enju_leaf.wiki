@@ -224,7 +224,7 @@ enju_leafのインストールスクリプトを実行します。
 ```bash
 $ rails g enju_leaf:setup
 $ RAILS_ENV=production rails g enju_leaf:quick_install
-$ RAILS_ENV=production rails g enju_leaf:seed # masterブランチのみ
+$ RAILS_ENV=production rails g enju_leaf:seed # 開発版（masterブランチ、1.3ブランチ）のみ
 ```
 
 以下のような出力があれば、インストールスクリプトの実行は成功しています。
