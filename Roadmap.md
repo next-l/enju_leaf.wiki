@@ -10,7 +10,7 @@
 | Rails | 5.1/5.2 | 5.2 | 6.0? |
 | ユーザ向けUI | enju_biblioに統合 | ← | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? [参考1](http://www.kunimiya.info/blog/2014/05/17/ndl-labsearch-client/) |
 | データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 9.6 | ← |
-| DB構造再設計| × | △ (json_translate) | ○ |
+| [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | △ (json_translate) | ○ |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | ← | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) |
 | 認証管理 | [devise](https://github.com/plataformatec/devise) | ← | ← |
 | 認可管理 | [pundit](https://github.com/elabs/pundit) | ← | ← |
