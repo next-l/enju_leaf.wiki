@@ -1,9 +1,5 @@
 今後のロードマップです。
 
-## Version 2.0
-
-### 依存ライブラリの変更
-
 | 用途 | 1.3（1.3ブランチ） | 2.0（masterブランチ） | 2.1 |
 |-----------|------------|------------|------------|
 | Ruby | 2.3以降 | ← | 2.5以降? |
@@ -23,6 +19,8 @@
 | 設定ファイル管理 | [dotenv-rails](https://github.com/bkeepers/dotenv) | ← | ← |
 | フォームの動的追加 | [cocoon](https://github.com/nathanvda/cocoon) | ← | ← |
 | 受入時の著者名自動補完 | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | ← | [typeahead](http://typeahead.js.org) |
+
+1.2以前のロードマップは [[OldRoadmap]]を参照してください。
 
 ## 2016-07-30 のEnju WS で議論して決めた Enjuが対応するDBMSの方針
 
