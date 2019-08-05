@@ -115,7 +115,7 @@ Rubyがインストールされているかどうかを確認します。以下�
 
 ```bash
 $ ruby -v
-ruby 2.4.4p296 (2018-03-28 revision 63013) [x86_64-darwin17]
+ruby 2.6.3p62 (2019-04-16 revision 67580) [x86_64-linux]
 ```
 
 Ruby 2.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
@@ -126,7 +126,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails
+$ gem install rails -v 5.2.3
 $ gem install foreman whenever
 ```
 
