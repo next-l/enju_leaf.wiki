@@ -24,13 +24,13 @@
 ### サーバ側
 
 * Ruby 2.3以上 （2.5以上を推奨）
-* Ruby on Rails 5.1（5.2系を強く推奨。4.2以前からは[[UpgradingRails]]を参照してアップデートしてください）。
+* Ruby on Rails 5.1（5.2系を強く推奨。4.2以前からは[[UpgradingRails]]を参照してアップデートしてください）
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
 * PostgreSQL 9.4以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
   * Next-L Enjuは、将来のバージョンではPostgreSQLのみをサポートする予定です。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
   * masterブランチを使用する場合はpgcrypto拡張が必要です。
-* [ImageMagick](http://www.imagemagick.org/script/index.php)
-* [Redis](http://redis.io/)
+* [ImageMagick](https://imagemagick.org/)
+* [Redis](https://redis.io/)
 * Apache Solr 5.5 以上 (7.x系は未検証）
 
 ### クライアント側
