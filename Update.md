@@ -4,6 +4,14 @@
 
 ## 1.3.1, 1.3.2から1.3.3.1へのアップデート手順
 
+Rails 4.x系のころからEnjuをインストールしていて``app/models/application_record.rb``が存在しない場合、以下の内容で作成します。
+
+```ruby
+class ApplicationRecord < ActiveRecord::Base
+  self.abstract_class = true
+end
+```
+
 Gemfileに以下の行を追加してください。
 
 ```
