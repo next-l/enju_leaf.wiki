@@ -51,7 +51,7 @@ $ yarn add jquery-migrate jquery-colorbox jquery-powertip
 CSSとJavascriptのキャッシュを再作成します。
 
 ```
-$ rake assets:precompile
+$ rake assets:precompile RAILS_ENV=production
 ```
 
 Redisのキャッシュをクリアします。
