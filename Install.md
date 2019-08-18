@@ -51,11 +51,14 @@
 Debianは9.5以降、Ubuntuは16.04以降を推奨します。
 
 ```bash
+$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+$ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 $ sudo apt-get update
 $ sudo apt-get install ruby ruby-dev
 $ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
  openjdk-8-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev
+$ sudo apt-get install yarn
 ```
 
 ### CentOS
