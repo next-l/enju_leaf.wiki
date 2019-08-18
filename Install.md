@@ -63,19 +63,19 @@ CentOSは6.10以降、もしくは7.5以降を推奨します。以下の例はC
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
-$ sudo yum install rh-ruby24-ruby-devel
+$ sudo yum install rh-ruby25-ruby-devel
 $ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
 ```
 
-Ruby 2.4を使用する設定を行います。
-/etc/profile.d/enableruby24.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
+Ruby 2.5を使用する設定を行います。
+/etc/profile.d/enableruby25.sh を以下の内容で作成したあと、いったんログアウトして、再度ログインしてください。
 
 ```bash
 #!/bin/bash
-source /opt/rh/rh-ruby24/enable
-export X_SCLS="`scl enable rh-ruby24 'echo $X_SCLS'`"
+source /opt/rh/rh-ruby25/enable
+export X_SCLS="`scl enable rh-ruby25 'echo $X_SCLS'`"
 ```
 
 ```bash
@@ -118,7 +118,7 @@ $ ruby -v
 ruby 2.6.3p62 (2019-04-16 revision 67580) [x86_64-linux]
 ```
 
-Ruby 2.3以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
+Ruby 2.5以上がインストールされておらず、またお使いのOSのパッケージに存在しない場合、 [rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールしてください。
 
 ## Railsのインストール
 
@@ -141,10 +141,10 @@ $ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
  -m https://gist.github.com/nabeta/6c56f0edf5cc1c80d9c655c2660a9c59.txt 
 ```
 
-- 1.3ブランチ（開発用）:
+- 2.0ブランチ（開発用）:
 ```
-$ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
- -m https://gist.github.com/nabeta/04a59bff6620a85e8ebb323bb31f5ec6.txt 
+$ rails new enju_leaf_20 -d postgresql --skip-bundle --skip-turbolinks \
+ -m https://gist.github.com/nabeta/7effc916c91549e3c5a518960df4bd0e.txt 
 ```
 
 - masterブランチ（開発用）:
