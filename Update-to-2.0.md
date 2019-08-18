@@ -8,22 +8,10 @@ Enjuを停止します。
 $ sudo systemctl stop enju_leaf.target
 ```
 
-Gemfileを編集します。
-
-```sh
-# gem 'rails '5.1.6'
-gem 'rails', '5.2.3'
-```
-
-依存パッケージを更新します。
-
-```sh
-$ bundle update
-```
-
 新しいEnjuを途中までセットアップします。
 
 ```sh
+$ gem install rails -v=5.2.3
 $ rails _5.2.3_ new enju -d postgresql --skip-bundle --skip-turbolinks \
  -m https://gist.github.com/nabeta/7effc916c91549e3c5a518960df4bd0e.txt 
 $ cd enju
