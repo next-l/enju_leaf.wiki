@@ -32,6 +32,7 @@
 * [ImageMagick](https://imagemagick.org/)
 * [Redis](https://redis.io/)
 * [Apache Solr](https://lucene.apache.org/solr/) 5.5 以上 (7.x系は未検証）
+* [yarn](https://yarnpkg.com/lang/ja/)
 
 ### クライアント側
 
