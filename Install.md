@@ -95,11 +95,11 @@ $ sudo systemctl start postgresql
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
-# 以下はOSX 10.10, Xcode 6.0.1での例です。Rubyのバージョン(2.4.4)は適宜最新版に変更してください
-$ brew install rbenv ruby-build imagemagick node redis
+# 以下はOSX 10.10, Xcode 6.0.1での例です。Rubyのバージョン(2.6.3)は適宜最新版に変更してください
+$ brew install rbenv ruby-build imagemagick node redis yarn
 $ brew install openssl readline icu4c
-$ rbenv install 2.4.4
-$ rbenv global 2.4.4
+$ rbenv install 2.6.3
+$ rbenv global 2.6.3
 $ source ~/.profile
 ```
 
