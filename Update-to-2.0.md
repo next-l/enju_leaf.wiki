@@ -1,0 +1,80 @@
+# 2.0系へのアップデート
+
+以下の例では、配布中の仮想マシンでの作業を想定しています。
+
+Enjuを停止します。
+
+```sh
+$ sudo systemctl stop enju_leaf.target
+```
+
+Gemfileを編集します。
+
+```sh
+# gem 'rails '5.1.6'
+gem 'rails', '5.2.3'
+```
+
+新しいEnjuを途中までセットアップします。
+
+```sh
+$ rails _5.2.3_ new enju -d postgresql --skip-bundle --skip-turbolinks \
+ -m https://gist.github.com/nabeta/7effc916c91549e3c5a518960df4bd0e.txt 
+$ cd enju
+$ bundle install --path vendor/bundle
+$ rails g enju_leaf:setup
+```
+
+設定ファイルをコピーします。
+
+```sh
+$ cp ../old_enju/config/database.yml config/
+$ rm db/migrate/*
+$ cp ../old_enju/db/migrate/* db/migrate/
+$ cp ../old_enju/.env .
+$ cp ../old_enju/app/models/user.rb app/models/
+$ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
+```
+
+マイグレーションファイルをインストールします。
+
+```
+$ rake enju_circulation_engine:install:migrations
+```
+
+yarnをインストールし、JavaScriptのライブラリをインストールします。
+
+```
+$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+$ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+$ sudo apt update
+$ sudo apt install yarn
+$ yarn add jquery-migrate jquery-colorbox jquery-powertip
+```
+
+CSSとJavascriptのキャッシュを再作成します。
+
+```
+$ rake assets:precompile
+```
+
+Redisのキャッシュをクリアします。
+
+```
+$ rails runner -e production 'Rails.cache.clear'
+```
+
+Enjuとnginxを再起動します。
+
+```sh
+$ sudo systemctl start enju_leaf.target
+$ sudo systemctl restart nginx
+```
+
+Solrのインデックスを再作成します。
+
+```
+$ rake sunspot:reindex RAILS_ENV=production
+```
+
+http://localhost:8080 を開き、アクセスできることを確認します。
