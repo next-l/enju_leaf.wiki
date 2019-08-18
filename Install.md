@@ -68,6 +68,8 @@ $ sudo yum install rh-ruby25-ruby-devel
 $ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
+$ curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | sudo tee /etc/yum.repos.d/yarn.repo
+$ sudo yum install yarn
 ```
 
 Ruby 2.5を使用する設定を行います。
