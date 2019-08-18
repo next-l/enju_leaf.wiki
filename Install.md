@@ -31,7 +31,7 @@
   * masterブランチを使用する場合はpgcrypto拡張が必要です。
 * [ImageMagick](https://imagemagick.org/)
 * [Redis](https://redis.io/)
-* Apache Solr 5.5 以上 (7.x系は未検証）
+* [Apache Solr](https://lucene.apache.org/solr/) 5.5 以上 (7.x系は未検証）
 
 ### クライアント側
 
