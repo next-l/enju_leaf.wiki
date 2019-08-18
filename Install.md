@@ -166,6 +166,7 @@ $ cd your_enju
 $ bundle -j4 --path vendor/bundle
 # homebrewのバージョンが0.9以降でnokogiriのインストールがエラーになる場合、http://nokogiri.org/tutorials/installing_nokogiri.html を参照し、手動でlibiconvをインストールしておく必要がある。wgetが使えない場合は、curl -Oに置き換えて行う。
 $ bundle install
+$ yarn install
 ```
 
 ***
