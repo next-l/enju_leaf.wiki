@@ -48,6 +48,8 @@ $ sudo apt install yarn
 $ yarn add jquery-migrate jquery-colorbox jquery-powertip
 ```
 
+データ移行スクリプトを実行します。(TBD)
+
 CSSとJavascriptのキャッシュを再作成します。
 
 ```
