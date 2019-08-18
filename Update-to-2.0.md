@@ -34,7 +34,7 @@ $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 マイグレーションファイルをインストールし、データベースの更新作業を行います。
 
 ```
-$ rake enju_circulation_engine:install:migrations
+$ rake railties_engine:install:migrations
 $ rake db:migrate RAILS_ENV=production
 ```
 
