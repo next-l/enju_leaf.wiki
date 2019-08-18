@@ -2,10 +2,11 @@
 
 以下の例では、配布中の仮想マシンでの作業を想定しています。
 
-Enjuを停止します。
+Enjuを停止し、アップデート前のEnjuのディレクトリをリネームします。
 
 ```sh
 $ sudo systemctl stop enju_leaf.target
+$ mv enju old_enju
 ```
 
 新しいEnjuを途中までセットアップします。
