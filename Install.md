@@ -155,7 +155,7 @@ $ rails new enju_leaf_20 -d postgresql --skip-bundle --skip-turbolinks \
 
 - masterブランチ（開発用）:
 ```
-$ rails new enju_leaf_master -d postgresql --skip-bundle --skip-turbolinks \
+$ rails new enju_leaf_master -d postgresql --skip-turbolinks \
  -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt
 ```
 
