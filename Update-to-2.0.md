@@ -25,7 +25,7 @@ $ rails g enju_leaf:setup
 ```sh
 $ cp ../old_enju/config/database.yml config/
 $ rm db/migrate/*
-$ cp ../old_enju/db/migrate/* db/migrate/
+$ cp -a ../old_enju/db/migrate/ db/migrate/
 $ cp ../old_enju/.env .
 $ cp ../old_enju/app/models/user.rb app/models/
 $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
@@ -34,7 +34,7 @@ $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 マイグレーションファイルをインストールし、データベースの更新作業を行います。
 
 ```
-$ rake railties_engine:install:migrations
+$ rake railties:install:migrations
 $ rake db:migrate RAILS_ENV=production
 ```
 
