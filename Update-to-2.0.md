@@ -37,10 +37,20 @@ $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 $ cp -a ../old_enju/private .
 ```
 
-その他、カスタマイズしているテンプレートファイルがあればコピーします。
+その他、カスタマイズしているファイルがあればコピーします。
 
 ```sh
 $ cp -a ../old_enju/app/views/* app/views/
+$ cp -a ../old_enju/app/models/manifestation.rb app/models/
+```
+
+モデルの場合、継承元のクラスが`ActiveRecord::Base`から`ApplicationRecord`になっているので注意してください。
+
+```ruby
+# 変更前
+class Manifestation < ActiveRecord::Base
+# 変更後
+class Manifestation < ApplicationRecord
 ```
 
 マイグレーションファイルをインストールし、データベースの更新作業を行います。
