@@ -36,6 +36,7 @@ $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 ```
 $ rake railties:install:migrations
 $ rake db:migrate RAILS_ENV=production
+$ rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
 yarnをインストールし、JavaScriptのライブラリをインストールします。
