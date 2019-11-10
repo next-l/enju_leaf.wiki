@@ -48,7 +48,6 @@ $ cp -a ../old_enju/app/views/* app/views/
 ```
 $ rake railties:install:migrations
 $ rake db:migrate RAILS_ENV=production
-$ rake enju_leaf:upgrade RAILS_ENV=production
 ```
 
 yarnをインストールし、JavaScriptのライブラリをインストールします。
@@ -61,7 +60,11 @@ $ sudo apt install yarn
 $ yarn add jquery-migrate jquery-colorbox jquery-powertip
 ```
 
-データ移行スクリプトを実行します。(TBD)
+データ移行スクリプトを実行します。
+
+```sh
+$ rake enju_leaf:upgrade RAILS_ENV=production
+```
 
 CSSとJavascriptのキャッシュを再作成します。
 
