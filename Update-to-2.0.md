@@ -44,7 +44,7 @@ $ cp -a ../old_enju/app/views/* app/views/
 $ cp -a ../old_enju/app/models/manifestation.rb app/models/
 ```
 
-モデルの場合、継承元のクラスが`ActiveRecord::Base`から`ApplicationRecord`になっているので注意してください。
+モデルをカスタマイズしている場合、継承元のクラスを`ActiveRecord::Base`から`ApplicationRecord`に修正してください。
 
 ```ruby
 # 変更前
