@@ -31,6 +31,12 @@ $ cp ../old_enju/app/models/user.rb app/models/
 $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 ```
 
+アップロードしたファイルをコピーします。
+
+```sh
+$ cp -a ../old_enju/private .
+```
+
 マイグレーションファイルをインストールし、データベースの更新作業を行います。
 
 ```
