@@ -37,6 +37,12 @@ $ cp ../old_enju/app/controllers/application_controller.rb app/controllers/
 $ cp -a ../old_enju/private .
 ```
 
+その他、カスタマイズしているテンプレートファイルがあればコピーします。
+
+```sh
+$ cp -a ../old_enju/app/views/* app/views/
+```
+
 マイグレーションファイルをインストールし、データベースの更新作業を行います。
 
 ```
