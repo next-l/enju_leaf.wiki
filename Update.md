@@ -5,7 +5,7 @@
 
 - 1.2系から1.3系へのアップデートについては、[[Update-to-1.3]]を参照してください。
 
-## 1.3.1, 1.3.2から1.3.3.1へのアップデート手順
+## 1.3.1～1.3.3.1から1.3.4へのアップデート手順
 
 Rails 4.x系のころからEnjuをインストールしていて``app/models/application_record.rb``が存在しない場合、以下の内容で作成します。
 
@@ -25,6 +25,8 @@ gem 'rails-i18n'
 
 ```sh
 $ bundle update
+$ rake enju_biblio_engine:install:migrations
+$ rake db:migrate RAILS_ENV=production
 ```
 
 ## 1.3.0から1.3.1へのアップデート手順
