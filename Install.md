@@ -149,7 +149,7 @@ $ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
 
 - 2.xブランチ（開発用）:
 ```
-$ rails new enju_leaf_20 -d postgresql --skip-bundle --skip-turbolinks \
+$ rails new enju_leaf_20 -d postgresql --skip-turbolinks \
  -m https://gist.github.com/nabeta/a78bcca664abf0fbf4e65bc92432bd55.txt 
 ```
 
