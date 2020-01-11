@@ -7,6 +7,12 @@
 
 ## 1.3.1～1.3.3.1から1.3.4へのアップデート手順
 
+1.3.4.rc.1の場合は、Gemfileの``enju_leaf``の行を以下のように変更します。
+
+```
+gem 'enju_leaf', '~> 1.3.4.rc.1'
+```
+
 Rails 4.x系のころからEnjuをインストールしていて``app/models/application_record.rb``が存在しない場合、以下の内容で作成します。
 
 ```ruby
