@@ -13,7 +13,7 @@
 | 非同期処理 | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ← | ← |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | ← | [ActiveStorage](http://guides.rubyonrails.org/active_storage_overview.html) |
 | 多言語表示 | [globalize](https://github.com/globalize/globalize) | [json_translate](https://github.com/cfabianski/json_translate) | ← |
-| Bootstrap化 | × | ← | ○ |
+| Bootstrap化 | × | ○ | ← |
 | モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | ← |
 | パラメータ受け取り | Rails本体で対応 (strong_parameters) | ← | ← |
 | 設定ファイル管理 | [dotenv-rails](https://github.com/bkeepers/dotenv) | ← | ← |
