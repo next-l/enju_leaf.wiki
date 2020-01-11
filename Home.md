@@ -8,11 +8,11 @@
 This is a project page for Next-L Enju Leaf, an open source integrated library system.
 
 ## デモンストレーション (demonstration)
-* [http://enju.next-l.jp/](http://enju.next-l.jp/)
+* [https://enju.next-l.jp/](https://enju.next-l.jp/)
     * 最新の安定版が試せます
     * 標準機能の全て、および、発注管理モジュールの機能が試せます。
     * http://www.cloudcore.jp/vps/ の CV01 で動作させています。
-* [http://dev.next-l.jp/](http://dev.next-l.jp/)
+* [https://dev.next-l.jp/](https://dev.next-l.jp/)
     * 最新の開発版が試せます。開発に使っているので不安定だったり、起動していないこともあります。
     * http://www.cloudcore.jp/vps/ の CV02 で動作させています。
 * [http://enju.herokuapp.com/](http://enju.herokuapp.com/)
