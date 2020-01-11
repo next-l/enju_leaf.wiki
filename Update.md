@@ -24,6 +24,7 @@ end
 Gemfileに以下の行を追加してください。
 
 ```
+gem 'enju_inventory', '~> 0.3.1'
 gem 'rails-i18n'
 ```
 
