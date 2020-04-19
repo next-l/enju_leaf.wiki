@@ -149,13 +149,13 @@ $ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
 
 - 2.xブランチ（開発用）:
 ```
-$ rails new enju_leaf_20 -d postgresql --skip-turbolinks \
+$ rails new enju_leaf_20 --webpacker -d postgresql --skip-turbolinks \
  -m https://gist.github.com/nabeta/a78bcca664abf0fbf4e65bc92432bd55.txt 
 ```
 
 - masterブランチ（開発用）:
 ```
-$ rails new enju_leaf_master -d postgresql --webpack --skip-turbolinks \
+$ rails new enju_leaf_master --webpacker -d postgresql --webpack --skip-turbolinks \
  -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt
 ```
 
