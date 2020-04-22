@@ -73,6 +73,7 @@ $ sudo yum install rh-ruby25-ruby-devel
 $ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
+$ curl -sL https://rpm.nodesource.com/setup_12.x | sudo bash -
 $ curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | sudo tee /etc/yum.repos.d/yarn.repo
 $ sudo yum install yarn
 ```
