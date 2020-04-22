@@ -33,6 +33,7 @@
 * [Redis](https://redis.io/)
 * [Apache Solr](https://lucene.apache.org/solr/) 5.5 以上 (7.x系は未検証）
 * [yarn](https://yarnpkg.com/lang/ja/)
+* Node.js
 
 ### クライアント側
 
@@ -51,14 +52,15 @@
 Debianは9.5以降、Ubuntuは16.04以降を推奨します。
 
 ```bash
-$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 $ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+$ curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 $ sudo apt-get update
 $ sudo apt-get install ruby ruby-dev
 $ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
  openjdk-8-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev
-$ sudo apt-get install yarn
+$ sudo apt-get install nodejs yarn
 ```
 
 ### CentOS
