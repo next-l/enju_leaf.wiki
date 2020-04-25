@@ -108,7 +108,7 @@ Next-L Enju Leaf 2.0以降では、PostgreSQLのみをサポートすること�
     $ rake db:create:all
     ```
 
-1. pgloaderを実行し、データベースをSQLite3からPostgreSQLにコピーします。以下の例ではproduction環境のデータベースをコピーしています。
+1. pgloaderを実行し、データベースをSQLite3からPostgreSQLにコピーします。以下の例では、production環境のSQLite3のデータベースを、PostgreSQLの``enju_leaf_production``データベースにコピーしています。また、PostgreSQLのユーザ名は``enju``、パスワードは``enjupassword``としています。
 
     ```
     $ pgloader db/production.sqlite3 postgresql://enju:enjupassword@localhost/enju_leaf_production
