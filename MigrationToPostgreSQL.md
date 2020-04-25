@@ -111,7 +111,7 @@ Next-L Enju Leaf 2.0以降では、PostgreSQLのみをサポートすること�
 1. pgloaderを実行し、データベースをSQLite3からPostgreSQLにコピーします。以下の例ではproduction環境のデータベースをコピーしています。
 
     ```
-    $ pgloader db/production.sqlite3 postgresql:///enju_leaf_production
+    $ pgloader db/production.sqlite3 postgresql://enju:enjupassword@localhost/enju_leaf_production
     ```
 
 1. Enjuを起動し、ログインできることを確認します。
@@ -120,7 +120,7 @@ Next-L Enju Leaf 2.0以降では、PostgreSQLのみをサポートすること�
     $ foreman start
     ```
 
-1. 動作しない場合、設定ファイルを元に戻してください。
+1. 動作しない場合、設定ファイルを元に戻してください。また、出力されたエラーを[Issue](https://github.com/next-l/enju_leaf/issues)にてお知らせください。
 
     ```
     $ cp Gemfile.orig Gemfile
