@@ -2,7 +2,7 @@
 
 以下の例では、配布中の仮想マシンでの作業を想定しています。
 
-自分でSQLite・MySQLを用いてNext-L Enjuをインストールしている場合は、以下の手順でデータベースをPostgreSQLに移行する必要があります。  
+注意: 配布中の仮想マシンではなく、自分でSQLite・MySQLを用いてNext-L Enjuをインストールしている場合は、以下の手順でデータベースをPostgreSQLに移行する必要があります。  
 https://github.com/next-l/enju_leaf/wiki/MigrationToPostgreSQL
 
 Enjuを停止し、アップデート前のEnjuのディレクトリをリネームします。
