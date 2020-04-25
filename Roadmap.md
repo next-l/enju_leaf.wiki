@@ -8,7 +8,6 @@
 | データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 9.6 | ← |
 | [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | △ (json_translate) | ○ |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | ← | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) |
-| 非同期処理 | [ActiveJob](http://guides.rubyonrails.org/active_job_basics.html)で対応するライブラリ | ← | ← |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | ← | [ActiveStorage](http://guides.rubyonrails.org/active_storage_overview.html) |
 | 多言語表示 | [globalize](https://github.com/globalize/globalize) | [json_translate](https://github.com/cfabianski/json_translate) | ← |
 | Bootstrap化 | × | ○ | ← |
