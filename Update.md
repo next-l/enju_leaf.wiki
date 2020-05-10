@@ -34,6 +34,7 @@ gem 'rails-i18n'
 $ bundle update
 $ rake enju_biblio_engine:install:migrations
 $ rake db:migrate RAILS_ENV=production
+$ sudo systemctl restart enju_leaf.target
 ```
 
 ## 1.3.0から1.3.1へのアップデート手順
