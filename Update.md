@@ -28,7 +28,7 @@ gem 'enju_inventory', '~> 0.3.1'
 gem 'rails-i18n'
 ```
 
-Rails 5.2を使用している場合、``config/environments/production.rb``に以下を追加します。
+Rails 5.2を使用している場合、``config/environments/production.rb``を以下のように変更します。
 
 ```
 # 変更前
