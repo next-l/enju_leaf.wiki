@@ -28,6 +28,16 @@ gem 'enju_inventory', '~> 0.3.1'
 gem 'rails-i18n'
 ```
 
+Rails 5.2を使用している場合、``config/environments/production.rb``に以下を追加します。
+
+```
+# 変更前
+config.cache_store = :redis_cache_store, { url: ENV['REDIS_URL'], expires_in: 1.day }
+
+# 変更後
+config.cache_store = :redis_store, ENV['REDIS_URL'], { expires_in: 1.day 
+```
+
 その後、以下のコマンドを実行し、Enjuを再起動してください。
 
 ```sh
