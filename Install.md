@@ -26,7 +26,7 @@
 * Ruby 2.3以上 （2.5以上を推奨）
 * Ruby on Rails 5.2（4.2以前からは[[UpgradingRails]]を参照してアップデートしてください）
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
-* PostgreSQL 9.4以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
+* PostgreSQL 9.5以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
   * Next-L Enjuは、2.0以降ではPostgreSQLのみをサポートする予定です。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
   * masterブランチを使用する場合はpgcrypto拡張が必要です。
 * [ImageMagick](https://imagemagick.org/)
@@ -135,7 +135,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails -v 5.2.3
+$ gem install rails -v 5.2.4
 $ gem install foreman whenever
 ```
 
