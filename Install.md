@@ -233,7 +233,7 @@ enju_leafのインストールスクリプトを実行します。
 
 ```bash
 $ rails g enju_leaf:setup
-$ RAILS_ENV=production rails g enju_leaf:quick_install
+$ rails g enju_leaf:quick_install
 $ RAILS_ENV=production rails g enju_leaf:seed # 1.3.2以前は実行不要
 ```
 
