@@ -43,6 +43,7 @@ config.cache_store = :redis_store, ENV['REDIS_URL'], { expires_in: 1.day }
 ```sh
 $ bundle update
 $ rake enju_biblio_engine:install:migrations
+$ rake enju_inventory_engine:install:migrations
 $ rake db:migrate RAILS_ENV=production
 $ sudo systemctl restart enju_leaf.target
 ```
