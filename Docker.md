@@ -7,5 +7,6 @@ $ docker-compose build
 $ docker-compose up -d
 $ docker-compose run web rake db:create
 $ docker-compose run web rake db:migrate
+$ docker-compose run web rake enju_leaf:setup
 $ docker-compose run web rake db:seed
 ```
