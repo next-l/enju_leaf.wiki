@@ -15,9 +15,6 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 * [https://dev.next-l.jp/](https://dev.next-l.jp/)
     * 最新の開発版が試せます。開発に使っているので不安定だったり、起動していないこともあります。
     * http://www.cloudcore.jp/vps/ の CV02 で動作させています。
-* [http://enju.herokuapp.com/](http://enju.herokuapp.com/)
-    * 非同期処理関係の機能（インポート、エクスポート機能など）は有効になっていません。
-    * solrはEC2で動かしています。
 
 ## インストールとアップデート (install)
 
@@ -29,7 +26,7 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 
 ## マニュアル (manual)
 
-[マニュアル一覧](http://next-l.github.io/manual/) を参照してください。
+[マニュアル一覧](httpa://next-l.github.io/manual/) を参照してください。
 
 ## FAQ
 
