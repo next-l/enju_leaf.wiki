@@ -1,17 +1,17 @@
 今後のロードマップです。
 
-| 用途 | 1.3（1.3ブランチ） | 2.0 （2.xブランチ） | 3.0（masterブランチ） |
+| 用途 | 1.3（1.3ブランチ） | 1.4 （docker-1.4ブランチ） | masterブランチ |
 |-----------|------------|------------|------------|
-| Ruby | 2.3以降 | 2.5以降 | 2.5以降 |
-| Rails | 5.1/5.2 | 5.2 | 6.0 |
-| ユーザ向けUI | enju_biblioに統合 | ← | [ndl-labsearch-client](https://github.com/ineku2/ndl-labsearch-client)（NDLラボサーチ）? [参考1](http://www.kunimiya.info/blog/2014/05/17/ndl-labsearch-client/) |
-| データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 9.6 | ← |
-| [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | △ (json_translate) | ○ |
-| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | ← | [elasticsearch-rails](https://github.com/elasticsearch/elasticsearch-rails) |
+| Ruby | 2.3以降 | 2.7以降 | 3.0以降 |
+| Rails | 5.1/5.2 | 6.1 | 6.1以降 |
+| ユーザ向けUI | enju_biblioに統合 | （モジュール廃止） | （モジュール廃止） |
+| データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 11 | ← |
+| [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | × | 未定 |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | ← | [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | ← | [ActiveStorage](http://guides.rubyonrails.org/active_storage_overview.html) |
-| 多言語表示 | [globalize](https://github.com/globalize/globalize) | [json_translate](https://github.com/cfabianski/json_translate) | ← |
-| Bootstrap化 | × | ○ | ← |
-| モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | Bootstrapで対応 | ← |
+| 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← | [json_translate](https://github.com/cfabianski/json_translate) |
+| Bootstrap化 | × | × | ○ |
+| モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](http://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | Bootstrapで対応 |
 | 受入時の著者名自動補完 | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | ← | [typeahead](http://typeahead.js.org) |
 
 1.2以前のロードマップは [[OldRoadmap]]を参照してください。
