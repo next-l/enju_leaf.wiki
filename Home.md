@@ -26,7 +26,7 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 
 ## マニュアル (manual)
 
-[マニュアル一覧](httpa://next-l.github.io/manual/) を参照してください。
+[マニュアル一覧](https://next-l.github.io/manual/) を参照してください。
 
 ## FAQ
 
