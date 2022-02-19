@@ -150,18 +150,6 @@ $ rails new enju_leaf_13 -d postgresql --skip-bundle --skip-turbolinks \
  -m https://gist.github.com/nabeta/6c56f0edf5cc1c80d9c655c2660a9c59.txt 
 ```
 
-- 2.xブランチ（開発用）:
-```
-$ rails new enju_leaf_20 --webpacker -d postgresql --skip-turbolinks \
- -m https://gist.github.com/nabeta/a78bcca664abf0fbf4e65bc92432bd55.txt 
-```
-
-- masterブランチ（開発用）:
-```
-$ rails new enju_leaf_master --webpacker -d postgresql --webpack --skip-turbolinks \
- -m https://gist.github.com/nabeta/83aecb2d65444806d4f8.txt
-```
-
 作成したアプリケーションのディレクトリに移動し、必要なライブラリをインストールします。
 
 ```bash
