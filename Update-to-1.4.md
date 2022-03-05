@@ -82,3 +82,28 @@ $ docker compose run --rm web rake sunspot:reindex RAILS_ENV=production
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
+
+## 1.4系のアップデート
+
+以下のコマンドで、最新のソースコードとコンテナを取得します。
+
+```sh
+$ cd enju_leaf
+$ git pull
+$ docker compose build
+```
+
+アプリケーションを再起動します。
+
+```sh
+$ docker compose down
+$ docker compose up -d
+```
+
+## コンテナが起動しない場合
+
+以下のコマンドで出力されるエラーを、issueでお知らせください。
+
+```sh
+$ docker compose run --rm rails c
+```
