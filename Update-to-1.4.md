@@ -69,6 +69,7 @@ class Manifestation < ActiveRecord::Base
 class Manifestation < ApplicationRecord
 ```
 
+<!--
 PostgreSQLに接続します。
 
 ```sh
@@ -93,6 +94,7 @@ enju_leaf_production=# \q
 ```sh
 $ docker compose run --rm web rake db:schema:load
 ```
+-->
 
 Enjuを再起動します。
 
