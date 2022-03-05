@@ -2,7 +2,7 @@
 
 **注意: 2022年2月現在、以下の手順は検証中です。**
 
-**警告: 必ずアプリケーションとデータベースのバックアップを取得してください！**
+**警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
 注意: SQLite・MySQLを用いてNext-L Enjuをインストールしている場合は、以下の手順でデータベースをPostgreSQLに移行する必要があります。  
 https://github.com/next-l/enju_leaf/wiki/MigrationToPostgreSQL
