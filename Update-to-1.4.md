@@ -81,7 +81,7 @@ PostgreSQLのパスワードをたずねられますので、`.env`内の`POSTGR
 Password for user postgres: 
 ```
 
-PostgreSQLに接続したら、`schema_migrations`テーブルを削除します。
+PostgreSQLに接続したら、`schema_migrations`テーブルを削除して接続を終了します。
 
 ```
 enju_leaf_production=# drop table schema_migrations;
