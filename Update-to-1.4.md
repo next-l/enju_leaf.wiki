@@ -69,6 +69,26 @@ class Manifestation < ActiveRecord::Base
 class Manifestation < ApplicationRecord
 ```
 
+PostgreSQLに接続します。
+
+```sh
+$ docker compose run --rm web rails dbconsole 
+Password for user postgres: （.env内のPOSTGRES_PASSWORDに書かれているパスワード）
+```
+
+`schema_migrations`テーブルを削除します。
+
+```
+enju_leaf_production=# drop table schema_migrations;
+enju_leaf_14_development=# \q
+```
+
+`schema_migrations`テーブルを再作成します。
+
+```sh
+$ docker compose run --rm web rake db:schema:load
+```
+
 Enjuを再起動します。
 
 ```sh
