@@ -72,15 +72,20 @@ class Manifestation < ApplicationRecord
 PostgreSQLに接続します。
 
 ```sh
-$ docker compose run --rm web rails dbconsole 
-Password for user postgres: （.env内のPOSTGRES_PASSWORDに書かれているパスワード）
+$ docker compose run --rm web rails dbconsole
 ```
 
-`schema_migrations`テーブルを削除します。
+PostgreSQLのパスワードをたずねられますので、`.env`内の`POSTGRES_PASSWORD`環境変数に書かれているパスワードを入力します。
+
+```
+Password for user postgres: 
+```
+
+PostgreSQLに接続したら、`schema_migrations`テーブルを削除します。
 
 ```
 enju_leaf_production=# drop table schema_migrations;
-enju_leaf_14_development=# \q
+enju_leaf_production=# \q
 ```
 
 `schema_migrations`テーブルを再作成します。
