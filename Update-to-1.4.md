@@ -38,7 +38,7 @@ $ chmod +x ~/.docker/cli-plugins/docker-compose
 新しいEnjuをダウンロードします。
 
 ```sh
-$ git clone -b docker-1.4 https://github.com/next-l/enju_leaf.git
+$ git clone https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 ```
 
