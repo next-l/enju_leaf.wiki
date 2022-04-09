@@ -72,16 +72,16 @@ class Manifestation < ActiveRecord::Base
 class Manifestation < ApplicationRecord
 ```
 
-マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
-
-```sh
-$ rake enju_leaf:backfill_migration_versions RAILS_ENV=production
-```
-
 Enjuを再起動します。
 
 ```sh
 $ docker compose up -d
+```
+
+マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
+
+```sh
+$ rake enju_leaf:backfill_migration_versions RAILS_ENV=production
 ```
 
 Solrのインデックスを再作成します。
