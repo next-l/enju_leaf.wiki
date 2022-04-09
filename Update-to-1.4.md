@@ -55,7 +55,7 @@ $ cp ../old_enju/.env .
 $ cp -a ../old_enju/private .
 ```
 
-その他、カスタマイズしているファイルがあればコピーします。
+その他、カスタマイズしているファイルや追加のマイグレーションファイルがあればコピーします。
 
 ```sh
 $ cp -a ../old_enju/app/views/* app/views/
