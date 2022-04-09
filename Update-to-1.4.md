@@ -60,6 +60,7 @@ $ cp -a ../old_enju/private .
 ```sh
 $ cp -a ../old_enju/app/views/* app/views/
 $ cp -a ../old_enju/app/models/manifestation.rb app/models/
+$ cp ../old_enju/db/migrate/2021xxxx_add_custom_column_to_manifestaiton.rb db/migrate/
 ```
 
 モデルをカスタマイズしている場合、継承元のクラスを`ActiveRecord::Base`から`ApplicationRecord`に修正してください。
@@ -71,32 +72,11 @@ class Manifestation < ActiveRecord::Base
 class Manifestation < ApplicationRecord
 ```
 
-<!--
-PostgreSQLに接続します。
+マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
 
 ```sh
-$ docker compose run --rm web rails dbconsole
+$ rake enju_leaf:backfill_migration_versions RAILS_ENV=production
 ```
-
-PostgreSQLのパスワードをたずねられますので、`.env`内の`POSTGRES_PASSWORD`環境変数に書かれているパスワードを入力します。
-
-```
-Password for user postgres: 
-```
-
-PostgreSQLに接続したら、`schema_migrations`テーブルを削除して接続を終了します。
-
-```
-enju_leaf_production=# drop table schema_migrations;
-enju_leaf_production=# \q
-```
-
-`schema_migrations`テーブルを再作成します。
-
-```sh
-$ docker compose run --rm web rake db:schema:load
-```
--->
 
 Enjuを再起動します。
 
