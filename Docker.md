@@ -1,7 +1,6 @@
 ```sh
-$ git clone https://github.com/next-l/enju_leaf.git
+$ git clone -b main https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
-$ git checkout docker-1.3
 $ cp .env.template .env
 $ docker-compose build
 $ docker-compose up -d
