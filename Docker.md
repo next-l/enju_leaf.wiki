@@ -1,3 +1,5 @@
+Git, Docker, Docker Composeのインストールが必要です。
+
 ```sh
 $ git clone -b main https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
