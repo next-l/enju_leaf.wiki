@@ -1,10 +1,13 @@
 # インストール / How to install Next-L Enju Leaf
 
-このドキュメントでは、 Debian、Ubuntu、CentOS、MacOSX でのインストールについて説明しています。
-その他の環境でのインストールについては、以下のリンク先のドキュメントを参照ください。
+## ご注意
 
-* お急ぎの方は、[[VirtualMachine]]をお試しください。
-* Docker環境でのインストール（1.4系以降）は、[[Docker]]を参照してください。
+* **以下の情報は、Next-L Enju Leaf 1.3系を対象としています。1.4系のインストールは、[[Docker]]を参照してください。**
+* 1.3系のインストールをお急ぎの方は、[[VirtualMachine]]をお試しください。
+
+
+***
+
 
 ## 目次
 * [必要なもの / Requirement](#%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%82%E3%81%AE--requirement)
