@@ -29,7 +29,7 @@
   * Next-L Enjuは、1.4以降ではPostgreSQLのみをサポートします。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
 * [ImageMagick](https://imagemagick.org/)
 * [Redis](https://redis.io/)
-* [Apache Solr](https://lucene.apache.org/solr/) 6.6 以上 (7.x系は未検証）
+* [Apache Solr](https://lucene.apache.org/solr/) 6.6 (7.x系は未検証）
 * [yarn](https://yarnpkg.com/lang/ja/)
 * Node.js
 
@@ -47,11 +47,11 @@
 
 ### Debian / Ubuntu / RPi
 
-Debianは9.5以降、Ubuntuは16.04以降を推奨します。
+Debianは9.5以降、Ubuntuは20.04以降を推奨します。
 
 ```bash
 $ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
-$ curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+$ curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -
 $ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 $ sudo apt-get update
 $ sudo apt-get install ruby ruby-dev
@@ -63,7 +63,7 @@ $ sudo apt-get install nodejs yarn
 
 ### CentOS
 
-CentOSは7.5以降を推奨します。
+CentOSは7.9以降を推奨します。
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
@@ -71,7 +71,7 @@ $ sudo yum install rh-ruby25-ruby-devel
 $ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
-$ curl -sL https://rpm.nodesource.com/setup_12.x | sudo bash -
+$ curl -sL https://rpm.nodesource.com/setup_16.x | sudo bash -
 $ curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | sudo tee /etc/yum.repos.d/yarn.repo
 $ sudo yum install yarn
 ```
