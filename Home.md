@@ -11,10 +11,10 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 * [https://enju.next-l.jp/](https://enju.next-l.jp/)
     * 最新の安定版が試せます
     * 標準機能の全て、および、発注管理モジュールの機能が試せます。
-    * http://www.cloudcore.jp/vps/ の CV01 で動作させています。
+    * [Amazon Lightsail](https://aws.amazon.com/jp/lightsail/)（メモリ2GB） で動作させています。
 * [https://dev.next-l.jp/](https://dev.next-l.jp/)
     * 最新の開発版が試せます。開発に使っているので不安定だったり、起動していないこともあります。
-    * http://www.cloudcore.jp/vps/ の CV02 で動作させています。
+    * [CloudCore VPS](http://www.cloudcore.jp/vps/) のCV02（メモリ6GB）で動作させています。
 
 ## インストールとアップデート (install)
 
