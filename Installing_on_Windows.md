@@ -1,5 +1,10 @@
-お急ぎの方は、[[Virtualmachine]] をごらんください。
-Unix系OSでの一般的なインストールの手順は、 [[Install]] をご覧ください。
+## ご注意
+
+**Next-L Enju Leaf 1.4以降のWindows環境でのインストール方法は、[[Docker]]を参照してください。以下の情報は、2022年4月時点ではメンテナンスしていません。**
+
+
+***
+
 
 ## How to install Next-L Enju on Windows
 
