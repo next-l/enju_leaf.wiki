@@ -1,4 +1,4 @@
-Git, Docker, Docker Composeのインストールが必要です。
+Git, Docker, [Docker Compose](https://docs.docker.com/compose/cli-command/)のインストールが必要です。
 Windows, macOSの方は[Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールしてください。
 
 ```sh
