@@ -1,5 +1,5 @@
 Git, [Docker](https://docs.docker.com/engine/install/), [Docker Compose](https://docs.docker.com/compose/cli-command/)のインストールが必要です。
-Windows, macOSの方は[Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、Docker Composeも同時にインストールされます。。
+Windows, macOSの方は[Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、Docker Composeも同時にインストールされます。
 
 ```sh
 $ git clone -b main https://github.com/next-l/enju_leaf.git
