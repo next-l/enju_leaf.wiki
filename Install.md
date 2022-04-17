@@ -22,15 +22,14 @@
 
 ### サーバ側
 
-* Ruby 2.3以上 （2.5以上を推奨、3.0以降は2022年2月時点で未対応）
+* Ruby 2.5以上（3.0以降は2022年2月時点で未対応）
 * Ruby on Rails 5.2（4.2以前からは[[UpgradingRails]]を参照してアップデートしてください）
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
 * PostgreSQL 9.5以上 (強く推奨 / recommended) / MySQL 5.5以上 / SQLite 3.3以上
-  * Next-L Enjuは、2.0以降ではPostgreSQLのみをサポートする予定です。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
-  * masterブランチを使用する場合はpgcrypto拡張が必要です。
+  * Next-L Enjuは、1.4以降ではPostgreSQLのみをサポートします。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
 * [ImageMagick](https://imagemagick.org/)
 * [Redis](https://redis.io/)
-* [Apache Solr](https://lucene.apache.org/solr/) 5.5 以上 (7.x系は未検証）
+* [Apache Solr](https://lucene.apache.org/solr/) 6.6 以上 (7.x系は未検証）
 * [yarn](https://yarnpkg.com/lang/ja/)
 * Node.js
 
@@ -64,7 +63,7 @@ $ sudo apt-get install nodejs yarn
 
 ### CentOS
 
-CentOSは6.10以降、もしくは7.5以降を推奨します。以下の例はCentOS7.xです。
+CentOSは7.5以降を推奨します。
 
 ```bash
 $ sudo yum install epel-release centos-release-scl
@@ -134,7 +133,7 @@ railsをインストールします。
 
 ```bash
 # 必要に応じてsudoを追加
-$ gem install rails -v 5.2.4
+$ gem install rails -v 5.2.7
 $ gem install foreman whenever
 ```
 
