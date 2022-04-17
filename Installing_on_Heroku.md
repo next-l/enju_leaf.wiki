@@ -1,3 +1,12 @@
+## ご注意
+
+
+**Next-L Enju Leaf 1.4以降のインストール方法は、[[Docker]]を参照してください。以下の情報は、2022年4月時点ではメンテナンスしていません。**
+
+
+***
+
+
 [Heroku](http://www.heroku.com/)のアカウントを取得し、[Heroku Tookbelt](https://toolbelt.heroku.com/)をインストールします。また、Herokuのアカウントにクレジットカードの情報を登録しておいてください。Herokuのアドオンの追加に必要です（以下の手順の場合、アドオンの利用料金は無料です）。
 
 次に、Solrを動作させる検索サーバを用意します。Herokuの[Websolrアドオン](https://addons.heroku.com/catalog/websolr)を使用する方法もありますが、最小のプランでも月20ドルかかるため、今回は自分で検索サーバを用意します。HerokuはAmazon EC2のUS Eastリージョンで動作しているため、同じくAmazon EC2のUS Eastリージョンにサーバを作成するのがおすすめです。Microインスタンスであれば月10ドル程度（Reserved Instanceを使用）で運用できます。
