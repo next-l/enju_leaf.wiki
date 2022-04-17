@@ -99,7 +99,7 @@ http://localhost:8080 を開き、アクセスできることを確認します�
 ```sh
 $ cd enju_leaf
 $ git pull
-$ docker compose build
+$ docker compose pull web workers
 ```
 
 アプリケーションを再起動します。
