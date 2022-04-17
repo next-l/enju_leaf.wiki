@@ -5,9 +5,6 @@
 
 * お急ぎの方は、[[VirtualMachine]]をお試しください。
 * Docker環境でのインストール（1.4系以降）は、[[Docker]]を参照してください。
-* Windowsでのインストールは、[[Installing_on_Windows]]を参照してください。
-* Amazon EC2でのインストールは、[[Installing_on_Amazon_EC2]]を参照してください。
-* Herokuでのインストールは、[[Installing_on_Heroku]]を参照してください。
 
 ## 目次
 * [必要なもの / Requirement](#%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%82%E3%81%AE--requirement)
