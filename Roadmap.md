@@ -4,7 +4,7 @@
 |-----------|------------|------------|------------|
 | Ruby | 2.3以降 | 2.7 | 3.0以降 |
 | Rails | 5.1/5.2 | 6.1 | 7.0以降 |
-| ユーザ向けUI | enju_biblioに統合 | （モジュール廃止） | （モジュール廃止） |
+| ユーザ向けUI | enju_biblioに統合 | （モジュール廃止） | ← |
 | データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 11 | ← |
 | [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | × | 未定 |
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | ← | [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) |
