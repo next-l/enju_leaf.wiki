@@ -96,7 +96,7 @@ Solrのインデックスを再作成します。
 $ docker compose run --rm web rake sunspot:reindex RAILS_ENV=production
 ```
 
-http://localhost:8080 を開き、アクセスできることを確認します。
+http://localhost:3000 を開き、アクセスできることを確認します。
 
 ## 1.4系のアップデート
 
