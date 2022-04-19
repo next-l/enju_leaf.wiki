@@ -108,6 +108,12 @@ $ git pull
 $ docker compose pull web workers
 ```
 
+カスタマイズによってGemfileを変更している場合、イメージをビルドします。
+
+```
+$ docker compose build
+```
+
 アプリケーションを再起動します。
 
 ```sh
