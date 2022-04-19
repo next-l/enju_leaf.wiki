@@ -111,6 +111,7 @@ $ docker compose pull web workers
 カスタマイズによってGemfileを変更している場合、イメージをビルドします。
 
 ```
+$ bundle install
 $ docker compose build
 ```
 
