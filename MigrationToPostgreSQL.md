@@ -1,6 +1,6 @@
 ## PostgreSQLへの移行
 
-Next-L Enju Leaf 2.0以降では、PostgreSQLのみをサポートすることになっており、SQLiteやMySQLを使用している場合はPostgreSQLに移行する必要があります。以下にその手順を示します。
+2022年リリース予定のNext-L Enju Leaf 1.4以降では、PostgreSQLのみをサポートすることになっており、SQLiteやMySQLを使用している場合はPostgreSQLに移行する必要があります。以下にその手順を示します。
 
 **注意: この作業は、Next-L Enju Leaf 1.3系で実行してください。**
 
