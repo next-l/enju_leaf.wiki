@@ -102,20 +102,6 @@ $ postgres -D /usr/local/var/postgres & # PostgreSQLを起動
 
 ***
 
-## RubyとRailsのインストール
-
-Ruby 2.7を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
-
-```
-$ rbenv install 2.7.6
-```
-
-Railsをインストールします。
-
-```bash
-$ gem install rails -v 6.1.5
-```
-
 ## PostgreSQLの設定
 
 PostgreSQLのユーザを作成します。
@@ -129,6 +115,14 @@ Shall the new role be allowed to create more new roles? (y/n) y
 ```
 
 （上の例では、ログイン中のログインID（vagrant）と合わせたPostgresSQLのユーザ名を作成しています。ログイン中のログインIDとPostgresSQLのユーザ名を合わせておくとUbuntuではパスワードの設定なしで利用できます。実行する環境にあわせて適宜変更してください。）
+
+## Rubyのインストール
+
+Ruby 2.7を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
+
+```
+$ rbenv install 2.7.6
+```
 
 ## Enju Leaf本体のインストール
 
