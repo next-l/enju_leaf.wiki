@@ -5,6 +5,7 @@ Windows, macOSをお使いの方は[GitHub Desktop](https://desktop.github.com)�
 $ git clone -b main https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 $ cp .env.template .env
+$ docker-compose build
 $ docker-compose up -d
 $ docker-compose run --rm web rake db:create
 $ docker-compose run --rm web rake db:migrate
