@@ -1,15 +1,17 @@
 # インストール / How to install Next-L Enju Leaf
 
-## ご注意
+## 通常のインストール
 
-* **通常のインストール方法は、[マニュアル](https://next-l.github.io/manual/1.3/)をごらんください。**
+* **正式リリースのバージョンである1.3系のインストール方法は、[マニュアル](https://next-l.github.io/manual/1.3/)をごらんください。**
 * **開発中のバージョンである1.4系（mainブランチ）のインストール方法は、[[Docker]]を参照してください。**
 
 ***
 
+## 開発者向けインストール
+
 * 以下の情報は、1.4系（mainブランチ）について、開発者の方、ならびに仮想マシンを利用せずに一から構築される方を対象としています。
 
-## 目次
+### 目次
 * [必要なもの / Requirement](#%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%82%E3%81%AE--requirement)
 * [セットアップ](#%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97--setup)
 * [PostgreSQLの設定](#postgresql%E3%81%AE%E8%A8%AD%E5%AE%9A)
@@ -17,9 +19,9 @@
 * [Enju Leaf本体のインストール](#enju-leaf%E6%9C%AC%E4%BD%93%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 * [アプリケーションの起動](#%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E8%B5%B7%E5%8B%95)
 
-## 必要なもの / Requirement
+### 必要なもの / Requirement
 
-### サーバ側
+#### サーバ側
 
 * Ruby 2.6以上（2.7を推奨。3.0以降は2022年2月時点で未対応）
 * Ruby on Rails 6.1
@@ -32,19 +34,18 @@
 * [yarn](https://yarnpkg.com/lang/ja/)
 * Node.js
 
-### クライアント側
+#### クライアント側
 
-* 2014年以降にリリースされた以下のWebブラウザ
-  * Internet Explorer 11
+* 2020年以降にリリースされた以下のWebブラウザ
   * Microsoft Edge
   * Mozilla Firefox
   * Safari
   * Opera
   * Google Chrome
 
-## セットアップ / Setup
+### セットアップ / Setup
 
-### Debian / Ubuntu / RPi
+#### Debian / Ubuntu / RPi
 
 Debianは9.5以降、Ubuntuは20.04以降を推奨します。
 
@@ -59,7 +60,7 @@ $ sudo apt-get install postgresql libpq-dev
 $ sudo apt-get install nodejs yarn
 ```
 
-### CentOS
+#### CentOS
 
 CentOSは7.9以降を推奨します。
 
@@ -76,7 +77,7 @@ $ sudo postgresql-setup initdb
 $ sudo systemctl start postgresql
 ```
 
-### MacOSX
+#### macOS
 
 [Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
 
@@ -94,14 +95,15 @@ $ brew install postgresql
 $ initdb /usr/local/var/postgres
 ```
 
-  以下のコマンドでPostgreSQLを起動します。
+以下のコマンドでPostgreSQLを起動します。
+
 ```bash
 $ postgres -D /usr/local/var/postgres & # PostgreSQLを起動
 ```
 
 ***
 
-## PostgreSQLの設定
+### PostgreSQLの設定
 
 PostgreSQLのユーザを作成します。
 
@@ -113,9 +115,9 @@ Shall the new role be allowed to create databases? (y/n) y
 Shall the new role be allowed to create more new roles? (y/n) y
 ```
 
-（上の例では、ログイン中のログインID（vagrant）と合わせたPostgresSQLのユーザ名を作成しています。ログイン中のログインIDとPostgresSQLのユーザ名を合わせておくとUbuntuではパスワードの設定なしで利用できます。実行する環境にあわせて適宜変更してください。）
+上の例では、ログイン中のログインID（vagrant）と合わせたPostgresSQLのユーザ名を作成しています。ログイン中のログインIDとPostgresSQLのユーザ名を合わせておくとUbuntuではパスワードの設定なしで利用できます。実行する環境にあわせて適宜変更してください。
 
-## Rubyのインストール
+### Rubyのインストール
 
 Ruby 2.7を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
 
@@ -172,9 +174,9 @@ $ bundle exec rake db:seed
 Administrator account created.
 ```
 
-インストール作業はこれで完了です。
+インストールはこれで完了です。
 
-## アプリケーションの起動
+### アプリケーションの起動
 
 端末をふたつ開き、一方の端末で非同期処理用サーバを起動します。
 
