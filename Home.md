@@ -42,7 +42,7 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 
 ## 連絡先 (contact)
 
-このソースコードリポジトリは、 [田辺浩介 (@nabeta)](https://github.com/nabeta) が管理しています。
+info at next-l.jp までお送りください。
 
 ## 関連プロジェクト (related projects)
 * [Next-L Enju Root](https://github.com/nabeta/enju_root/wiki)
