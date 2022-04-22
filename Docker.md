@@ -7,6 +7,8 @@
 * [Docker Compose](https://docs.docker.com/compose/cli-command/)
     * Windows・macOSをお使いの方は、[Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、DockerとDocker Composeが同時にインストールされます
 
+## インストール方法
+
 ```sh
 $ git clone -b main https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
@@ -17,6 +19,31 @@ $ docker-compose run --rm web rake db:create
 $ docker-compose run --rm web rake db:migrate
 $ docker-compose run --rm web rake enju_leaf:setup
 $ docker-compose run --rm web rake db:seed
+$ docker-compose down
+```
+
+## サーバの起動
+
+```
+$ docker-compose up -d
 ```
 
 上記のコマンドの実行が完了したら、Webブラウザで http://localhost:3000 にアクセスします。
+
+## 停止
+
+```
+$ docker-compose down
+```
+
+## コンソールの起動
+
+```
+$ docker-compose run --rm web rails c
+```
+
+## コンソールの終了
+
+```
+> exit
+```
