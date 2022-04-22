@@ -7,7 +7,7 @@
 * [Docker Compose](https://docs.docker.com/compose/cli-command/)
     * Windows・macOSをお使いの方は、[Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、DockerとDocker Composeが同時にインストールされます
 
-## インストール方法
+## DockerによるEnjuのインストール方法
 
 ```sh
 $ git clone -b main https://github.com/next-l/enju_leaf.git
