@@ -14,8 +14,6 @@
 
 ### 必要なもの / Requirement
 
-#### サーバ側
-
 * Ruby 2.6以上（2.7を推奨。3.0以降は2022年2月時点で未対応）
 * Ruby on Rails 6.1
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
@@ -26,15 +24,6 @@
 * [Apache Solr](https://lucene.apache.org/solr/) 6.6 (7.x系以上は未検証）
 * [yarn](https://yarnpkg.com/lang/ja/)
 * Node.js
-
-#### クライアント側
-
-* 2020年以降にリリースされた以下のWebブラウザ
-  * Microsoft Edge
-  * Mozilla Firefox
-  * Safari
-  * Opera
-  * Google Chrome
 
 ### セットアップ / Setup
 
