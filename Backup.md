@@ -2,7 +2,7 @@
 
 1. enju_leafを停止します。仮想マシンでは以下のコマンドを実行します。   
  ```sh
- $ sudo stop enju_leaf
+ $ sudo systemctl stop enju_leaf.target
  ```
  
 2. enju_leafをインストールしたディレクトリをバックアップします。ここでは /home/vagrant/enju ディレクトリにインストールしてあるとします。  
