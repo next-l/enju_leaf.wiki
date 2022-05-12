@@ -23,7 +23,7 @@
 * [Redis](https://redis.io/)
 * [Apache Solr](https://lucene.apache.org/solr/) 6.6 (7.x系以上は未検証）
 * [yarn](https://yarnpkg.com/)
-* [Node.js](https://nodejs.org/ja/)
+* [Node.js](https://nodejs.org/)
 
 ### セットアップ / Setup
 
