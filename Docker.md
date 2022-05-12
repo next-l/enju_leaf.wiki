@@ -33,13 +33,13 @@ $ docker-compose up -d
 ## 停止
 
 ```
-$ docker-compose down
+$ docker compose down
 ```
 
 ## コンソールの起動
 
 ```
-$ docker-compose run --rm web rails c
+$ docker compose run --rm web rails c
 ```
 
 ## コンソールの終了
