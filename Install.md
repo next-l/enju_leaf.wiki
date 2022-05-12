@@ -61,7 +61,7 @@ $ sudo systemctl start postgresql
 
 #### macOS
 
-[Xcode](http://developer.apple.com/xcode/) と [Homebrew](http://mxcl.github.com/homebrew/) をインストールした後、以下のコマンドを実行します。
+[Xcode](http://developer.apple.com/xcode/) と [Homebrew](https://brew.sh/) をインストールした後、以下のコマンドを実行します。
 
 ```bash
 $ brew install rbenv ruby-build imagemagick node redis yarn
