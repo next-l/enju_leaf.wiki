@@ -70,6 +70,13 @@ Enjuを再起動します。
 $ docker compose up -d
 ```
 
+PostgreSQLのバックアップを、新しいデータベースに復元します。`-U`オプションは環境変数`POSTGRES_USER`の内容を指定します（`.env`内の記述を参照）。
+パスワードをたずねられたら、環境変数`POSTGRES_PASSWORD`の内容を入力します（`.env`内の記述を参照）。
+
+```sh
+$ psql -U enju -h localhost enju_leaf_production -f enju_leaf_backup_20220515.sql
+```
+
 マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
 
 ```sh
