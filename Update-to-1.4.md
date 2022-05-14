@@ -34,11 +34,16 @@ $ git clone https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 ```
 
-設定ファイルをコピーします。
+設定ファイルを追記します。
 
 ```sh
-$ cp ../old_enju/config/database.yml config/
-$ cp ../old_enju/.env .
+$ cat ../old_enju/.env >> .env
+```
+
+設定ファイル内の`POSTGRES_USER`と`POSTGRES_PASSWORD`を変更します。これらはPostgreSQLのユーザ名とパスワードで、特にパスワードは変更をおすすめします。
+
+```sh
+$ vim .env
 ```
 
 アップロードしたファイルをコピーします。
