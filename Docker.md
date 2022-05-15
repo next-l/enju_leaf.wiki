@@ -47,3 +47,7 @@ $ docker compose run --rm web rails c
 ```
 > exit
 ```
+
+## 外部への公開
+
+[本番環境での動作方法](https://github.com/next-l/enju_leaf/wiki/Production)をごらんください。
