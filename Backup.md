@@ -1,33 +1,37 @@
 ## バックアップ
 
-1. enju_leafを停止します。仮想マシンでは以下のコマンドを実行します。   
- ```sh
- $ sudo systemctl stop enju_leaf.target
- ```
- 
-2. enju_leafをインストールしたディレクトリをバックアップします。ここでは /home/vagrant/enju ディレクトリにインストールしてあるとします。  
- ```sh
- $ cp -a /home/vagrant/enju /another/direcotry/
- ```
- 
-3. データベースファイルをバックアップします。  
- * SQLite3の場合  
-1でとったバックアップに含まれています。データベースのファイルは /home/vagrant/enju/db/production.sqlite3 です。
- * PostgreSQLの場合  
-PostgreSQLのデータベースを、pg_dumpを使用してバックアップします。以下の例では、enju_productionデータベースをenju_dump.sqlにバックアップしています。  
- ```sh
- $ pg_dump enju_production > enju_dump.sql
- ```  
- * MySQLの場合  
-(TODO)
+1. enju_leafを停止します。
+    * Dockerの場合  
+    ```sh
+    $ sudo systemctl stop enju_leaf.target
+    ```
+    * VirtualBoxの場合
+    ```sh
+    $ sudo systemctl stop enju_leaf.target
+    ```
 
+1. enju_leafをインストールしたディレクトリをバックアップします。ここでは /home/vagrant/enju ディレクトリにインストールしてあるとします。  
+    ```sh
+    $ cp -a /home/vagrant/enju /another/direcotry/
+    ```
+ 
+1. データベースファイルをバックアップします。  
+    * SQLite3の場合  
+    1でとったバックアップに含まれています。データベースのファイルは /home/vagrant/enju/db/production.sqlite3 です。
+    * PostgreSQLの場合  
+    PostgreSQLのデータベースを、pg_dumpを使用してバックアップします。以下の例では、enju_productionデータベースをenju_dump.sqlにバックアップしています。  
+    ```sh
+    $ pg_dump enju_production > enju_dump.sql
+    ```  
+    * MySQLの場合  
+    (TODO)
 
 ## リストア
 
 1. バックアップしたファイルをコピーします。ここでは /home/nabeta/enju にリストアするとします。  
- ```sh
- $ cp -a /another/direcotry/enju /home/nabeta/
- ```
+    ```sh
+    $ cp -a /another/direcotry/enju /home/nabeta/
+    ```
  
 2. 以下のファイルを必要に応じて変更します。  
  * config/database.yml # データベースのホスト名やポートが変わった場合。SQLite3の場合は必要なし
