@@ -23,10 +23,16 @@ POSTGRES_HOST=192.168.2.10
 ENJU_LEAF_BASE_URL=https://enju.example.jp
 ```
 
-また、以下のコマンドで`SECRET_KEY_BASE`を追加します。
+次に、以下のコマンドで`.env`に`SECRET_KEY_BASE`を追加します。
 
 ```
 echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
 ```
 
-以上を実行後、[インストール](Docker)の手順を実行してください。
+[インストール](Docker)の手順を実行した後、以下のコマンドでCSSとJavaScriptのファイルを生成します。
+
+```
+docker compose run --rm web rake assets:precompile
+```
+
+この状態で、Webブラウザで http://localhost:8080 を開いてください。
