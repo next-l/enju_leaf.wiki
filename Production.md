@@ -23,4 +23,10 @@ POSTGRES_HOST=192.168.2.10
 ENJU_LEAF_BASE_URL=https://enju.example.jp
 ```
 
+`SECRET_KEY_BASE`を追加します。
+
+```
+echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
+```
+
 上記を変更後、[インストール](Docker)の手順を実行してください。
