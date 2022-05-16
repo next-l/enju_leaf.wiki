@@ -29,7 +29,15 @@ Enjuを実際に外部公開する際には、以下の設定を変更する必�
     echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
     ```
 
-1. [インストール](Docker)の手順を実行します。
+1. 本番環境用のデータベースを作成し、初期データを投入します。
+    ```
+    docker compose up -d
+    docker compose run --rm web rake db:create
+    docker compose run --rm web rake db:migrate
+    docker compose run --rm web rake enju_leaf:setup
+    docker compose run --rm web rake db:seed
+    ```
+
 1. CSSとJavaScriptのファイルを生成します。
     ```
     docker compose run --rm web rake assets:precompile
