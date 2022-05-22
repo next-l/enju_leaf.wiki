@@ -14,6 +14,7 @@ $ git clone -b main https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 $ cp .env.template .env
 $ docker compose build
+$ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
 $ docker compose up -d
 $ docker compose run --rm web rake db:create
 $ docker compose run --rm web rake db:migrate
@@ -28,7 +29,7 @@ $ docker compose down
 $ docker-compose up -d
 ```
 
-上記のコマンドの実行が完了したら、Webブラウザで http://localhost:3000 にアクセスします。
+上記のコマンドの実行が完了したら、Webブラウザで http://localhost:8080 にアクセスします。
 
 ## 停止
 
