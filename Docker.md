@@ -30,6 +30,7 @@ $ docker-compose up -d
 ```
 
 上記のコマンドの実行が完了したら、Webブラウザで http://localhost:8080 にアクセスします。
+初期ユーザ名は "enjuadmin", パスワードは "adminpassword" です。
 
 ## 停止
 
