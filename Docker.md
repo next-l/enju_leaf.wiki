@@ -9,15 +9,32 @@
 
 ## DockerによるEnjuのインストール方法
 
+ソースコードを取得します。
+
 ```sh
 $ git clone -b main https://github.com/next-l/enju_leaf.git
+```
+
+初期設定ファイルを作成します。
+
+```sh
 $ cd enju_leaf
 $ cp .env.template .env
 $ docker compose build
 $ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
+```
+
+データベースを作成します。
+
+```sh
 $ docker compose up -d
 $ docker compose run --rm web rake db:create
 $ docker compose run --rm web rake db:migrate
+```
+
+初期データを投入します。
+
+```sh
 $ docker compose run --rm web rake enju_leaf:setup
 $ docker compose run --rm web rake db:seed
 $ docker compose down
