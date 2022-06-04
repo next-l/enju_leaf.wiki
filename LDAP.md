@@ -56,6 +56,8 @@
       def ldap_before_save
         # mail属性にメールアドレス、cn属性に氏名が保存されているものとする
         self.email = Devise::LDAP::Adapter.get_ldap_param(username, "mail").first
+        return unless new_record?
+
         self.profile = Profile.new(
           required_role: Role.find_by(name: 'Librarian'),
           full_name: Devise::LDAP::Adapter.get_ldap_param(username, "cn").first,
