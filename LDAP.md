@@ -44,7 +44,7 @@
     ```ruby
     Devise.setup do |config|
       # ==> LDAP Configuration
-      # config.ldap_logger = true
+      # config.ldap_logger = true # 認証ログを出力する場合はこの行のコメントを解除
       config.ldap_create_user = true # コメント解除
       # config.ldap_update_password = true
     ```
