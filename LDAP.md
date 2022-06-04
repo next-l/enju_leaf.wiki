@@ -1,6 +1,6 @@
 # LDAP認証
 
-[devise_ldap_authenticatable gem[(https://github.com/cschiewek/devise_ldap_authenticatable)を用いたLDAP認証の設定方法です。
+[devise_ldap_authenticatable gem](https://github.com/cschiewek/devise_ldap_authenticatable)を用いたLDAP認証の設定方法です。
 
 1. Gemfileに以下の行を追加します。
     ```ruby
@@ -58,3 +58,5 @@
       end
     end
     ```
+
+1. アプリケーションを再起動します。
