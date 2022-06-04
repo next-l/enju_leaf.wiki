@@ -54,10 +54,10 @@
     class User < ApplicationRecord
       # 中略
       def ldap_before_save
-        # mail属性にメールアドレスが保存されているものとする
+        # mail属性にメールアドレス、cn属性に氏名が保存されているものとする
         self.email = Devise::LDAP::Adapter.get_ldap_param(username, "mail").first
         self.profile = Profile.new(
-          full_name: Devise::LDAP::Adapter.get_ldap_param(username, "cn").first),
+          full_name: Devise::LDAP::Adapter.get_ldap_param(username, "cn").first,
           user_group: UserGroup.first
         )
         self.role = Role.find_by(name: 'User')
