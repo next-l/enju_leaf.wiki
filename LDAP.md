@@ -57,9 +57,13 @@
         # mail属性にメールアドレス、cn属性に氏名が保存されているものとする
         self.email = Devise::LDAP::Adapter.get_ldap_param(username, "mail").first
         self.profile = Profile.new(
+          required_role: Role.find_by(name: 'Librarian'),
           full_name: Devise::LDAP::Adapter.get_ldap_param(username, "cn").first,
-          user_group: UserGroup.first
+          # 既定のuser_groupとlibraryは各自の環境にあわせて変更すること
+          user_group: UserGroup.find_by(name: 'first_group'),
+          library: Library.find_by(name: 'web'),
         )
+        # 既定ではUser権限でユーザアカウントを作成
         self.role = Role.find_by(name: 'User')
 
         # その他、LDAPでのサインイン時に行いたい処理がある場合、このメソッド内に記述する
