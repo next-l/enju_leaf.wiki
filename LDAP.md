@@ -1,0 +1,60 @@
+# LDAP認証
+
+[devise_ldap_authenticatable gem[(https://github.com/cschiewek/devise_ldap_authenticatable)を用いたLDAP認証の設定方法です。
+
+1. Gemfileに以下の行を追加します。
+    ```ruby
+    gem `devise_ldap_authenticatable`
+    ```
+
+1. gemのインストールを行います。
+    ```sh
+    bundle install
+    ```
+
+1. Dockerイメージをビルドします。
+    ```sh
+    docker compose build
+    ```
+
+1. LDAP認証の設定ファイルの作成を行います。
+    ```sh
+    rails g devise_ldap_authenticatable:install
+    ```
+
+1. `app/models/user.rb`に、以下の行が含まれていることを確認します。
+
+    ```ruby
+    devise :ldap_authenticatable,
+    ```
+
+1. LDAPサーバのバインド情報を、`config/ldap.yml`に追加します。
+    ```yaml
+    production:
+      host: localhost
+      port: 389
+      attribute: uid # ユーザ名に使用する属性
+      base: ou=people,dc=test,dc=com
+      admin_user: cn=admin,dc=test,dc=com
+      admin_password: admin_password
+      ssl: simple_tls
+    ```
+
+1. サインイン時にアカウントを自動作成したい場合、`config/initializers/devise.rb`を以下のように変更します。
+    ```ruby
+    Devise.setup do |config|
+      # ==> LDAP Configuration
+      # config.ldap_logger = true
+      config.ldap_create_user = true # コメント解除
+      # config.ldap_update_password = true
+    ```
+
+1. サインイン時にLDAPサーバからメールアドレスを取得して保存したい場合、以下のメソッドを`app/models/user.rb`に追加します。
+    ```ruby
+    class User < ApplicationRecord
+      # 中略
+      def ldap_before_save
+        self.email = Devise::LDAP::Adapter.get_ldap_param(self.username,"mail").first
+      end
+    end
+    ```
