@@ -54,7 +54,7 @@
     class User < ApplicationRecord
       # 中略
       def ldap_before_save
-        self.email = Devise::LDAP::Adapter.get_ldap_param(self.username,"mail").first
+        self.email = Devise::LDAP::Adapter.get_ldap_param(username, "mail").first
       end
     end
     ```
