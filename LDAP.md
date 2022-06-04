@@ -49,12 +49,15 @@
       # config.ldap_update_password = true
     ```
 
-1. サインイン時にLDAPサーバからメールアドレスを取得して保存したい場合、以下のメソッドを`app/models/user.rb`に追加します。
+1. サインイン時にLDAPサーバからメールアドレスを取得して保存したい場合、`ldap_before_save`メソッドを`app/models/user.rb`に追加します。
     ```ruby
     class User < ApplicationRecord
       # 中略
       def ldap_before_save
+        # mail属性にメールアドレスが保存されているものとする
         self.email = Devise::LDAP::Adapter.get_ldap_param(username, "mail").first
+
+        # その他、LDAPでのサインイン時に行いたい処理がある場合、このメソッド内に記述する
       end
     end
     ```
