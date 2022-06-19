@@ -14,7 +14,7 @@
 
 ### 必要なもの / Requirement
 
-* Ruby 2.6以上（2.7を推奨。3.0以降は2022年2月時点で未対応）
+* Ruby 2.7（3.0以降は2022年6月時点で未対応）
 * Ruby on Rails 6.1
 * Java SE / OpenJDK 8（Java9以上では動作しません） 
 * PostgreSQL 11以上 (強く推奨 / recommended)
