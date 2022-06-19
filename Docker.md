@@ -38,6 +38,7 @@ $ docker compose run --rm web rake db:migrate
 $ docker compose run --rm web rake enju_leaf:setup
 $ docker compose run --rm web rake db:seed
 $ docker compose run --rm web rake assets:precompile
+$ docker compose run --rm web rake sunspot:reindex
 $ docker compose down
 ```
 
