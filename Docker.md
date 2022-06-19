@@ -42,23 +42,29 @@ $ docker compose down
 
 ## サーバの起動
 
-```
-$ docker-compose up -d
+```sh
+docker compose up -d
 ```
 
 上記のコマンドの実行が完了したら、Webブラウザで http://localhost:8080 にアクセスします。
 初期ユーザ名は "enjuadmin", パスワードは "adminpassword" です。
 
+## ログ出力
+
+```sh
+docker compose logs -f web
+```
+
 ## 停止
 
-```
-$ docker compose down
+```sh
+docker compose down
 ```
 
 ## コンソールの起動
 
-```
-$ docker compose run --rm web rails c
+```sh
+docker compose run --rm web rails c
 ```
 
 ## コンソールの終了
