@@ -4,7 +4,7 @@
 
 1. Gemfileに以下の行を追加します。
     ```ruby
-    gem `devise_ldap_authenticatable`
+    gem 'devise_ldap_authenticatable'
     ```
 
 1. gemのインストールを行います。
