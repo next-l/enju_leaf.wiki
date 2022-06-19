@@ -37,6 +37,7 @@ $ docker compose run --rm web rake db:migrate
 ```sh
 $ docker compose run --rm web rake enju_leaf:setup
 $ docker compose run --rm web rake db:seed
+$ docker compose run --rm web rake assets:precompile
 $ docker compose down
 ```
 
