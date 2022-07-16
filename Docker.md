@@ -93,4 +93,7 @@ bundle install
 
 # コンテナをビルド
 docker compose build
+
+# データベースのマイグレーションを実行（必要な場合のみ）
+docker compose run --rm web rake db:migrate
 ```
