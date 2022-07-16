@@ -79,10 +79,18 @@ docker compose run --rm web rails c
 
 [本番環境での動作方法](https://github.com/next-l/enju_leaf/wiki/Production)をごらんください。
 
-## アップデート
+## アプリケーションのアップデート
 
 ```sh
+# コンテナを停止
 docker compose down
+
+# 最新のソースコードを取得
 git pull
+
+# ローカルのgemをインストール（開発環境を必要とする場合のみ）
+bundle install
+
+# コンテナをビルド
 docker compose build
 ```
