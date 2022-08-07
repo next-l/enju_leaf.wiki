@@ -154,6 +154,7 @@ $ bundle exec rake db:migrate
 Solrのコアを作成します。
 
 ```bash
+# development環境で構築する場合、"production"を"development"に変更
 $ ~/solr-6.6.6/bin/solr create -c enju_leaf_production -d solr/configsets/sunspot/conf/
 ```
 
