@@ -191,13 +191,13 @@ $ bundle exec rake assets:precompile
 
 端末をふたつ開き、一方の端末で非同期処理用サーバを起動します。
 
-```
+```bash
 $ QUEUE=* bundle exec rake environment resque:work
 ```
 
 もう一方の端末でWebサーバを起動します。
 
-```
+```bash
 # development環境の場合、"-e production"は不要
 $ bundle exec rails s -e production
 ```
@@ -206,9 +206,14 @@ $ bundle exec rails s -e production
 初期ユーザ名は "enjuadmin", パスワードは "adminpassword" です。
 
 ```
-06:30:17 web.1       | [2015-01-18 06:30:17] INFO  WEBrick 1.3.1
-06:30:17 web.1       | [2015-01-18 06:30:17] INFO  ruby 2.2.0 (2014-12-25) [x86_64-darwin14]
-06:30:17 web.1       | [2015-01-18 06:30:17] INFO  WEBrick::HTTPServer#start: pid=88173 port=3000
+Puma starting in single mode...
+* Puma version: 5.6.4 (ruby 2.7.6-p219) ("Birdie's Version")
+*  Min threads: 5
+*  Max threads: 5
+*  Environment: production
+*          PID: 33755
+* Listening on http://0.0.0.0:3000
+Use Ctrl-C to stop
 ```
 
 停止はCtrl+Cキーで行います。
