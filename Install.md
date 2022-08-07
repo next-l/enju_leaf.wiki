@@ -192,13 +192,14 @@ $ bundle exec rake assets:precompile
 端末をふたつ開き、一方の端末で非同期処理用サーバを起動します。
 
 ```
-$ bundle exec rake environment resque:work
+$ QUEUE=* bundle exec rake environment resque:work
 ```
 
 もう一方の端末でWebサーバを起動します。
 
 ```
-$ bundle exec rails s
+# development環境の場合、"-e production"は不要
+$ bundle exec rails s -e production
 ```
 
 以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
