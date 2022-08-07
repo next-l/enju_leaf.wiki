@@ -134,6 +134,9 @@ $ cp .env.template .env
 `.env`を開き、データベースの接続情報を編集します。
 
 ```sh
+# development環境で構築する場合、"production"を"development"に変更
+RAILS_ENV=production
+
 # ユーザ名、ホスト名、パスワードを適宜変更
 POSTGRES_USER=vagrant
 POSTGRES_HOST=localhost
