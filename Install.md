@@ -133,6 +133,7 @@ DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}/e
 
 ```bash
 $ bundle exec rake db:create:all
+$ bundle exec rake db:migrate
 ```
 
 enju_leafのインストールスクリプトを実行します。
