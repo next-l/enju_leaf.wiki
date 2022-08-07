@@ -93,7 +93,7 @@ Shall the new role be allowed to create more new roles? (y/n) y
 
 ### Solrの設定
 
-Solr 6.6.6をインストールします。Solr 7以上での動作は未検証です。
+Solr 6.6.6をインストールし、起動します。Solr 7以上での動作は未検証です。
 
 ```
 $ wget https://archive.apache.org/dist/lucene/solr/6.6.6/solr-6.6.6.tgz
@@ -134,10 +134,14 @@ $ cp .env.template .env
 `.env`を開き、データベースの接続情報を編集します。
 
 ```sh
+# ユーザ名、ホスト名、パスワードを適宜変更
 POSTGRES_USER=vagrant
 POSTGRES_HOST=localhost
 POSTGRES_PASSWORD=password
-DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}/enju_leaf_14_${RAILS_ENV}
+DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}/enju_leaf_${RAILS_ENV}
+
+# ホスト名を変更
+SOLR_URL=http://localhost:8983/solr/enju_leaf_${RAILS_ENV}
 ```
 
 PostgreSQLのデータベースを作成します。
