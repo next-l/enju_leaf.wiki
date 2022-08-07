@@ -91,6 +91,17 @@ Shall the new role be allowed to create more new roles? (y/n) y
 
 上の例では、ログイン中のログインID（vagrant）と合わせたPostgresSQLのユーザ名を作成しています。ログイン中のログインIDとPostgresSQLのユーザ名を合わせておくとUbuntuではパスワードの設定なしで利用できます。実行する環境にあわせて適宜変更してください。
 
+### Solrの設定
+
+Solr 6.6.6をインストールします。Solr 7以上での動作は未検証です。
+
+```
+$ wget https://archive.apache.org/dist/lucene/solr/6.6.6/solr-6.6.6.tgz
+$ tar zxvf solr-6.6.6.tgz
+$ cd solr-6.6.6
+$ bin/solr start
+```
+
 ### Rubyのインストール
 
 Ruby 2.7を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
@@ -129,11 +140,17 @@ POSTGRES_PASSWORD=password
 DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}/enju_leaf_14_${RAILS_ENV}
 ```
 
-データベースを作成します。
+PostgreSQLのデータベースを作成します。
 
 ```bash
 $ bundle exec rake db:create:all
 $ bundle exec rake db:migrate
+```
+
+Solrのコアを作成します。
+
+```bash
+$ ~/solr-6.6.6/bin/solr create -c enju_leaf_production -d solr/configsets/sunspot/conf/
 ```
 
 enju_leafのインストールスクリプトを実行します。
