@@ -169,7 +169,6 @@ enju_leafのインストールスクリプトを実行します。
 ```bash
 $ bundle exec rake enju_leaf:setup
 $ bundle exec rake db:seed
-$ bundle exec rake assets:precompile
 ```
 
 以下のような出力があれば、インストールスクリプトの実行は成功しています。
@@ -177,6 +176,14 @@ $ bundle exec rake assets:precompile
 ```
 Administrator account created.
 ```
+
+JavaScriptとスタイルシートを作成します。
+
+```bash
+# development環境の場合は不要
+$ bundle exec rake assets:precompile
+```
+
 
 インストールはこれで完了です。
 
