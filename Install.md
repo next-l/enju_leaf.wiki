@@ -144,6 +144,9 @@ POSTGRES_PASSWORD=password
 DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}/enju_leaf_${RAILS_ENV}
 
 # ホスト名を変更
+REDIS_URL=redis://localhost/enju-leaf-${RAILS_ENV}
+
+# ホスト名を変更
 SOLR_URL=http://localhost:8983/solr/enju_leaf_${RAILS_ENV}
 ```
 
