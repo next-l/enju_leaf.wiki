@@ -136,6 +136,8 @@ $ cp .env.template .env
 ```sh
 # development環境で構築する場合、"production"を"development"に変更
 RAILS_ENV=production
+# production環境でリバースプロキシを使用しない場合、コメントを解除
+RAILS_SERVE_STATIC_FILES=true
 
 # ユーザ名、ホスト名、パスワードを適宜変更
 POSTGRES_USER=vagrant
