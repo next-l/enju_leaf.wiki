@@ -119,12 +119,14 @@ $ bundle install
 $ docker compose build
 ```
 
-アプリケーションを停止します。
+アプリケーションを再起動します。
 
 ```sh
 $ docker compose down
 $ docker compose up -d
 ```
+
+### 1.4.0-rc.1以前からのアップデート
 
 1.4.0-rc.1以前のEnjuをDockerでインストールしていた場合、Solrのボリュームを削除し、インデックスを再作成してください。
 
