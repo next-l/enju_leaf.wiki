@@ -135,11 +135,6 @@ $ docker compose up -d
 $ docker compose run --rm web rake sunspot:reindex
 ```
 
-1.4.0-rc.1以前のEnjuをDockerでインストールしている場合、Solrのインデックスを再作成します。
-
-```sh
-$ doc
-
 ## コンテナが起動しない場合
 
 以下のコマンドで出力されるエラーを、issueでお知らせください。
