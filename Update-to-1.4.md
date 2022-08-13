@@ -119,12 +119,26 @@ $ bundle install
 $ docker compose build
 ```
 
-アプリケーションを再起動します。
+アプリケーションを停止します。
 
 ```sh
 $ docker compose down
 $ docker compose up -d
 ```
+
+1.4.0-rc.1以前のEnjuをDockerでインストールしていた場合、Solrのボリュームを削除し、インデックスを再作成してください。
+
+```sh
+$ docker compose down
+$ docker volume rm enju_leaf_solr
+$ docker compose up -d
+$ docker compose run --rm web rake sunspot:reindex
+```
+
+1.4.0-rc.1以前のEnjuをDockerでインストールしている場合、Solrのインデックスを再作成します。
+
+```sh
+$ doc
 
 ## コンテナが起動しない場合
 
