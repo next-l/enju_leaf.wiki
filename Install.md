@@ -91,6 +91,10 @@ $ docker compose run --rm web rails c
 
 [本番環境での動作方法](https://github.com/next-l/enju_leaf/wiki/Production)をごらんください。
 
+## バックアップ
+
+[[Backup]]をごらんください。
+
 ## アプリケーションのアップデート
 
 ```sh
