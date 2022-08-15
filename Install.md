@@ -50,7 +50,7 @@ $ docker compose down
 ## サーバの起動
 
 ```sh
-docker compose up -d
+$ docker compose up -d
 ```
 
 上記のコマンドの実行が完了したら、Webブラウザで http://localhost:8080 にアクセスします。
@@ -59,19 +59,19 @@ docker compose up -d
 ## ログ出力
 
 ```sh
-docker compose logs -f web
+$ docker compose logs -f web
 ```
 
 ## 停止
 
 ```sh
-docker compose down
+$ docker compose down
 ```
 
 ## コンソールの起動
 
 ```sh
-docker compose run --rm web rails c
+$ docker compose run --rm web rails c
 ```
 
 ## コンソールの終了
