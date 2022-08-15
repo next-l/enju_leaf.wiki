@@ -5,14 +5,21 @@
 
 ## 必要なもの
 
+* Unix系OSのシェル実行環境
+    * Windowsをお使いの方は、[WSL2](https://docs.microsoft.com/ja-jp/windows/wsl/install)と[Ubuntu](https://apps.microsoft.com/store/detail/ubuntu/9PDXGNCFSCZV?hl=en-us&gl=US)か[Debian](https://apps.microsoft.com/store/detail/debian/9MSVKQC78PK6?hl=en-us&gl=US)をインストールしてください
 * Git
-    * Windowsをお使いの方は、[Git for Windows](https://gitforwindows.org/)をインストールしてください
     * Windows・macOSをお使いの方は、[GitHub Desktop](https://desktop.github.com)もインストールすると便利です
 * [Docker](https://docs.docker.com/engine/install/)
 * [Docker Compose](https://docs.docker.com/compose/)
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、DockerとDocker Composeが同時にインストールされます
 
-## DockerによるEnjuのインストール方法
+## インストール方法
+
+Gitをインストールします。
+
+```sh
+$ sudo apt-get install git
+```
 
 ソースコードを取得します。
 
