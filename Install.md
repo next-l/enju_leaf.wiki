@@ -8,7 +8,6 @@
 * Unix系OSのシェル実行環境
     * Windowsをお使いの方は、[WSL2](https://docs.microsoft.com/ja-jp/windows/wsl/install)と[Ubuntu](https://apps.microsoft.com/store/detail/ubuntu/9PDXGNCFSCZV?hl=en-us&gl=US)か[Debian](https://apps.microsoft.com/store/detail/debian/9MSVKQC78PK6?hl=en-us&gl=US)をインストールしてください
 * Git
-    * Windows・macOSをお使いの方は、[GitHub Desktop](https://desktop.github.com)もインストールすると便利です
 * [Docker](https://docs.docker.com/engine/install/)
 * [Docker Compose](https://docs.docker.com/compose/)
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、DockerとDocker Composeが同時にインストールされます
