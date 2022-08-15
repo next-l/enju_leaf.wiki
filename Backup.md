@@ -13,6 +13,7 @@ $ docker compose run --rm web pg_dump enju_production > /home/kosuke/backup/enju
 Enjuをインストールしたディレクトリをバックアップします。以下の例では、`/home/kosuke/backup/`ディレクトリにバックアップしています。
 
 ```sh
+$ cd ../
 $ cp -a enju_leaf /home/kosuke/backup/
 ```
 
