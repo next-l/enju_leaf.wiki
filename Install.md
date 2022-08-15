@@ -54,7 +54,7 @@ $ docker compose run --rm web rake sunspot:reindex
 $ docker compose down
 ```
 
-## サーバの起動
+## アプリケーションの起動
 
 ```sh
 $ docker compose up -d
@@ -63,13 +63,15 @@ $ docker compose up -d
 上記のコマンドの実行が完了したら、Webブラウザで http://localhost:8080 にアクセスします。
 初期ユーザ名は "enjuadmin", パスワードは "adminpassword" です。
 
-## ログ出力
+## ログの出力
+
+Ctrl + Cキーで出力を停止します。
 
 ```sh
 $ docker compose logs -f web
 ```
 
-## 停止
+## アプリケーションの停止
 
 ```sh
 $ docker compose down
