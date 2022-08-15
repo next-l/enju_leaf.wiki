@@ -11,6 +11,7 @@
 * [Docker](https://docs.docker.com/engine/install/)
 * [Docker Compose](https://docs.docker.com/compose/)
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)をインストールすると、DockerとDocker Composeが同時にインストールされます
+    * WindowsでDocker Desktopをお使いの方は、["Use WSL 2 based engine"オプションを有効にしてください](https://docs.docker.com/desktop/windows/wsl/)
 
 ## インストール方法
 
