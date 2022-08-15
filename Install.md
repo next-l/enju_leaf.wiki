@@ -87,6 +87,10 @@ $ docker compose run --rm web rails c
 > exit
 ```
 
+## 動作環境の設定
+
+サーバ名などの動作環境の設定は、環境変数で行います。[[EnvironmentVariables]]をごらんください。
+
 ## 外部への公開
 
 [本番環境での動作方法](https://github.com/next-l/enju_leaf/wiki/Production)をごらんください。
