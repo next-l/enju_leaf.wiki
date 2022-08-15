@@ -1,9 +1,7 @@
 # インストール / How to install Next-L Enju Leaf
 
-## 通常のインストール
-
-* **[正式リリースのバージョンである1.3系のインストール方法は、マニュアルをごらんください。](https://next-l.github.io/manual/1.3/)**
 * **開発者向けのインストール方法は、[[DevelopmentInstall]]を参照してください。**
+* **[旧バージョンの1.3系のインストール方法は、マニュアルをごらんください。](https://next-l.github.io/manual/1.3/)**
 
 ## 必要なもの
 
