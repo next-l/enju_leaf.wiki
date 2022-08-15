@@ -1,5 +1,7 @@
 ## Next-L Enjuで使用する環境変数
 
+以下の値は、環境変数、もしくは`.env`ファイルで指定します。設定の変更には、アプリケーションの再起動が必要です。
+
 * RAILS_ENV  
 Railsの動作環境。`development`か`production`を指定。初期値は`production`
 * DATABASE_URL  
