@@ -194,7 +194,7 @@ $ QUEUE=* bundle exec rake environment resque:work
 $ bundle exec rails s -e production
 ```
 
-以下のようなメッセージが表示されたら、Webブラウザで http://localhost:3000 を開いてください。
+以下のようなメッセージが表示されたら、Webブラウザで http://localhost:8080 を開いてください。
 初期ユーザ名は "enjuadmin", パスワードは "adminpassword" です。
 
 ```
