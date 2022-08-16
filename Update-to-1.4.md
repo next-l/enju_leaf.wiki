@@ -7,10 +7,11 @@
 **注意: Next-L Enju Leaf 1.4では、PostgreSQLのみをサポートします。SQLite・MySQLを用いてNext-L Enjuをインストールしている場合は、以下の手順でデータベースをPostgreSQLに移行する必要があります。**  
 https://github.com/next-l/enju_leaf/wiki/MigrationToPostgreSQL
 
-Enjuを停止し、アップデート前のEnjuのディレクトリをリネームします。
+Enjuとnginx（Webサーバ）を停止し、アップデート前のEnjuのディレクトリをリネームします。
 
 ```sh
 $ sudo systemctl stop enju_leaf.target
+$ sudo systemctl stop nginx
 $ mv enju old_enju
 ```
 
@@ -100,7 +101,14 @@ Solrのインデックスを再作成します。
 $ docker compose run --rm web rake sunspot:reindex RAILS_ENV=production
 ```
 
-http://localhost:3000 を開き、アクセスできることを確認します。
+http://localhost:8080 を開き、アクセスできることを確認します。
+
+アクセスできることが確認できたら、古いEnjuの自動起動の設定を無効化します。
+
+```sh
+$ sudo systemctl disable enju_leaf.target
+$ sudo systemctl disable nginx
+```
 
 ## 1.4系のアップデート
 
