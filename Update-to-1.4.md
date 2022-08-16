@@ -1,6 +1,6 @@
 # 1.4系へのアップデート
 
-**注意: 2022年4月現在、以下の手順は検証中です。**
+**注意: 2022年8月現在、以下の手順は検証中です。**
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
@@ -80,7 +80,9 @@ PostgreSQLのバックアップを、新しいデータベースに復元しま�
 パスワードをたずねられたら、環境変数`POSTGRES_PASSWORD`の内容を入力します（`.env`内の記述を参照）。
 
 ```sh
-$ psql -U enju -h localhost enju_leaf_production -f enju_leaf_backup_20220515.sql
+$ cp  /path/to/backup/enju_leaf_backup.sql .
+$ docker compose run --rm web rake db:create
+$ docker compose run --rm web psql -U enju -h postgres enju_leaf_production -f enju_leaf_backup.sql
 ```
 
 マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
@@ -97,8 +99,8 @@ $ docker compose run --rm web rails runner 'Bookmark.find_each do |b| b.manifest
 
 Solrのインデックスを再作成します。
 
-```
-$ docker compose run --rm web rake sunspot:reindex RAILS_ENV=production
+```sh
+$ docker compose run --rm web rake sunspot:reindex
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
