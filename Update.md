@@ -1,6 +1,29 @@
 # 1.4系のアップデート
 
-- [Installの「アプリケーションのアップデート」](https://github.com/next-l/enju_leaf/wiki/Install#%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)を参照してください。
+
+```sh
+# コンテナを停止
+docker compose down
+
+# 最新のソースコードを取得
+git pull
+
+# ローカルのgemをインストール（開発環境を必要とする場合のみ）
+bundle install
+
+# コンテナをビルド
+docker compose build
+
+# データベースのマイグレーションを実行（必要な場合のみ）
+docker compose run --rm web rake db:migrate
+
+# CSS・JavaScriptのキャッシュを再作成
+docker compose run --rm web bundle exec rake assets:precompile
+
+# コンテナを再起動
+docker compose up -d
+```
+
 - 1.3系から1.4系へのアップデートについては、[[Update-to-1.4]]を参照してください。
 
 # 1.3系のアップデート
