@@ -118,4 +118,10 @@ docker compose build
 
 # データベースのマイグレーションを実行（必要な場合のみ）
 docker compose run --rm web rake db:migrate
+
+# CSS・JavaScriptのキャッシュを再作成
+docker compose run --rm web bundle exec rake assets:precompile
+
+# コンテナを再起動
+docker compose up -d
 ```
