@@ -136,17 +136,6 @@ $ docker compose down
 $ docker compose up -d
 ```
 
-### 1.4.0-rc.1以前からのアップデート
-
-1.4.0-rc.1以前のEnjuをDockerでインストールしていた場合、Solrのボリュームを削除し、インデックスを再作成してください。
-
-```sh
-$ docker compose down
-$ docker volume rm enju_leaf_solr
-$ docker compose up -d
-$ docker compose run --rm web rake sunspot:reindex
-```
-
 ## コンテナが起動しない場合
 
 以下のコマンドで出力されるエラーを、issueでお知らせください。
