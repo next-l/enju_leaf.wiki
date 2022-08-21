@@ -28,6 +28,14 @@ docker compose up -d
 ```
 
 - 1.3系から1.4系へのアップデートについては、[[Update-to-1.4]]を参照してください。
+- 1.4.0-rc.1以前のEnjuをDockerでインストールしていた場合、Solrのボリュームを削除し、インデックスを再作成してください。
+
+```sh
+$ docker compose down
+$ docker volume rm enju_leaf_solr
+$ docker compose up -d
+$ docker compose run --rm web rake sunspot:reindex
+```
 
 # 1.3系のアップデート
 
