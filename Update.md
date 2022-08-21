@@ -27,6 +27,14 @@ docker compose run --rm web bundle exec rake assets:precompile
 docker compose up -d
 ```
 
+## コンテナが起動しない場合
+
+以下のコマンドで出力されるエラーを、issueでお知らせください。
+
+```sh
+$ docker compose run --rm rails c
+```
+
 - 1.3系から1.4系へのアップデートについては、[[Update-to-1.4]]を参照してください。
 - 1.4.0-rc.1以前のEnjuをDockerでインストールしていた場合、Solrのボリュームを削除し、インデックスを再作成してください。
 
