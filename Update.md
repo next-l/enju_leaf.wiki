@@ -2,6 +2,9 @@
 
 
 ```sh
+# Enjuのディレクトリに移動
+cd enju_leaf
+
 # コンテナを停止
 docker compose down
 
