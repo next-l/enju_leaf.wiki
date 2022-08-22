@@ -23,13 +23,13 @@ Debianは9.5以降、Ubuntuは20.04以降を推奨します。
 
 ```bash
 $ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
-$ curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -
+$ curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 $ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 $ sudo apt-get update
 $ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
  openjdk-8-jre-headless git libxslt1-dev build-essential nodejs redis-server
-$ sudo apt-get install postgresql libpq-dev
-$ sudo apt-get install nodejs yarn
+$ sudo apt-get install postgresql libpq-dev nodejs
+$ npm install yarn
 ```
 
 #### CentOS
@@ -41,7 +41,7 @@ $ sudo yum install epel-release
 $ sudo yum install java-1.8.0-openjdk ImageMagick \
  nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
  unzip make tar patch
-$ curl -sL https://rpm.nodesource.com/setup_16.x | sudo bash -
+$ curl -sL https://rpm.nodesource.com/setup_lts.x | sudo bash -
 $ curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | sudo tee /etc/yum.repos.d/yarn.repo
 $ sudo yum install yarn
 $ sudo yum install postgresql-server postgresql-devel
