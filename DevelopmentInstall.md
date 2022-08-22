@@ -172,6 +172,8 @@ Administrator account created.
 JavaScriptとスタイルシートを作成します。
 
 ```bash
+$ yarn install
+
 # development環境の場合は不要
 $ bundle exec rake assets:precompile
 ```
