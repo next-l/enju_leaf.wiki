@@ -214,11 +214,12 @@ Use Ctrl-C to stop
 
 ## アップデート
 
-以下の手順を実行してください。
+以下の手順を実行した後、アプリケーションを再起動してください。
 
 ```sh
-git pull
-bundle install
-rake db:migrate
-rake assets:precompile
+$ cd enju_leaf
+$ git pull
+$ bundle install
+$ rake db:migrate
+$ rake assets:precompile
 ```
