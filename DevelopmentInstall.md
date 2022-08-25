@@ -211,3 +211,14 @@ Use Ctrl-C to stop
 ```
 
 停止はCtrl+Cキーで行います。
+
+## アップデート
+
+以下の手順を実行してください。
+
+```sh
+git pull
+bundle install
+rake db:migrate
+rake assets:precompile
+```
