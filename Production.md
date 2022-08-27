@@ -35,5 +35,5 @@ Enjuを実際に外部公開する際には、以下の設定を変更する必�
     docker compose run --rm web rake assets:precompile
     ```
 
-1. Enjuを公開するホスト名（環境変数`ENJU_LEAF_BASE_URL`に設定したURLのホスト名）を、DNSサーバに登録します。
+1. Enjuを動作させているサーバのIPアドレスと、外部からアクセスする際のホスト名（環境変数`ENJU_LEAF_BASE_URL`に設定したURLのホスト名）を、DNSサーバに登録します。
 1. Webブラウザで環境変数`ENJU_LEAF_BASE_URL`に設定したURLを開いてください。
