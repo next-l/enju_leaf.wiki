@@ -6,9 +6,6 @@ Enjuを実際に外部公開する際には、以下の設定を変更する必�
 
 1. `.env`の以下の内容を変更します。
     ```
-    # Railsの動作環境。productionに変更
-    RAILS_ENV=production
-
     # PostgreSQLのユーザ名
     # PostgreSQLが別サーバで動作している場合、そのサーバのユーザ名を使用
     POSTGRES_USER=enju
@@ -22,11 +19,6 @@ Enjuを実際に外部公開する際には、以下の設定を変更する必�
 
     # Enjuを公開するURL
     ENJU_LEAF_BASE_URL=https://enju.example.jp
-    ```
-
-1. `.env`に`SECRET_KEY_BASE`を追加します。
-    ```
-    echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
     ```
 
 1. 本番環境用のデータベースを作成し、初期データを投入します。
