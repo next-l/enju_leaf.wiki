@@ -15,7 +15,7 @@
 
 ## インストール方法
 
-Gitをインストールします。
+Unix系OSのシェルを開き、Gitをインストールします。
 
 ```sh
 $ sudo apt-get install git
