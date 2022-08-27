@@ -34,4 +34,6 @@ Enjuを実際に外部公開する際には、以下の設定を変更する必�
     ```
     docker compose run --rm web rake assets:precompile
     ```
-1. Webブラウザで http://localhost:8080 を開いてください。
+
+1. Enjuを公開するホスト名（環境変数`ENJU_LEAF_BASE_URL`に設定したURLのホスト名）を、DNSサーバに登録します。
+1. Webブラウザで環境変数`ENJU_LEAF_BASE_URL`に設定したURLを開いてください。
