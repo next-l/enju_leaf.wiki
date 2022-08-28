@@ -76,6 +76,11 @@ server {
 
   client_max_body_size 5m; # アップロードできるファイルの最大サイズ
 
+  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+  proxy_set_header Host $http_host;
+  proxy_set_header X-Real-IP $remote_addr;
+  proxy_redirect off;
+
   # 画像・CSS・JavaScriptのファイルの圧縮・キャッシュの設定
   location ~ ^/assets/ {
     gzip_static on;
@@ -85,19 +90,11 @@ server {
   # 外部のIIIFビューワからIIIFマニフェストファイルへのアクセスを受け付ける設定
   location ~ ^/iiif_images/ {
     add_header Access-Control-Allow-Origin '*' always;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header Host $http_host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_redirect off;
     proxy_pass http://localhost:8080; # EnjuのDockerコンテナが動いているホスト名を指定
   }
 
   # Enjuのその他の機能へのアクセスの設定
   location / {
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header Host $http_host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_redirect off;
     proxy_pass http://localhost:8080; # EnjuのDockerコンテナが動いているホスト名を指定
   }
 }
