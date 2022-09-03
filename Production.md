@@ -64,7 +64,7 @@ server {
 # Enju本体へのアクセスの設定
 server {
   listen 443 ssl http2;
-  server_name enju.example.jp; # Enjuの外部公開ホスト名
+  server_name enju.example.jp; # Enjuの外部公開ホスト名。.envのENJU_LEAF_BASE_URLで指定したホスト名と同じもの
 
   # サーバ証明書と鍵のファイルの保存場所を指定 
   ssl_certificate /etc/nginx/certs/enju.example.jp.pem;
