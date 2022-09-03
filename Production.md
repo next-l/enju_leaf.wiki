@@ -81,12 +81,6 @@ server {
   proxy_set_header X-Real-IP $remote_addr;
   proxy_redirect off;
 
-  # 画像・CSS・JavaScriptのファイルの圧縮・キャッシュの設定
-  location ~ ^/assets/ {
-    gzip_static on;
-    add_header Cache-Control public;
-  }
-
   # 外部のIIIFビューワからIIIFマニフェストファイルへのアクセスを受け付ける設定
   location ~ ^/iiif_images/ {
     add_header Access-Control-Allow-Origin '*' always;
