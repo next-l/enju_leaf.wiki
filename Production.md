@@ -82,7 +82,7 @@ server {
   proxy_redirect off;
 
   # 外部のIIIFビューワからIIIFマニフェストファイルへのアクセスを受け付ける設定
-  location ~ ^/iiif_images/ {
+  location ~ ^/iiif_presentations/ {
     add_header Access-Control-Allow-Origin '*' always;
     proxy_pass http://localhost:8080; # EnjuのDockerコンテナが動いているホスト名を指定
   }
