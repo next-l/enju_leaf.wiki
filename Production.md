@@ -23,8 +23,8 @@
     # nginxを動作させるIPアドレス。公開する場合は127.0.0.0から0.0.0.0に変更する
     ENJU_LEAF_BIND_ADDRESS=0.0.0.0
 
-    # Enjuを公開するホスト名。後述のリバースプロキシのホスト名になる
-    ENJU_LEAF_HOST=enju.example.jp
+    # Enjuを公開するURL
+    ENJU_LEAF_BASE_URL=http://localhost:8080
     ```
 
 1. 本番環境用のデータベースを作成し、初期データを投入します。
