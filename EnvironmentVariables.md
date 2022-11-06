@@ -18,5 +18,7 @@ Enjuにアクセスする際に使用するURL。初期値は`http://localhost:8
 タイムゾーン。初期値は`Asia/Tokyo`
 * ENJU_LEAF_ACTION_MAILER_DELIVERY_METHOD  
 メールの送信方法。初期値は`test`。実際にメールを送信する際は`smtp`に変更する
+* ENJU_LEAF_BIND_ADDRESS
+Enjuで使用するnginxのバインドするIPアドレス。既定値は127.0.0.1で、localhostからのアクセスのみを受け付ける。公開する場合は0.0.0.0に変更する
 
 設定ファイルのテンプレートは [.env.template](https://github.com/next-l/enju_leaf/blob/main/.env.template) にあります。
