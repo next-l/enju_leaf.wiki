@@ -7,6 +7,7 @@
 
 * Unix系OSのシェル実行環境
     * Windowsをお使いの方は、[WSL2](https://docs.microsoft.com/ja-jp/windows/wsl/install)と[Ubuntu](https://apps.microsoft.com/store/detail/ubuntu/9PDXGNCFSCZV?hl=en-us&gl=US)か[Debian](https://apps.microsoft.com/store/detail/debian/9MSVKQC78PK6?hl=en-us&gl=US)をインストールしてください
+    * macOSをお使いの方は、標準で「端末」(Terminal.app)が利用できます
 * Git
 * [Docker](https://docs.docker.com/engine/install/)
 * [Docker Compose](https://docs.docker.com/compose/)
