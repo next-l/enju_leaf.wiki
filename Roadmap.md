@@ -7,7 +7,7 @@
 | ユーザ向けUI | enju_biblioに統合 | （モジュール廃止） | ← |
 | データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 11 | ← |
 | [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | ← | 未定 |
-| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | ← | [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | sunspot ~> 2.6.0 / Solr 8 | [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | ← | [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) |
 | 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← | [json_translate](https://github.com/cfabianski/json_translate) |
 | Bootstrap化 | × | × | ○ |
