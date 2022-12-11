@@ -1,15 +1,15 @@
 今後のロードマップです。
 
-| 用途 | 1.3（1.3ブランチ） | 1.4（1.4ブランチ） | 将来構想（mainブランチ） |
+| 用途 | 1.3（1.3ブランチ） | 1.4（1.4ブランチ） | 1.5 （mainブランチ） |
 |-----------|------------|------------|------------|
 | Ruby | 2.3以降 | 2.7 | 3.0以降 |
-| Rails | 5.1/5.2 | 6.1 | 7.0以降 |
+| Rails | 5.1/5.2 | 6.1 | 6.1 |
 | ユーザ向けUI | enju_biblioに統合 | （モジュール廃止） | ← |
 | データベース | SQLite3/MySQL/PostgreSQL | PostgreSQL >= 11 | ← |
 | [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | × | ← | 未定 |
-| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | sunspot ~> 2.6.0 / Solr 8 | [elasticsearch-rails](https://github.com/elastic/elasticsearch-rails) |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | sunspot ~> 2.6.0 / Solr 8 | ← |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | ← | [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) |
-| 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← | [json_translate](https://github.com/cfabianski/json_translate) |
+| 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← | ← |
 | Bootstrap化 | × | × | ○ |
 | モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](https://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | Bootstrapで対応 |
 | 受入時の著者名自動補完 | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | ← | 未定 |
