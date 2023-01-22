@@ -1,5 +1,7 @@
 # 1.5系へのアップデート
 
+Next-L Enju Leaf 1.5では、アップロードしたファイルの保存にActiveStorageとMinIOを使用しており、このマイグレーション作業が必要になります。
+
 **注意: 2023年1月現在、以下の手順は検証中です。**
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
@@ -24,7 +26,7 @@ git pull
 
 ```sh
 MINIO_ROOT_USER=enju
-# MinIOのパスワード。自分で変更すること
+# MinIOのパスワード。必ず変更すること
 MINIO_ROOT_PASSWORD=password
 
 ENJU_LEAF_STORAGE_BUCKET=enju-leaf
