@@ -4,9 +4,6 @@
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
-**注意: Next-L Enju Leaf 1.4では、PostgreSQLのみをサポートします。SQLite・MySQLを用いてNext-L Enjuをインストールしている場合は、以下の手順でデータベースをPostgreSQLに移行する必要があります。**  
-https://github.com/next-l/enju_leaf/wiki/MigrationToPostgreSQL
-
 アップデートの前に、enju_leaf-1.4.1にアップデートしておいてください。
 
 Enjuを停止します。
