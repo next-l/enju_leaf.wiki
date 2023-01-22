@@ -58,10 +58,3 @@ docker compose run --rm web rails c
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
-
-アクセスできることが確認できたら、古いEnjuの自動起動の設定を無効化します。
-
-```sh
-$ sudo systemctl disable enju_leaf.target
-$ sudo systemctl disable nginx
-```
