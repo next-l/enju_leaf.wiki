@@ -5,7 +5,7 @@
 PostgreSQLのデータベースを、pg_dumpを使用してバックアップします。以下の例では、enju_productionデータベースを`/home/kosuke/backup/enju_dump.sql`にバックアップしています。  
 ```sh
 $ cd enju_leaf
-$ docker compose run --rm web pg_dump enju_production > /home/kosuke/backup/enju_dump.sql
+$ docker compose run --rm web pg_dump enju_leaf_production > /home/kosuke/backup/enju_dump.sql
 ```
 
 ### アプリケーション
