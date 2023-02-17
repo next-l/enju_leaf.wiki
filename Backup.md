@@ -32,7 +32,7 @@ $ cp -a enju_leaf /home/kosuke/backup/
     $ cd /home/kosuke/enju_leaf
     $ cp /home/kosuke/backup/enju_dump.sql .
     $ docker compose run --rm web rake db:create
-    $ docker compose run --rm web psql enju_leaf_production -f enju_dump.sql
+    $ docker compose run --rm web psql -h postgres -U enju enju_leaf_production -f enju_dump.sql
     ```
 
 3. Webサーバと検索サーバを起動し、検索インデックスを再作成します。  
