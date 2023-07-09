@@ -9,6 +9,7 @@ cd enju_leaf
 docker compose down
 
 # 最新のソースコードを取得
+git checkout 1.4
 git pull
 
 # ローカルのgemをインストール（開発環境を必要とする場合のみ）
