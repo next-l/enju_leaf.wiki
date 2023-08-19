@@ -38,13 +38,19 @@
 
 ### nginxの設定
 
+`nginx/templates/production.conf.template-sample`を`production.conf.template`にコピーし、内容を適宜修正してください。
+
+```sh
+cp nginx/templates/production.conf.template-sample nginx/templates/production.conf.template
+```
+
 ```nginx
 # アクセスログの設定はこの例では省略しています
 
 # httpでのアクセスをすべてhttpsに転送する
 server {
-  listen 80 default_server;
-  server_name _;
+  listen 80;
+  server_name enju.example.jp; # Enjuの外部公開ホスト名。.envのENJU_LEAF_BASE_URLで指定したホスト名と同じもの
 
   location / {
     return 301 https://$host$request_uri;
@@ -56,6 +62,11 @@ server {
   listen 443 ssl http2;
   server_name enju.example.jp; # Enjuの外部公開ホスト名。.envのENJU_LEAF_BASE_URLで指定したホスト名と同じもの
 
+  # アップロードできるファイルの最大サイズ
+  client_max_body_size 5m;
+
+  root /opt/enju_leaf/public;
+
   # サーバ証明書と鍵のファイルの保存場所を指定 
   ssl_certificate /etc/nginx/certs/enju.example.jp.pem;
   ssl_certificate_key /etc/nginx/certs/enju.example.jp-key.pem;
@@ -64,13 +75,16 @@ server {
   ssl_protocols TLSv1.2 TLSv1.3;
   ssl_prefer_server_ciphers off;
 
-  client_max_body_size 5m; # アップロードできるファイルの最大サイズ
-
-  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-  proxy_set_header X-Forwarded-Proto $scheme;
-  proxy_set_header Host $http_host;
-  proxy_set_header X-Real-IP $remote_addr;
-  proxy_redirect off;
+  # Enjuのその他の機能へのアクセスの設定
+  location @web {
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Host $http_host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_redirect off;
+    # EnjuのDockerコンテナが動いているホスト名を指定
+    proxy_pass http://web:3000;
+  }
 
   # 外部のIIIFビューワからIIIFマニフェストファイルへのアクセスを受け付ける設定
   location ~ ^/iiif_presentations/ {
@@ -80,7 +94,7 @@ server {
 
   # Enjuのその他の機能へのアクセスの設定
   location / {
-    proxy_pass http://localhost:8080; # EnjuのDockerコンテナが動いているホスト名を指定
+    try_files $uri @web;
   }
 }
 
@@ -88,6 +102,9 @@ server {
 server {
   listen 443 ssl http2;
   server_name iiif.example.jp; # IIIFサーバの外部公開ホスト名
+
+  # アップロードできるファイルの最大サイズ
+  client_max_body_size 10m;
 
   # サーバ証明書と鍵のファイルの保存場所を指定 
   ssl_certificate /etc/nginx/certs/iiif.example.jp.pem;
@@ -97,15 +114,15 @@ server {
   ssl_protocols TLSv1.2 TLSv1.3;
   ssl_prefer_server_ciphers off;
 
-  client_max_body_size 5m; # アップロードできるファイルの最大サイズ
-
   location / {
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header X-Forwarded-Proto $scheme;
     proxy_set_header Host $http_host;
     proxy_set_header X-Real-IP $remote_addr;
     proxy_redirect off;
-    proxy_pass http://localhost:8182; # EnjuのDockerコンテナが動いているホスト名を指定
+    if ($request_uri ~* "/(.*)") {
+      proxy_pass http://cantaloupe:8182;
+    }
   }
 }
 ```
