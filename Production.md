@@ -27,10 +27,6 @@
     ENJU_LEAF_BASE_URL=http://localhost:8080
     ```
 
-1. CSSとJavaScriptのファイルを生成します。
-    ```
-    docker compose run --rm web rake assets:precompile
-    ```
 ## httpsの設定
 
 以下はnginxをリバースプロキシとして動作させる場合の設定の例です。Enju上で動作しているnginxとは別に用意することを推奨します。
