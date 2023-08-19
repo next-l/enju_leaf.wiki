@@ -38,7 +38,7 @@
 
 ### nginxの設定
 
-`nginx/templates/production.conf.template-sample`を`production.conf.template`にコピーし、内容を適宜修正してください。
+`nginx/templates/production.conf.template-sample`を`production.conf.template`にコピーし、内容を適宜修正してください。`server_name`は必ず独自のものを設定する必要があります。
 
 ```sh
 cp nginx/templates/production.conf.template-sample nginx/templates/production.conf.template
