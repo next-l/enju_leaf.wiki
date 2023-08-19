@@ -99,7 +99,7 @@ $ docker compose run --rm web rails c
 
 ## 外部への公開
 
-既定では、Enjuにはインストールしたコンピュータ(localhost)からしかアクセスできません。Enjuを実際に公開する際には、[外部への公開方法](https://github.com/next-l/enju_leaf/wiki/Production)をごらんください。
+Enjuを実際に公開する際には、[外部への公開方法](https://github.com/next-l/enju_leaf/wiki/Production)をごらんください。
 
 ## バックアップ
 
