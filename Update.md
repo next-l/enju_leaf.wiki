@@ -43,7 +43,7 @@ $ docker compose run --rm web rake sunspot:reindex
 以下のコマンドで出力されるエラーを、issueでお知らせください。
 
 ```sh
-$ docker compose run --rm rails c
+$ docker compose run --rm web rails c
 ```
 
 # 1.3系のアップデート
