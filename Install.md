@@ -41,8 +41,7 @@ $ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
 ```
 
 データベースを作成し、初期データを投入します。
-
-1.4系:
+1.4系では以下のコマンドを実行してください。
 
 ```sh
 $ docker compose up -d
@@ -52,7 +51,7 @@ $ docker compose run --rm web rake enju_leaf:setup
 $ docker compose run --rm web rake db:seed
 ```
 
-mainブランチ:
+mainブランチ（開発版）では以下のコマンドを実行してください。
 
 ```sh
 $ docker compose up -d
