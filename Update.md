@@ -1,6 +1,5 @@
 # 1.4系のアップデート
 
-
 ```sh
 # Enjuのディレクトリに移動
 cd enju_leaf
@@ -9,6 +8,7 @@ cd enju_leaf
 docker compose down
 
 # 最新のソースコードを取得
+# mainブランチを使用する場合、1.4をmainに変更すること
 git checkout 1.4
 git pull
 
