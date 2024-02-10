@@ -47,7 +47,6 @@ $ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
 $ docker compose up -d
 $ docker compose run --rm web rake db:create
 $ docker compose run --rm web rake db:migrate
-$ docker compose run --rm web rake enju_leaf:setup
 $ docker compose run --rm web rake db:seed
 ```
 
