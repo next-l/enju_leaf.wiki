@@ -60,8 +60,8 @@ $ docker compose run --rm web rails db:prepare
 CSS・JavaScriptのビルドと、インデックスの更新を行った後、アプリケーションを停止します。
 
 ```sh
-$ docker compose run --rm web rake assets:precompile
-$ docker compose run --rm web rake sunspot:reindex
+$ docker compose run --rm web bundle exec rake assets:precompile
+$ docker compose run --rm web bundle exec rake sunspot:reindex
 $ docker compose down
 ```
 
