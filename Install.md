@@ -37,7 +37,7 @@ $ git clone -b 1.4 https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 $ cp .env.template .env
 $ docker compose build
-$ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
+$ echo SECRET_KEY_BASE=`docker compose run --rm web bundle exec rake secret` >> .env
 ```
 
 データベースを作成し、初期データを投入します。
@@ -45,16 +45,16 @@ $ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
 
 ```sh
 $ docker compose up -d
-$ docker compose run --rm bundle exec web rake db:create
-$ docker compose run --rm bundle exec web rake db:migrate
-$ docker compose run --rm bundle exec web rake db:seed
+$ docker compose run --rm web bundle exec rake db:create
+$ docker compose run --rm web bundle exec rake db:migrate
+$ docker compose run --rm web bundle exec rake db:seed
 ```
 
 mainブランチ（開発版）では以下のコマンドを実行してください。
 
 ```sh
 $ docker compose up -d
-$ docker compose run --rm bundle exec web rails db:prepare
+$ docker compose run --rm web bundle exec rails db:prepare
 ```
 
 CSS・JavaScriptのビルドと、インデックスの更新を行った後、アプリケーションを停止します。
