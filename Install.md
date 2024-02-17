@@ -91,7 +91,7 @@ $ docker compose down
 ## コンソールの起動
 
 ```sh
-$ docker compose run --rm web bin/rails c
+$ docker compose run --rm web bundle exec rails c
 ```
 
 ## コンソールの終了
