@@ -45,16 +45,16 @@ $ echo SECRET_KEY_BASE=`docker compose run --rm web rake secret` >> .env
 
 ```sh
 $ docker compose up -d
-$ docker compose run --rm web rake db:create
-$ docker compose run --rm web rake db:migrate
-$ docker compose run --rm web rake db:seed
+$ docker compose run --rm bundle exec web rake db:create
+$ docker compose run --rm bundle exec web rake db:migrate
+$ docker compose run --rm bundle exec web rake db:seed
 ```
 
 mainブランチ（開発版）では以下のコマンドを実行してください。
 
 ```sh
 $ docker compose up -d
-$ docker compose run --rm web rails db:prepare
+$ docker compose run --rm bundle exec web rails db:prepare
 ```
 
 CSS・JavaScriptのビルドと、インデックスの更新を行った後、アプリケーションを停止します。
