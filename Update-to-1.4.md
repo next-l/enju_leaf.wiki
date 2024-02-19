@@ -83,10 +83,11 @@ $ docker compose run --rm web rake db:create
 $ docker compose run --rm web psql -U enju -h postgres enju_leaf_production -f enju_leaf_backup.sql
 ```
 
-マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
+マイグレーションファイルのバージョン情報を更新し、不足しているマイグレーションを実行します。`schema_migrations`テーブルが更新されます。
 
 ```sh
-$ docker compose run --rm web rake enju_leaf:backfill_migration_versions RAILS_ENV=production
+$ docker compose run --rm web rake enju_leaf:backfill_migration_versions
+$ docker compose run --rm web rake db:migrate
 ```
 
 enju_bookmarkをインストールしている場合、以下のコマンドを実行します。
