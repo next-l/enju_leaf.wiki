@@ -86,13 +86,13 @@ $ docker compose run --rm web psql -U enju -h postgres enju_leaf_production -f e
 マイグレーションファイルのバージョン情報を更新します。`schema_migrations`テーブルが更新されます。
 
 ```sh
-$ rake enju_leaf:backfill_migration_versions RAILS_ENV=production
+$ docker compose run --rm web rake enju_leaf:backfill_migration_versions RAILS_ENV=production
 ```
 
 enju_bookmarkをインストールしている場合、以下のコマンドを実行します。
 
 ```
-$ docker compose run --rm web rails runner 'Bookmark.find_each do |b| b.manifestation&.update(carrier_type: CarrierType.find_by(name: 'online_resource')) if b.manifesation && b.manifesation&.carrier_type.nil? end
+$ docker compose run --rm web rails runner 'Bookmark.find_each do |b| b.manifestation&.update(carrier_type: CarrierType.find_by(name: 'online_resource')) if b.manifesation && b.manifesation&.carrier_type.nil? end'
 ```
 
 Solrのインデックスを再作成します。
