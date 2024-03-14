@@ -55,6 +55,7 @@ mainブランチ（開発版）では以下のコマンドを実行してくだ�
 ```sh
 $ docker compose up -d
 $ docker compose run --rm web bundle exec rails db:prepare
+$ docker compose run --rm web yarn install
 ```
 
 CSS・JavaScriptのビルドと、インデックスの更新を行った後、アプリケーションを停止します。
