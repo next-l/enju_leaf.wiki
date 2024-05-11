@@ -1,6 +1,6 @@
 # 1.5系へのアップデート
 
-Next-L Enju Leaf 1.5では、アップロードしたファイルの保存にActiveStorageとMinIOを使用しており、このマイグレーション作業が必要になります。
+Next-L Enju Leaf 1.5では、アップロードしたファイルの保存にActiveStorageを使用しており、このマイグレーション作業が必要になります。
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
