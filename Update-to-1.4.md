@@ -9,62 +9,62 @@ https://github.com/next-l/enju_leaf/wiki/MigrationToPostgreSQL
 Enjuとnginx（Webサーバ）を停止し、アップデート前のEnjuのディレクトリをリネームします。
 
 ```sh
-$ sudo systemctl stop enju_leaf.target
-$ sudo systemctl stop nginx
-$ mv enju old_enju
+sudo systemctl stop enju_leaf.target
+sudo systemctl stop nginx
+mv enju old_enju
 ```
 
 Docker Engineをインストールします。以下はUbuntuの手順です。その他のOSについては、[DockerのWebサイト](https://docs.docker.com/engine/install/)を参照してください。
 
 ```sh
-$ sudo apt-get update
-$ sudo apt-get install ca-certificates curl gnupg lsb-release
-$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-$ echo \
+sudo apt-get update
+sudo apt-get install ca-certificates curl gnupg lsb-release
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+echo \
   "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu \
   $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-$ sudo apt-get update
-$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
+sudo apt-get update
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
 
 新しいEnjuをダウンロードします。
 
 ```sh
-$ git clone https://github.com/next-l/enju_leaf.git
-$ cd enju_leaf
+git clone https://github.com/next-l/enju_leaf.git
+cd enju_leaf
 ```
 
 設定ファイルをコピーします。
 
 ```sh
-$ cp .env.template .env
+cp .env.template .env
 ```
 
 現在のユーザIDの値を確認します。
 
 ```sh
-$ id
+id
 ```
 
 設定ファイル内の`UID`、`POSTGRES_USER`、`POSTGRES_PASSWORD`を変更します。
 `UID`は先ほど取得したユーザIDの値になります。`POSTGRES_USER`と`POSTGRES_PASSWORD`はPostgreSQLのユーザ名とパスワードで、特にパスワードは変更をおすすめします。
 
 ```sh
-$ vim .env
+vim .env
 ```
 
 アップロードしたファイルをコピーします。
 
 ```sh
-$ cp -a ../old_enju/private .
+cp -a ../old_enju/private .
 ```
 
 その他、カスタマイズしているファイルや追加のマイグレーションファイルがあればコピーします。
 
 ```sh
-$ cp -a ../old_enju/app/views/* app/views/
-$ cp -a ../old_enju/app/models/manifestation.rb app/models/
-$ cp ../old_enju/db/migrate/2021xxxx_add_custom_column_to_manifestaiton.rb db/migrate/
+cp -a ../old_enju/app/views/* app/views/
+cp -a ../old_enju/app/models/manifestation.rb app/models/
+cp ../old_enju/db/migrate/2021xxxx_add_custom_column_to_manifestaiton.rb db/migrate/
 ```
 
 モデルをカスタマイズしている場合、継承元のクラスを`ActiveRecord::Base`から`ApplicationRecord`に修正してください。
@@ -79,35 +79,35 @@ class Manifestation < ApplicationRecord
 Enjuを再起動します。
 
 ```sh
-$ docker compose up -d
+docker compose up -d
 ```
 
 PostgreSQLのバックアップを、新しいデータベースに復元します。`-U`オプションは環境変数`POSTGRES_USER`の内容を指定します（`.env`内の記述を参照）。
 パスワードをたずねられたら、環境変数`POSTGRES_PASSWORD`の内容を入力します（`.env`内の記述を参照）。
 
 ```sh
-$ cp  /path/to/backup/enju_leaf_backup.sql .
-$ docker compose run --rm web rake db:create
-$ docker compose run --rm web psql -U enju -h postgres enju_leaf_production -f enju_leaf_backup.sql
+cp  /path/to/backup/enju_leaf_backup.sql .
+docker compose run --rm web rake db:create
+docker compose run --rm web psql -U enju -h postgres enju_leaf_production -f enju_leaf_backup.sql
 ```
 
 マイグレーションファイルのバージョン情報を更新し、不足しているマイグレーションを実行します。`schema_migrations`テーブルが更新されます。
 
 ```sh
-$ docker compose run --rm web rake enju_leaf:backfill_migration_versions
-$ docker compose run --rm web rake db:migrate
+docker compose run --rm web rake enju_leaf:backfill_migration_versions
+docker compose run --rm web rake db:migrate
 ```
 
 enju_bookmarkをインストールしている場合、以下のコマンドを実行します。
 
 ```
-$ docker compose run --rm web rails runner 'Bookmark.find_each do |b| b.manifestation&.update(carrier_type: CarrierType.find_by(name: 'online_resource')) if b.manifesation && b.manifesation&.carrier_type.nil? end'
+docker compose run --rm web rails runner 'Bookmark.find_each do |b| b.manifestation&.update(carrier_type: CarrierType.find_by(name: 'online_resource')) if b.manifesation && b.manifesation&.carrier_type.nil? end'
 ```
 
 Solrのインデックスを再作成します。
 
 ```sh
-$ docker compose run --rm web rake sunspot:reindex
+docker compose run --rm web rake sunspot:reindex
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
@@ -115,6 +115,6 @@ http://localhost:8080 を開き、アクセスできることを確認します�
 アクセスできることが確認できたら、古いEnjuの自動起動の設定を無効化します。
 
 ```sh
-$ sudo systemctl disable enju_leaf.target
-$ sudo systemctl disable nginx
+sudo systemctl disable enju_leaf.target
+sudo systemctl disable nginx
 ```
