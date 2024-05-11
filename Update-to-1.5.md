@@ -32,19 +32,19 @@ docker compose up -d
 データベースのマイグレーションを実行します。
 
 ```sh
-docker compose run --rm web rake db:migrate
+docker compose run --rm web bin/rake db:migrate
 ```
 
 アップロードされたファイルのマイグレーションを実行します。
 
 ```
-docker compose run --rm web rake enju_leaf:migrate_attachments
+docker compose run --rm web bin/rake enju_leaf:migrate_attachments
 ```
 
 キャッシュをクリアします。
 
 ```sh
-docker compose run --rm web rails c
+docker compose run --rm web bin/rails c
 ```
 
 ```
