@@ -6,7 +6,7 @@ Next-L Enju Leaf 1.5では、アップロードしたファイルの保存にAct
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
-アップデートの前に、enju_leaf-1.4.6にアップデートしておいてください。
+Next-L Enju Leaf 1.5へのアップデートの前に、[1.4.6にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.4)。
 
 Enjuを停止します。
 
