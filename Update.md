@@ -52,10 +52,17 @@ $ docker compose run --rm web rails c
 
 ## 1.3.1～1.3.3.1から1.3.4以降へのアップデート手順
 
-1.3.4.rc.1の場合は、Gemfileの``enju_leaf``の行を以下のように変更します。
+Gemfileの``enju_leaf``の行を以下のように変更します。
 
 ```
-gem 'enju_leaf', '~> 1.3.4.rc.1'
+gem 'enju_leaf', '~> 1.3.6'
+```
+
+また、Gemfileに以下の行を追加します。
+
+```
+gem 'enju_inventory', '~> 0.3.1'
+gem 'rails-i18n'
 ```
 
 Rails 4.x系のころからEnjuをインストールしていて``app/models/application_record.rb``が存在しない場合、以下の内容で作成します。
@@ -64,13 +71,6 @@ Rails 4.x系のころからEnjuをインストールしていて``app/models/app
 class ApplicationRecord < ActiveRecord::Base
   self.abstract_class = true
 end
-```
-
-Gemfileに以下の行を追加してください。
-
-```
-gem 'enju_inventory', '~> 0.3.1'
-gem 'rails-i18n'
 ```
 
 Rails 5.2を使用している場合、``config/environments/production.rb``を以下のように変更します。
