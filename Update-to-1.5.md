@@ -22,7 +22,10 @@ git checkout main
 git pull
 ```
 
+コンテナをビルドします。
+
 ```sh
+docker compose build
 docker compose up -d
 ```
 
