@@ -39,7 +39,14 @@ $ cd enju_leaf
 $ cp .env.template .env
 ```
 
-設定ファイル内の`POSTGRES_USER`と`POSTGRES_PASSWORD`を変更します。これらはPostgreSQLのユーザ名とパスワードで、特にパスワードは変更をおすすめします。
+現在のユーザIDの値を確認します。
+
+```sh
+$ id
+```
+
+設定ファイル内の`UID`、`POSTGRES_USER`、`POSTGRES_PASSWORD`を変更します。
+`UID`は先ほど取得したユーザIDの値になります。`POSTGRES_USER`と`POSTGRES_PASSWORD`はPostgreSQLのユーザ名とパスワードで、特にパスワードは変更をおすすめします。
 
 ```sh
 $ vim .env
