@@ -2,7 +2,7 @@
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
-**注意: Next-L Enju Leaf 1.4へのアップデートには、1.3.6にアップデートしている必要があります。**  
+**注意: Next-L Enju Leaf 1.4へのアップデートには、[1.3.6以降にアップデートしている必要があります](https://github.com/next-l/enju_leaf/wiki/Update#13%E7%B3%BB%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)。**  
 **注意: Next-L Enju Leaf 1.4では、PostgreSQLのみをサポートします。SQLite・MySQLを用いてNext-L Enjuをインストールしている場合は、以下の手順でデータベースをPostgreSQLに移行する必要があります。**  
 https://github.com/next-l/enju_leaf/wiki/MigrationToPostgreSQL
 
