@@ -22,19 +22,6 @@ git checkout main
 git pull
 ```
 
-設定ファイル`.env`に、以下の行を追加します。
-
-```sh
-MINIO_ROOT_USER=enju
-# MinIOのパスワード。必ず変更すること
-MINIO_ROOT_PASSWORD=password
-
-ENJU_LEAF_STORAGE_BUCKET=enju-leaf
-ENJU_LEAF_STORAGE_ENDPOINT=http://minio:9000
-```
-
-Enjuを再起動します。development環境では`enju-leaf-development`, production環境では`enju-leaf-production`という名前のバケットがMinIOに作成されます。
-
 ```sh
 docker compose up -d
 ```
