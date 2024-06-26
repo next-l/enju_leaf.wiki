@@ -46,11 +46,17 @@ cp .env.template .env
 id
 ```
 
-設定ファイル内の`UID`、`POSTGRES_USER`、`POSTGRES_PASSWORD`を変更します。
-`UID`は先ほど取得したユーザIDの値になります。`POSTGRES_USER`と`POSTGRES_PASSWORD`はPostgreSQLのユーザ名とパスワードで、特にパスワードは変更をおすすめします。
+設定ファイル内の`UID`を変更します。`UID`は先ほど取得したユーザIDの値になります。
 
 ```sh
 vim .env
+```
+
+コンテナをビルドし、環境変数`SECRET_KEY_BASE`を追加します。
+
+```sh
+docker compose build
+echo SECRET_KEY_BASE=`docker compose run --rm web bundle exec rake secret` >> .env
 ```
 
 アップロードしたファイルをコピーします。
