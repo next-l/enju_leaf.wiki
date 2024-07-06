@@ -29,7 +29,7 @@
 
 ## httpsの設定
 
-以下はnginxのコンテナをEnjuと同じホストで動作させる場合の設定の例です。
+以下はnginxをEnjuと同じホストで動作させる場合の設定の例です。
 
 ### サーバ証明書の取得
 
@@ -37,12 +37,6 @@
 (TBD)
 
 ### nginxの設定
-
-`nginx/templates/production.conf.template-sample`を`production.conf.template`にコピーし、内容を適宜修正してください。`server_name`は必ず独自のものを設定する必要があります。
-
-```sh
-cp nginx/templates/production.conf.template-sample nginx/templates/production.conf.template
-```
 
 ```nginx
 # アクセスログの設定はこの例では省略しています
@@ -82,8 +76,8 @@ server {
     proxy_set_header Host $http_host;
     proxy_set_header X-Real-IP $remote_addr;
     proxy_redirect off;
-    # EnjuのDockerコンテナが動いているホスト名を指定
-    proxy_pass http://web:3000;
+    # EnjuのDockerコンテナが動作しているホスト名を指定
+    proxy_pass http://localhost:8080;
   }
 
   # 外部のIIIFビューワからIIIFマニフェストファイルへのアクセスを受け付ける設定
