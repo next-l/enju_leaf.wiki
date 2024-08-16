@@ -37,7 +37,7 @@ $ git clone -b 1.4 https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 $ cp .env.template .env
 $ docker compose build
-$ echo SECRET_KEY_BASE=`docker compose run --rm web bundle exec rake secret` >> .env
+$ echo SECRET_KEY_BASE=`docker compose run --rm web bin/rake secret` >> .env
 ```
 
 データベースを作成し、初期データを投入します。
@@ -45,24 +45,24 @@ $ echo SECRET_KEY_BASE=`docker compose run --rm web bundle exec rake secret` >> 
 
 ```sh
 $ docker compose up -d
-$ docker compose run --rm web bundle exec rake db:create
-$ docker compose run --rm web bundle exec rake db:migrate
-$ docker compose run --rm web bundle exec rake db:seed
+$ docker compose run --rm web bin/rake db:create
+$ docker compose run --rm web bin/rake db:migrate
+$ docker compose run --rm web bin/rake db:seed
 ```
 
 mainブランチ（開発版）では以下のコマンドを実行してください。
 
 ```sh
 $ docker compose up -d
-$ docker compose run --rm web bundle exec rails db:prepare
+$ docker compose run --rm web bin/rails db:prepare
 $ docker compose run --rm web yarn install
 ```
 
 CSS・JavaScriptのビルドと、インデックスの更新を行った後、アプリケーションを停止します。
 
 ```sh
-$ docker compose run --rm web bundle exec rake assets:precompile
-$ docker compose run --rm web bundle exec rake sunspot:reindex
+$ docker compose run --rm web bin/rake assets:precompile
+$ docker compose run --rm web bin/rake sunspot:reindex
 $ docker compose down
 ```
 
@@ -92,7 +92,7 @@ $ docker compose down
 ## コンソールの起動
 
 ```sh
-$ docker compose run --rm web bundle exec rails c
+$ docker compose run --rm web bin/rails c
 ```
 
 ## コンソールの終了
