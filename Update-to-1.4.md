@@ -32,6 +32,7 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```sh
 git clone https://github.com/next-l/enju_leaf.git
 cd enju_leaf
+git checkout 1.4
 ```
 
 設定ファイルをコピーします。
