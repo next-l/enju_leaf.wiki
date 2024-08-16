@@ -7,7 +7,7 @@
 * Ruby 2.7（3.0以降は2022年8月時点で未対応）
 * Ruby on Rails 6.1 （7.0以降は2022年8月時点で未対応）
 * Java SE / OpenJDK 8以上
-* PostgreSQL 11以上 (強く推奨 / recommended)
+* PostgreSQL 12以上 (強く推奨 / recommended)
   * Next-L Enjuは、1.4以降ではPostgreSQLのみをサポートします。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
 * [ImageMagick](https://imagemagick.org/)
 * [Redis](https://redis.io/)
@@ -19,7 +19,7 @@
 
 #### Debian / Ubuntu / RPi
 
-Debianは9.5以降、Ubuntuは20.04以降を推奨します。
+Debianは11以降、Ubuntuは22.04以降を推奨します。
 
 ```bash
 $ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
@@ -97,7 +97,7 @@ $ bin/solr start
 Ruby 2.7を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
 
 ```
-$ rbenv install 2.7.6
+$ rbenv install 2.7.8
 ```
 
 ## Enju Leaf本体のインストール
