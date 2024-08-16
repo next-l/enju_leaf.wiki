@@ -57,7 +57,7 @@ vim .env
 
 ```sh
 docker compose build
-echo SECRET_KEY_BASE=`docker compose run --rm web bundle exec rake secret` >> .env
+echo SECRET_KEY_BASE=`docker compose run --rm web bin/rake secret` >> .env
 ```
 
 アップロードしたファイルをコピーします。
@@ -94,27 +94,29 @@ PostgreSQLのバックアップを、新しいデータベースに復元しま�
 
 ```sh
 cp  /path/to/backup/enju_leaf_backup.sql .
-docker compose run --rm web rake db:create
+docker compose run --rm web bin/rake db:create
 docker compose run --rm web psql -U enju -h postgres enju_leaf_production -f enju_leaf_backup.sql
 ```
 
 マイグレーションファイルのバージョン情報を更新し、不足しているマイグレーションを実行します。`schema_migrations`テーブルが更新されます。
 
 ```sh
-docker compose run --rm web rake enju_leaf:backfill_migration_versions
-docker compose run --rm web rake db:migrate
+docker compose run --rm web bin/rake enju_leaf:backfill_migration_versions
+docker compose run --rm web bin/rake db:migrate
 ```
 
 enju_bookmarkをインストールしている場合、以下のコマンドを実行します。
 
 ```
-docker compose run --rm web rails runner 'Bookmark.find_each do |b| b.manifestation&.update(carrier_type: CarrierType.find_by(name: 'online_resource')) if b.manifesation && b.manifesation&.carrier_type.nil? end'
+docker compose run --rm web bin/rails runner 'Bookmark.find_each do |b| b.manifestation&.update(carrier_type: CarrierType.find_by(name: 'online_resource')) if b.manifesation && b.manifesation&.carrier_type.nil? end'
 ```
 
-Solrのインデックスを再作成します。
+SolrのインデックスとJavaScript・CSSを再作成します。
 
 ```sh
-docker compose run --rm web rake sunspot:reindex
+docker compose run --rm web bin/rake sunspot:reindex
+docker compose run --rm web bin/rake assets:precompile
+
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
