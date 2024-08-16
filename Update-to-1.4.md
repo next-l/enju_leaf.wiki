@@ -115,6 +115,7 @@ SolrのインデックスとJavaScript・CSSを再作成します。
 
 ```sh
 docker compose run --rm web bin/rake sunspot:reindex
+docker compose run --rm web yarn install
 docker compose run --rm web bin/rake assets:precompile
 
 ```
