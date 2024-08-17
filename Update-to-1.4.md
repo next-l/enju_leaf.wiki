@@ -62,10 +62,10 @@ vim .env
 POSTGRES_PASSWORD=new_password
 ```
 
-コンテナをビルドし、環境変数`SECRET_KEY_BASE`を追加します。
+コンテナをダウンロードし、環境変数`SECRET_KEY_BASE`を追加します。
 
 ```sh
-docker compose build
+docker compose pull
 echo SECRET_KEY_BASE=`docker compose run --rm web bin/rake secret` >> .env
 ```
 
