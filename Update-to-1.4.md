@@ -37,6 +37,29 @@ $ git clone -b 1.4 https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 ```
 
+アップロードしたファイルをコピーします。
+
+```sh
+cp -a ../old_enju/private .
+```
+
+その他、カスタマイズしているファイルや追加のマイグレーションファイルがあればコピーします。
+
+```sh
+cp -a ../old_enju/app/views/* app/views/
+cp -a ../old_enju/app/models/manifestation.rb app/models/
+cp ../old_enju/db/migrate/2021xxxx_add_custom_column_to_manifestaiton.rb db/migrate/
+```
+
+モデルをカスタマイズしている場合、継承元のクラスを`ActiveRecord::Base`から`ApplicationRecord`に修正してください。
+
+```ruby
+# 変更前
+class Manifestation < ActiveRecord::Base
+# 変更後
+class Manifestation < ApplicationRecord
+```
+
 設定ファイルをコピーします。
 
 ```sh
@@ -62,37 +85,19 @@ vim .env
 POSTGRES_PASSWORD=new_password
 ```
 
-コンテナをダウンロードし、環境変数`SECRET_KEY_BASE`を追加します。
+Enjuと周辺ソフトウェアのコンテナをダウンロードします。
 
 ```sh
 docker compose pull
+```
+
+環境変数`SECRET_KEY_BASE`を追加します。
+
+```sh
 echo SECRET_KEY_BASE=`docker compose run --rm web bin/rake secret` >> .env
 ```
 
-アップロードしたファイルをコピーします。
-
-```sh
-cp -a ../old_enju/private .
-```
-
-その他、カスタマイズしているファイルや追加のマイグレーションファイルがあればコピーします。
-
-```sh
-cp -a ../old_enju/app/views/* app/views/
-cp -a ../old_enju/app/models/manifestation.rb app/models/
-cp ../old_enju/db/migrate/2021xxxx_add_custom_column_to_manifestaiton.rb db/migrate/
-```
-
-モデルをカスタマイズしている場合、継承元のクラスを`ActiveRecord::Base`から`ApplicationRecord`に修正してください。
-
-```ruby
-# 変更前
-class Manifestation < ActiveRecord::Base
-# 変更後
-class Manifestation < ApplicationRecord
-```
-
-Enjuを再起動します。
+Enjuを起動します。
 
 ```sh
 docker compose up -d
@@ -126,7 +131,13 @@ SolrのインデックスとJavaScript・CSSを再作成します。
 docker compose run --rm web bin/rake sunspot:reindex
 docker compose run --rm web yarn install
 docker compose run --rm web bin/rake assets:precompile
+```
 
+Enjuを停止して再起動します。
+
+```sh
+docker compose down
+docker compose up -d
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
@@ -136,4 +147,11 @@ http://localhost:8080 を開き、アクセスできることを確認します�
 ```sh
 sudo systemctl disable enju_leaf.target
 sudo systemctl disable nginx
+```
+
+アクセスできない場合、以下のコマンドを実行して、出力されているエラーをIssueでお知らせください。
+
+```sh
+docker compose ps
+docker compose logs -f web
 ```
