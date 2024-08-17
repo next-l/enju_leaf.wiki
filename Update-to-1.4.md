@@ -57,7 +57,7 @@ vim .env
 
 同じく`.env`内の`POSTGRESQL_PASSWORD`の値に、PostgreSQLの初期パスワードを自分で決めて設定します。
 
-```
+```sh
 # new_password の部分に自分で決めたパスワードを設定する
 POSTGRES_PASSWORD=new_password
 ```
