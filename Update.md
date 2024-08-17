@@ -28,7 +28,9 @@ docker compose run --rm web bundle exec rake assets:precompile
 docker compose up -d
 ```
 
-- 1.3系から1.4系へのアップデートについては、[[Update-to-1.4]]を参照してください。
+## 1.3系から1.4系へのアップデート
+
+- [[Update-to-1.4]]を参照してください。
 - 1.4.0-rc.1以前のEnjuをDockerでインストールしていた場合、以下の手順でSolrのボリュームを削除し、インデックスを再作成してください。
 
 ```sh
