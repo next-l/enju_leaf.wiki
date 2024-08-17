@@ -30,7 +30,7 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
-新しいEnjuをダウンロードします。
+新しいEnjuのソースコードをダウンロードします。
 
 ```sh
 $ git clone -b 1.4 https://github.com/next-l/enju_leaf.git
