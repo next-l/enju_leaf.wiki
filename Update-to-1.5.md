@@ -31,12 +31,13 @@ docker compose up -d
 データベースのマイグレーションを実行します。
 
 ```sh
+docker compose run --rm web bin/rake enju_leaf:backfill_migration_versions
 docker compose run --rm web bin/rake db:migrate
 ```
 
 アップロードされたファイルのマイグレーションを実行します。
 
-```
+```sh
 docker compose run --rm web bin/rake enju_leaf:migrate_attachments
 ```
 
