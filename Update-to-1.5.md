@@ -25,7 +25,6 @@ git pull
 
 ```sh
 docker compose build
-docker compose up -d
 ```
 
 データベースのマイグレーションを実行します。
@@ -50,6 +49,12 @@ docker compose run --rm web bin/rails c
 ```
 > Rails.cache.clear
 > exit
+```
+
+アプリケーションを再起動します。
+
+```sh
+docker compose up -d
 ```
 
 http://localhost:8080 を開き、アクセスできることを確認します。
