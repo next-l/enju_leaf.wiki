@@ -4,14 +4,14 @@
 
 ### 必要なもの / Requirement
 
-* Ruby 2.7（3.0以降は2022年8月時点で未対応）
-* Ruby on Rails 6.1 （7.0以降は2022年8月時点で未対応）
-* Java SE / OpenJDK 8以上
-* PostgreSQL 12以上 (強く推奨 / recommended)
+* Ruby 3.2以上
+* Ruby on Rails 7.1
+* Java SE / OpenJDK 11以上
+* PostgreSQL 13以上 (強く推奨 / recommended)
   * Next-L Enjuは、1.4以降ではPostgreSQLのみをサポートします。詳細は[Roadmap](https://github.com/next-l/enju_leaf/wiki/Roadmap#2016-07-30-のenju-ws-で議論して決めた-enjuが対応するdbmsの方針)をごらんください。
 * [ImageMagick](https://imagemagick.org/)
 * [Redis](https://redis.io/)
-* [Apache Solr](https://lucene.apache.org/solr/) 6.6以上
+* [Apache Solr](https://lucene.apache.org/solr/) 8以上
 * [yarn](https://yarnpkg.com/)
 * [Node.js](https://nodejs.org/)
 
@@ -27,26 +27,9 @@ $ curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 $ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 $ sudo apt-get update
 $ sudo apt-get install imagemagick libicu-dev zlib1g-dev unzip \
- openjdk-8-jre-headless git libxslt1-dev build-essential nodejs redis-server
+ openjdk-11-jre-headless git libxslt1-dev build-essential nodejs redis-server
 $ sudo apt-get install postgresql libpq-dev nodejs
 $ npm install yarn
-```
-
-#### CentOS
-
-CentOSは7.9以降を推奨します。
-
-```bash
-$ sudo yum install epel-release
-$ sudo yum install java-1.8.0-openjdk ImageMagick \
- nodejs git gcc-c++ libxslt-devel libicu-devel zlib-devel redis \
- unzip make tar patch
-$ curl -sL https://rpm.nodesource.com/setup_lts.x | sudo bash -
-$ curl --silent --location https://dl.yarnpkg.com/rpm/yarn.repo | sudo tee /etc/yum.repos.d/yarn.repo
-$ sudo yum install yarn
-$ sudo yum install postgresql-server postgresql-devel
-$ sudo postgresql-setup initdb
-$ sudo systemctl start postgresql
 ```
 
 #### macOS
@@ -83,21 +66,21 @@ Shall the new role be allowed to create more new roles? (y/n) y
 
 ### Solrの設定
 
-Solr 6.6.6をインストールし、起動します。Solr 7以上での動作は未検証です。
+Solrをインストールし、起動します。
 
 ```
-$ wget https://archive.apache.org/dist/lucene/solr/6.6.6/solr-6.6.6.tgz
-$ tar zxvf solr-6.6.6.tgz
-$ cd solr-6.6.6
+$ wget https://archive.apache.org/dist/lucene/solr/8.11.3/solr-8.11.3.tgz
+$ tar zxvf solr-8.11.3.tgz
+$ cd solr-8.11.3
 $ bin/solr start
 ```
 
 ### Rubyのインストール
 
-Ruby 2.7を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
+Ruby 3.2を、[rbenv](https://github.com/sstephenson/rbenv) と [ruby-build](https://github.com/sstephenson/ruby-build) を使用してインストールします。
 
 ```
-$ rbenv install 2.7.8
+$ rbenv install 3.2.5
 ```
 
 ## Enju Leaf本体のインストール
@@ -153,7 +136,7 @@ Solrのコアを作成します。
 
 ```bash
 # development環境で構築する場合、"production"を"development"に変更
-$ ~/solr-6.6.6/bin/solr create -c enju_leaf_production -d solr/configsets/sunspot/conf/
+$ ~/solr-8.11.3/bin/solr create -c enju_leaf_production -d solr/configsets/sunspot/conf/
 ```
 
 enju_leafのインストールスクリプトを実行します。
