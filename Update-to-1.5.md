@@ -31,7 +31,7 @@ docker compose build
 
 ```sh
 docker compose run --rm web bin/rake enju_leaf:backfill_migration_versions
-docker compose run --rm web bin/rake db:migrate
+docker compose run --rm web bin/rake db:prepare
 ```
 
 アップロードされたファイルのマイグレーションを実行します。
