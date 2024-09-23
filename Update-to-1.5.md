@@ -21,6 +21,12 @@ git checkout main
 git pull
 ```
 
+docker-compose.override.ymlを作成します。
+
+```sh
+cp docker-compose.override.example.yml docker-compose.override.yml
+```
+
 コンテナをビルドします。
 
 ```sh
