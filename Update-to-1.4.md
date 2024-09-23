@@ -89,6 +89,7 @@ Enjuと周辺ソフトウェアのコンテナをダウンロードします。
 
 ```sh
 docker compose pull
+docker compose build
 ```
 
 環境変数`SECRET_KEY_BASE`を追加します。
