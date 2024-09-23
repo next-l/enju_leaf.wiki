@@ -58,9 +58,9 @@ docker compose run --rm web bin/rake enju_leaf:migrate_identifiers
 docker compose run --rm web bin/rails c
 ```
 
-```
-> Rails.cache.clear
-> exit
+```ruby
+Rails.cache.clear
+exit
 ```
 
 アプリケーションを再起動します。
