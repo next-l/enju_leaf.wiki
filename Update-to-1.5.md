@@ -46,6 +46,12 @@ docker compose run --rm web bin/rake db:prepare
 docker compose run --rm web bin/rake enju_leaf:migrate_attachments
 ```
 
+識別子のレコードのマイグレーションを実行します。
+
+```sh
+docker compose run --rm web bin/rake enju_leaf:migrate_identifiers
+```
+
 キャッシュをクリアします。
 
 ```sh
