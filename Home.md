@@ -10,7 +10,7 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 ## デモンストレーション (demonstration)
 * [https://enju.next-l.jp/](https://enju.next-l.jp/)
     * 最新の安定版（1.4系）です。
-    * [Amazon Lightsail](https://aws.amazon.com/jp/lightsail/)（メモリ2GB）で動作させています。
+    * [さくらのVPS](https://vps.sakura.ad.jp/)（メモリ2GB）で動作させています。
 <!--
 * [https://dev.next-l.jp/](https://dev.next-l.jp/)
     * 最新の開発版が試せます。開発に使っているので不安定だったり、起動していないこともあります。
