@@ -55,12 +55,7 @@ docker compose run --rm web bin/rake enju_leaf:migrate_identifiers
 キャッシュをクリアします。
 
 ```sh
-docker compose run --rm web bin/rails c
-```
-
-```ruby
-Rails.cache.clear
-exit
+docker compose run --rm web bin/rails r "Rails.cache.clear"
 ```
 
 アプリケーションを再起動します。
