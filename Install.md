@@ -36,7 +36,7 @@ $ git clone -b 1.4 https://github.com/next-l/enju_leaf.git
 $ cd enju_leaf
 $ cp .env.template .env
 $ docker compose build
-$ echo SECRET_KEY_BASE=`docker compose run --rm web bin/rake secret` >> .env
+$ echo SECRET_KEY_BASE=`docker compose run --rm web bin/rails secret` >> .env
 ```
 
 データベースを作成し、初期データを投入します。
