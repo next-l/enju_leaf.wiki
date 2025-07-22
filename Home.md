@@ -9,7 +9,7 @@ This is a project page for Next-L Enju Leaf, an open source integrated library s
 
 ## デモンストレーション (demonstration)
 * [https://enju.next-l.jp/](https://enju.next-l.jp/)
-    * 最新の安定版（1.4系）です。
+    * 最新の安定版（1.5系）です。
     * [さくらのVPS](https://vps.sakura.ad.jp/)（メモリ2GB）で動作させています。
 <!--
 * [https://dev.next-l.jp/](https://dev.next-l.jp/)
