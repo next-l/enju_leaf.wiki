@@ -27,7 +27,7 @@ $ sudo apt-get install git
 ソースコードを取得します。
 
 ```sh
-$ git clone -b 1.4 https://github.com/next-l/enju_leaf.git
+$ git clone -b 1.5 https://github.com/next-l/enju_leaf.git
 ```
 
 初期設定ファイルを作成します。
@@ -40,16 +40,6 @@ $ echo SECRET_KEY_BASE=`docker compose run --rm web bin/rails secret` >> .env
 ```
 
 データベースを作成し、初期データを投入します。
-1.4系では以下のコマンドを実行してください。
-
-```sh
-$ docker compose up -d
-$ docker compose run --rm web bin/rake db:create
-$ docker compose run --rm web bin/rake db:migrate
-$ docker compose run --rm web bin/rake db:seed
-```
-
-mainブランチ（開発版）では以下のコマンドを実行してください。
 
 ```sh
 $ docker compose up -d
