@@ -16,6 +16,7 @@ docker compose down
 新しいEnjuを取得します。
 
 ```sh
+git fetch
 git checkout 1.5
 git pull
 ```
