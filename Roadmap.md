@@ -10,8 +10,8 @@
 | 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.3.0 / Solr 6.6 | sunspot ~> 2.6.0 / Solr 8 | ← |
 | ファイルアップロード | [paperclip](https://github.com/thoughtbot/paperclip) | ← | [ActiveStorage](https://guides.rubyonrails.org/active_storage_overview.html) |
 | 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← | ← |
-| Bootstrap化 | × | × | ○ |
-| モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](https://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | Bootstrapで対応 |
+| Bootstrap化 | × | × | 延期 |
+| モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](https://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | ← |
 | 受入時の著者名自動補完 | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | ← | 未定 |
 
 1.2以前のロードマップは [[OldRoadmap]]を参照してください。
