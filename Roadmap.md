@@ -14,8 +14,6 @@
 | モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](https://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | ← |
 | 受入時の著者名自動補完 | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | ← | 未定 |
 
-1.2以前のロードマップは [[OldRoadmap]]を参照してください。
-
 ## 2016-07-30 のEnju WS で議論して決めた Enjuが対応するDBMSの方針
 
 ### 現状：
