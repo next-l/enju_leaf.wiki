@@ -1,4 +1,4 @@
-# 1.4系のアップデート
+## 通常のアップデート
 
 ```sh
 # Enjuのディレクトリに移動
@@ -8,12 +8,8 @@ cd enju_leaf
 docker compose down
 
 # 最新のソースコードを取得
-# mainブランチを使用する場合、1.4をmainに変更すること
-git checkout 1.4
-git pull
-
-# ローカルのgemをインストール（開発環境を必要とする場合のみ）
-bundle install
+# 1.4系の場合は1.5を1.4に変更すること
+git pull origin 1.5
 
 # コンテナをビルド
 docker compose build
@@ -27,6 +23,10 @@ docker compose run --rm web bundle exec rake assets:precompile
 # コンテナを再起動
 docker compose up -d
 ```
+
+## 1.4系から1.5系へのアップデート
+
+- [[Update-to-1.5]]を参照してください。
 
 ## 1.3系から1.4系へのアップデート
 
