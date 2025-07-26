@@ -4,7 +4,6 @@ Next-L Enju Leaf 1.5では、アップロードしたファイルの保存にAct
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
-**注意: 2025年4月現在、以下の手順は検証中です。**  
 **注意: Next-L Enju Leaf 1.5へのアップデートの前に、[1.4.10以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.4)。**
 
 Enjuを停止します。
@@ -17,7 +16,7 @@ docker compose down
 新しいEnjuを取得します。
 
 ```sh
-git checkout main
+git checkout 1.5
 git pull
 ```
 
