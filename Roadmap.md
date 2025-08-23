@@ -7,7 +7,7 @@
 | ユーザ向けUI | 独自UI | Bootstrap 5 |
 | データベース | PostgreSQL 13 | PostgreSQL >= 17 |
 | [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | - | ○ |
-| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.7 / Solr 6.6 | sunspot ~> 2.7 / Solr 8 |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.7 / Solr 8 | sunspot ~> 2.7 / Solr 9? |
 | 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← |
 | 受入時の著者名自動補完 | - | ○ |
 
