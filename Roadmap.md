@@ -1,5 +1,17 @@
 今後のロードマップです。
 
+| 用途 | 1.5 （1.5ブランチ） | 1.6 （mainブランチ） |
+|-----------|------------|------------|
+| Ruby | 3.2 | 3.? |
+| Rails | 7.1 | 8.0? |
+| ユーザ向けUI | 独自UI | Bootstrap 5 |
+| データベース | PostgreSQL 13 | PostgreSQL >= 17 |
+| [DB構造再設計](https://github.com/next-l/enju_leaf/issues/1470) | - | ○ |
+| 検索 | [sunspot](https://github.com/sunspot/sunspot) ~> 2.7 / Solr 6.6 | sunspot ~> 2.7 / Solr 8 |
+| 多言語表示 | [globalize](https://github.com/globalize/globalize) | ← |
+| 受入時の著者名自動補完 | - | ○ |
+
+<!--
 | 用途 | 1.3（1.3ブランチ） | 1.4（1.4ブランチ） | 1.5 （mainブランチ） |
 |-----------|------------|------------|------------|
 | Ruby | 2.3以降 | 2.7 | 3.2 |
@@ -13,6 +25,7 @@
 | Bootstrap化 | × | × | 延期 |
 | モバイル画面振り分け | [browser](https://github.com/fnando/browser) + Rails本体で対応 ([Action Pack Variants](https://guides.rubyonrails.org/4_1_release_notes.html#action-pack-variants)) | ← | ← |
 | 受入時の著者名自動補完 | [jQuery UI (Autocomplete)](https://jqueryui.com/autocomplete/) | ← | 未定 |
+-->
 
 ## 2016-07-30 のEnju WS で議論して決めた Enjuが対応するDBMSの方針
 
