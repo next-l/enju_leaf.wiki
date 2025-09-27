@@ -1,0 +1,56 @@
+# 1.6系へのアップデート
+
+Next-L Enju Leaf 1.6では、PostgreSQLを17に更新しており、このマイグレーション作業が必要になります。
+
+**警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
+
+**注意: Next-L Enju Leaf 1.6へのアップデートの前に、[1.5.1以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.5)。**
+
+PostgreSQLのバックアップを取得します。
+
+```sh
+docker compose run --rm web pg_dump -h postgres -U enju enju_leaf_production > /home/enju/backup/enju_dump.sql
+```
+
+Enjuを停止します。
+
+```sh
+cd enju_leaf
+docker compose down
+```
+
+新しいEnjuを取得します。
+
+```sh
+git fetch
+git checkout 1.6
+git pull
+```
+
+コンテナをビルドします。
+
+```sh
+docker compose build
+```
+
+PostgreSQLを起動します。
+
+```sh
+docker compose up -d postgres
+```
+
+PostgreSQLのデータをリストアします。
+
+```sh
+cp /home/enju/backup/enju_dump.sql .
+docker compose run --rm web psql -h postgres -U enju enju_leaf_production -f enju_dump.sql
+```
+
+PostgreSQLを停止し、アプリケーションを起動します。
+
+```sh
+docker compose down
+docker compose up -d
+```
+
+http://localhost:8080 を開き、アクセスできることを確認します。
