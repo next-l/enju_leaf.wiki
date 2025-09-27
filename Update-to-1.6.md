@@ -33,10 +33,23 @@ git pull
 docker compose build
 ```
 
-PostgreSQLのボリュームを削除します。**この操作では古いデータベースを削除しますので、実行前に必ずバックアップを取得しておいてください。**
+PostgreSQLのボリューム名を確認します。
 
 ```sh
-docker volume rm enju_leaf_postgres
+docker compose volumes postgres
+```
+
+出漁結果のうち、VOLUME_NAMEに表示されているのがボリューム名になります。
+
+```
+DRIVER    VOLUME NAME
+local     enju_leaf_postgres
+```
+
+PostgreSQLのボリュームを削除します。ボリューム名を指定してください。**この操作では古いデータベースを削除しますので、実行前に必ずバックアップを取得しておいてください。**
+
+```sh
+docker compose rm enju_leaf_postgres
 ```
 
 PostgreSQLを起動します。
