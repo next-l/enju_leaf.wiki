@@ -33,6 +33,12 @@ git pull
 docker compose build
 ```
 
+PostgreSQLのボリュームを削除します。**この操作では古いデータベースを削除しますので、実行前に必ずバックアップを取得しておいてください。**
+
+```sh
+docker volume rm enju_leaf_postgres
+```
+
 PostgreSQLを起動します。
 
 ```sh
