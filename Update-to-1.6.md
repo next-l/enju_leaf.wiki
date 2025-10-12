@@ -4,7 +4,7 @@ Next-L Enju Leaf 1.6では、PostgreSQLを17に更新しており、このマイ
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
-**注意: Next-L Enju Leaf 1.6へのアップデートの前に、[1.5.1以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.5)。**
+**注意: Next-L Enju Leaf 1.6へのアップデートの前に、[1.5.2以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.5)。**
 
 PostgreSQLのバックアップを取得します。
 
@@ -56,6 +56,12 @@ PostgreSQLを起動します。
 
 ```sh
 docker compose up -d postgres
+```
+
+PostgreSQLのデータベースを作成します。
+
+```
+docker compose run --rm web bin/rake db:create
 ```
 
 PostgreSQLのデータをリストアします。
