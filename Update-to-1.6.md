@@ -75,6 +75,13 @@ docker compose run --rm web psql -h postgres -U enju enju_leaf_production -f tmp
 docker compose run --rm web bin/rake db:migrate
 ```
 
+CSSとJavaScriptを作成します。
+
+```sh
+docker compose run --rm web bin/rake assets:clobber
+docker compose run --rm web bin/rake assets:precompile
+```
+
 PostgreSQLを停止し、アプリケーションを起動します。
 
 ```sh
