@@ -35,10 +35,10 @@ docker compose build
 PostgreSQLのボリューム名を確認します。
 
 ```sh
-docker compose volumes postgres
+docker compose volumes
 ```
 
-出漁結果のうち、VOLUME_NAMEに表示されているのがボリューム名になります。
+出力結果のうち、VOLUME_NAMEに`postgres`と表示されているのが、PostgreSQLのボリューム名になります。
 
 ```
 DRIVER    VOLUME NAME
