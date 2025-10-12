@@ -48,7 +48,7 @@ local     enju_leaf_postgres
 PostgreSQLのボリュームを削除します。ボリューム名を指定してください。**この操作では古いデータベースを削除しますので、実行前に必ずバックアップを取得しておいてください。**
 
 ```sh
-docker compose rm enju_leaf_postgres
+docker volume rm enju_leaf_postgres
 ```
 
 PostgreSQLを起動します。
