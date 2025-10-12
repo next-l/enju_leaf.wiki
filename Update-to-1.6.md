@@ -79,6 +79,7 @@ CSSとJavaScriptを作成します。
 
 ```sh
 docker compose run --rm web bin/rake assets:clobber
+docker compose run --rm web yarn install
 docker compose run --rm web bin/rake assets:precompile
 ```
 
