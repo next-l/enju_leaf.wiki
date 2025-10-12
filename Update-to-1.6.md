@@ -4,7 +4,8 @@ Next-L Enju Leaf 1.6では、PostgreSQLを17に更新しており、このマイ
 
 **警告: [必ずアプリケーションとデータベースのバックアップを取得してください！](https://github.com/next-l/enju_leaf/wiki/Backup#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)**
 
-**注意: Next-L Enju Leaf 1.6へのアップデートの前に、[必ず1.5.2以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.5)。** また、Docker Desktopのバージョンが4.43.0よりも古い場合、[必ず最新版にアップデートしておいてください](https://www.docker.com/products/docker-desktop/)。
+**注意: Next-L Enju Leaf 1.6へのアップデートの前に、[必ず1.5.2以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.5)。**
+** 注意: Docker Compose 2.38以上が必要になります。Docker Desktopをお使いの場合、[必ず4.43.0以上にアップデートしておいてください](https://www.docker.com/products/docker-desktop/)。
 
 PostgreSQLのバックアップを取得します。
 
