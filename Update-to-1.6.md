@@ -9,7 +9,7 @@ Next-L Enju Leaf 1.6では、PostgreSQLを17に更新しており、このマイ
 PostgreSQLのバックアップを取得します。
 
 ```sh
-docker compose run --rm web pg_dump -h postgres -U enju enju_leaf_production > /home/enju/backup/enju_dump.sql
+docker compose run --rm web pg_dump -h postgres -U enju enju_leaf_production > tmp/enju_dump.sql
 ```
 
 Enjuを停止します。
@@ -67,8 +67,7 @@ docker compose run --rm web bin/rake db:create
 PostgreSQLのデータをリストアします。
 
 ```sh
-cp /home/enju/backup/enju_dump.sql .
-docker compose run --rm web psql -h postgres -U enju enju_leaf_production -f enju_dump.sql
+docker compose run --rm web psql -h postgres -U enju enju_leaf_production -f tmp/enju_dump.sql
 ```
 
 PostgreSQLを停止し、アプリケーションを起動します。
@@ -78,4 +77,8 @@ docker compose down
 docker compose up -d
 ```
 
-http://localhost:8080 を開き、アクセスできることを確認します。
+http://localhost:8080 を開き、アクセスできることを確認します。正常に動作することを確認したら、バックアップを削除します。
+
+```sh
+rm tmp/enju_dump.sql
+```
