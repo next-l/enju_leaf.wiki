@@ -15,7 +15,6 @@ docker compose run --rm web pg_dump -h postgres -U enju enju_leaf_production > t
 Enjuを停止します。
 
 ```sh
-cd enju_leaf
 docker compose down
 ```
 
