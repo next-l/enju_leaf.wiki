@@ -69,6 +69,13 @@ PostgreSQLのデータをリストアします。
 docker compose run --rm web psql -h postgres -U enju enju_leaf_production -f tmp/enju_dump.sql
 ```
 
+データベースを更新します。
+
+```sh
+docker compose run --rm web bin/rake db:migrate
+docker compose run --rm web bin/rake db:migrate:queue
+```
+
 PostgreSQLを停止し、アプリケーションを起動します。
 
 ```sh
