@@ -60,7 +60,7 @@ docker compose up -d postgres
 PostgreSQLのデータベースを作成します。
 
 ```
-docker compose run --rm web bin/rake db:create
+docker compose run --rm web bin/rake db:prepare
 ```
 
 PostgreSQLのデータをリストアします。
