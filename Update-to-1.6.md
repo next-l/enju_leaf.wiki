@@ -6,10 +6,10 @@ Next-L Enju Leaf 1.6では、PostgreSQLを17に更新しており、このマイ
 - **注意: Next-L Enju Leaf 1.6へのアップデートの前に、[必ず1.5.2以上にアップデートしておいてください](https://github.com/next-l/enju_leaf/wiki/Update-to-1.5)。**
 - **注意: Docker Desktopをお使いの場合、[必ず4.43.0以上にアップデートしておいてください](https://www.docker.com/products/docker-desktop/)。Docker Desktopをお使いでない場合、Docker Compose 2.38.0以上が必要になります。**
 
-PostgreSQLのバックアップを取得します。
+PostgreSQLのバックアップを取得します。`-c`オプション（リストア時に既存のテーブルを削除する）を必ずつけてください。
 
 ```sh
-docker compose run --rm web pg_dump -h postgres -U enju enju_leaf_production > tmp/enju_dump.sql
+docker compose run --rm web pg_dump -c -h postgres -U enju enju_leaf_production > tmp/enju_dump.sql
 ```
 
 Enjuを停止します。
