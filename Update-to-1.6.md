@@ -90,6 +90,12 @@ docker compose down
 docker compose up -d
 ```
 
+Solrのインデックスを再作成します。
+
+```sh
+docker compose run --rm web bin/rake sunspot:reindex
+```
+
 http://localhost:8080 を開き、アクセスできることを確認します。正常に動作することを確認したら、バックアップを削除します。
 
 ```sh
