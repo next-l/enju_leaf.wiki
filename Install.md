@@ -27,7 +27,7 @@ $ sudo apt-get install git
 ソースコードを取得します。
 
 ```sh
-$ git clone -b 1.5 https://github.com/next-l/enju_leaf.git
+$ git clone -b 1.6 https://github.com/next-l/enju_leaf.git
 ```
 
 初期設定ファイルを作成します。
